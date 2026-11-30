@@ -647,6 +647,14 @@
       .grove-card, .hero-cta { transition: none; }
     }
   </style>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-J2K53RGQPB");
+  </script>
 </head>
 <body>
 
@@ -848,8 +856,8 @@
         if (!trigger) return;
         var detail = { app: trigger.getAttribute("data-app"), placement: trigger.getAttribute("data-placement") };
         document.dispatchEvent(new CustomEvent("store_click", { detail: detail }));
-        if (window.dataLayer && typeof window.dataLayer.push === "function") {
-          window.dataLayer.push({ event: "store_click", app: detail.app, placement: detail.placement });
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "store_click", { app: detail.app, placement: detail.placement });
         }
       });
     })();

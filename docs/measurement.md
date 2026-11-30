@@ -65,18 +65,18 @@ them:
   values in use: `home-card`, `app-hero`, and `press-card`. The three App Store
   CTAs on `/press/` use `press-card`.
 
-## `dataLayer` forwarding (optional, best-effort)
+## Google Analytics (GA4) forwarding
 
-If `window.dataLayer` exists and has a `push` function, the same click also
-pushes:
+Every page loads GA4 (`G-J2K53RGQPB`, the site's own property, separate from the
+apps' Firebase property) in `<head>`. On each CTA click the listener also calls:
 
 ```js
-{ event: "store_click", app: detail.app, placement: detail.placement }
+gtag("event", "store_click", { app: detail.app, placement: detail.placement });
 ```
 
-This is a no-op unless something on the page has already defined
-`window.dataLayer` (e.g. a tag manager snippet). No such snippet is present
-in this repo today — the push is dead code until one is added.
+`app` and `placement` arrive in GA4 as event parameters; register them as
+event-scoped custom dimensions in the property to report on them. Page views
+come from the standard `gtag("config", …)` call.
 
 ## Apple `ct` campaign token
 
@@ -99,13 +99,3 @@ Current Vineyard Sim localized hero campaigns:
 All four retain `data-app="vineyard-sim"` and `data-placement="app-hero"`;
 the locale distinction is in Apple's `ct` token, not the provider-neutral
 event detail.
-
-## No analytics provider is configured
-
-There is no Google Analytics, GTM, Plausible, or any other analytics script
-loaded anywhere in this site. `store_click` and the `dataLayer` push are
-hooks only — they run in the browser and go nowhere unless something else on
-the page is listening or `dataLayer` is later wired to a real tag manager.
-Having these hooks in place does not mean click analytics are live; it means
-the site is ready to plug a provider in without touching the CTA markup or
-the click-handling script again.
