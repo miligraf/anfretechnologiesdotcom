@@ -99,17 +99,21 @@
     },
     "featureList": [
       "Full Arc (20 vintages), Endless and Quick (5 vintages) campaigns, played a season at a time",
-      "Harvest timing that shows the wine from picking now or waiting, and the weather risk",
-      "3 fermentations × 3 vessels: stainless steel, oak, concrete",
+      "Harvest timing that shows the grapes from picking now or waiting, and the weather risk of waiting",
+      "3 fermentations × 3 vessels: stainless steel, oak, concrete; plant a second grape and blend the two",
       "Sell or hold: cellar aging with peak windows and storage costs",
       "Read the rim: tilt the glass to read a wine's age and find its finest season",
       "Six grapes and four regions: Mendoza, Marlborough, Napa Valley, Tuscany",
-      "The Competition and a Medal Case; quality tiers from Table Wine to Grand Cru",
-      "Buyers' requests: each buyer asks for a wine every year and pays a bonus for a match",
+      "The Competition and a Medal Case; quality tiers from Table Wine to Grand Cru; reputation from Unknown to Prestigious",
+      "Buyers' requests: most years each buyer asks for a wine and pays a bonus for a match",
       "Sell wine by wine: each wine goes to the buyer you choose, or stays in the cellar",
-      "Estate Projects: with every upgrade at its top tier, build a Bottling Line, a Permanent Crew and a Guest House, one estate purchase a year",
+      "Contracts: quality, volume, a buyer and, from year two, Aged Wine; all stand in year one, then you commit to one a year, and it pays a reward when the year's sale meets it",
+      "Offers as well as bills: a critic at the gate, a neighbor's fruit, the cooper's lot",
+      "Four upgrades: Drip Irrigation, Weather Station, Barrel Program, Tasting Room",
+      "Estate Projects in long campaigns: with every upgrade at its top tier, build a Bottling Line, a Permanent Crew and a Guest House, then raise your estate standing; one estate purchase a year",
       "The vertical: with the Barrel Program at its top tier, a buyer pays more for three vintages running of one wine, each Reserve or better, sold together; then four, then five",
       "Another estate: an estate purchase that lets you keep one more estate than before, in this game and every later one",
+      "Legacy titles earned by how consistently you make great wine",
       "21 Game Center achievements",
       "Optimized for iPhone Duo: a two-pane layout on the inner display",
       "No ads, no account, playable offline, 10 languages"
@@ -136,7 +140,7 @@
         "name": "Is Vineyard Sim free to play?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes — it's free to download with no ads, ever. Mendoza and Marlborough are free estates; Napa Valley, Tuscany and the Estate Bundle (Napa Valley, Tuscany and three estate slots) are optional in-app purchases. Endless is open from your first game. In-app purchases work with Family Sharing."
+          "text": "Yes — it's free to download with no ads, ever. Mendoza and Marlborough are free estates; Napa Valley, Tuscany, the Estate Bundle (Napa Valley, Tuscany and three estate slots) and the Vintner's Patron pack are optional in-app purchases. Endless is open from your first game. In-app purchases work with Family Sharing."
         }
       },
       {
@@ -144,7 +148,7 @@
         "name": "How long is a game?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Three campaigns, all played a season at a time: Quick (5 vintages), Full Arc (20 vintages) and Endless."
+          "text": "Three campaigns, all played a season at a time: Full Arc (20 vintages), Endless and Quick (5 vintages)."
         }
       },
       {
@@ -161,6 +165,38 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Raise a glass from the cellar or the sale screen and tilt your phone, or drag the glass: the rim's color shows how far the wine has aged, and a bright edge gives away its finest season. Bottle it then and it keeps its peak value, plus 10%."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who buys my wine?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each wine goes to the buyer you choose, from the Local Wine Shop to the International Distributor, or stays in the cellar; reputation opens the better buyers. Most years each buyer asks for something and pays a bonus for a wine that meets it. Contracts (quality, volume, a buyer and, from year two, Aged Wine) pay a reward when the sale meets them: in year one all of them stand, then you commit to one each year. A missed one costs nothing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a vertical?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Once the Barrel Program is at its top tier, any buyer pays more for three vintages running of one wine, each Reserve or better, sold together to one buyer. After that the next vertical asks for four, then five. Planning shows what your cellar already holds toward it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What comes after the last upgrade?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In a long campaign, once every upgrade is at its top tier, Estate Projects open: a Bottling Line, a Permanent Crew and a Guest House, then your estate standing on the cellar door, one estate purchase a year. The list also offers another estate: paid once from the estate's own cash, it lets you keep one more estate than before, in this game and every later one."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it have Game Center achievements?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes: achievements from First Vintage to The Bright Edge. Settings › Achievements shows the ones you have earned and opens Game Center."
         }
       },
       {
@@ -184,7 +220,7 @@
         "name": "Which devices and languages does it support?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "iPhone and iPad on iOS 15 or later, rated 12+. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese."
+          "text": "iPhone and iPad on iOS 15 or later, rated 12+, with a two-pane layout on the inner display of iPhone Duo. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese."
         }
       }
     ]
@@ -997,6 +1033,11 @@
       .hero-label { position: relative; inset: auto; min-height: 30rem; padding: 2.5rem 0.5rem; }
       .section-head { grid-template-columns: auto 1fr; }
       .section-head-tag { display: none; }
+      .vintage-tags span { display: inline-block; }
+    }
+
+    @media (max-width: 389px) {
+      a.email-reveal { max-width: 100%; gap: 0.45rem; padding: 0.7rem 0.8rem; font-size: 0.84rem; overflow-wrap: anywhere; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1042,7 +1083,7 @@
           <div class="hero-vintage">MMXXVI · Vintage I</div>
           <h1 class="hero-title" id="hero-title">Vineyard Sim</h1>
           <div class="hero-rule" aria-hidden="true"></div>
-          <p class="hero-kicker">A folio of vines, weather, and winemaking — five vintages, twenty, or endless. On the App&nbsp;Store as <em>Vineyard Sim: Wine Tycoon</em>.</p>
+          <p class="hero-kicker">A folio of vines, weather, and winemaking — twenty vintages, endless, or five. On the App&nbsp;Store as <em>Vineyard Sim: Wine Tycoon</em>.</p>
           <div class="hero-meta">
             <span>Simulation</span><span>Free w/ IAP</span><span>No ads</span>
           </div>
@@ -1054,7 +1095,7 @@
     <section class="overture" aria-label="Overture">
       <div class="overture-eyebrow">Overture</div>
       <p class="overture-text">
-        Five vintages, twenty, or no end at all. <em>A hundred small decisions</em> between the frost of spring and the last late-picked grape of fall — and then the patience of the cellar.
+        Twenty vintages, five, or no end at all. <em>A hundred small decisions</em> between the frost of spring and the last late-picked grape of fall — and then the patience of the cellar.
       </p>
     </section>
 
@@ -1154,11 +1195,11 @@
     <section class="faq" aria-label="Frequently asked questions">
       <details>
         <summary>Is Vineyard Sim free to play?</summary>
-        <p>Yes — it's free to download with no ads, ever. Mendoza and Marlborough are free estates; Napa Valley, Tuscany and the Estate Bundle (Napa Valley, Tuscany and three estate slots) are optional in-app purchases. Endless is open from your first game. In-app purchases work with Family Sharing.</p>
+        <p>Yes — it's free to download with no ads, ever. Mendoza and Marlborough are free estates; Napa Valley, Tuscany, the Estate Bundle (Napa Valley, Tuscany and three estate slots) and the Vintner's Patron pack are optional in-app purchases. Endless is open from your first game. In-app purchases work with Family Sharing.</p>
       </details>
       <details>
         <summary>How long is a game?</summary>
-        <p>Three campaigns, all played a season at a time: Quick (5 vintages), Full Arc (20 vintages) and Endless.</p>
+        <p>Three campaigns, all played a season at a time: Full Arc (20 vintages), Endless and Quick (5 vintages).</p>
       </details>
       <details>
         <summary>What's the yearly loop?</summary>
@@ -1167,6 +1208,22 @@
       <details>
         <summary>What is Read the rim?</summary>
         <p>Raise a glass from the cellar or the sale screen and tilt your phone, or drag the glass: the rim's color shows how far the wine has aged, and a bright edge gives away its finest season. Bottle it then and it keeps its peak value, plus 10%.</p>
+      </details>
+      <details>
+        <summary>Who buys my wine?</summary>
+        <p>Each wine goes to the buyer you choose, from the Local Wine Shop to the International Distributor, or stays in the cellar; reputation opens the better buyers. Most years each buyer asks for something and pays a bonus for a wine that meets it. Contracts (quality, volume, a buyer and, from year two, Aged Wine) pay a reward when the sale meets them: in year one all of them stand, then you commit to one each year. A missed one costs nothing.</p>
+      </details>
+      <details>
+        <summary>What is a vertical?</summary>
+        <p>Once the Barrel Program is at its top tier, any buyer pays more for three vintages running of one wine, each Reserve or better, sold together to one buyer. After that the next vertical asks for four, then five. Planning shows what your cellar already holds toward it.</p>
+      </details>
+      <details>
+        <summary>What comes after the last upgrade?</summary>
+        <p>In a long campaign, once every upgrade is at its top tier, Estate Projects open: a Bottling Line, a Permanent Crew and a Guest House, then your estate standing on the cellar door, one estate purchase a year. The list also offers another estate: paid once from the estate's own cash, it lets you keep one more estate than before, in this game and every later one.</p>
+      </details>
+      <details>
+        <summary>Does it have Game Center achievements?</summary>
+        <p>Yes: achievements from First Vintage to The Bright Edge. Settings › Achievements shows the ones you have earned and opens Game Center.</p>
       </details>
       <details>
         <summary>Do I need an account to play?</summary>
@@ -1178,7 +1235,7 @@
       </details>
       <details>
         <summary>Which devices and languages does it support?</summary>
-        <p>iPhone and iPad on iOS 15 or later, rated 12+. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese.</p>
+        <p>iPhone and iPad on iOS 15 or later, rated 12+, with a two-pane layout on the inner display of iPhone Duo. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese.</p>
       </details>
     </section>
 

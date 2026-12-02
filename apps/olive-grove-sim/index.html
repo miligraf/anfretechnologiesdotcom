@@ -97,11 +97,13 @@
       "description": "Free to download with optional one-time in-app purchases. No ads."
     },
     "featureList": [
-      "A 20-year estate arc, Endless and Quick (5 years) campaigns, played season by season",
+      "Full Arc (20 years), Endless and Quick Harvest (5 years) campaigns, played season by season",
       "Harvest in three passes and race each lot to the mill before its acidity climbs",
+      "On years and off years: a heavy crop is followed by a light one, and thinning the fruit smooths the swing",
       "Milling (stone, centrifuge, hydraulic press) and filtration (unfiltered Olio Nuovo, paper, settling)",
       "Five quality tiers from Lampante to Grand Cru EVOO",
       "Six buyer channels, including two region-exclusive elite buyers",
+      "Upgrades and supply contracts, plus legacy titles across playthroughs",
       "Protected Origin: an optional long goal to earn your region's seal (a game goal, not a real certification)",
       "Taste the oil with tilt and haptics on iPhone",
       "Four regions and eight olive varieties: Andalusia, Kalamata, Tuscany, Tunisia",
@@ -139,7 +141,7 @@
         "name": "How long is a game?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Three campaign lengths, all played season by season: Quick (5 years), a 20-year estate arc, or Endless, open from your first game."
+          "text": "Three campaign lengths, all played season by season: a 20-year Full Arc, a 5-year Quick Harvest, or Endless, open from your first game."
         }
       },
       {
@@ -147,7 +149,31 @@
         "name": "What's the yearly loop?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Prune, irrigate and scout the grove season by season, harvest in three passes (October, November, December), race each lot to the mill before its acidity climbs, choose a mill and a filtration, then sell the oil to buyers gated by quality and reputation."
+          "text": "Prune, irrigate and scout the grove season by season, harvest in three passes (October, November, December), race each lot to the mill before its acidity climbs, choose a mill and a filtration, then sell the oil to buyers gated by quality and reputation. Between years you plan the next one: upgrades, supply contracts and the Protected Origin seal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are on years and off years?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Olive trees alternate. A heavy crop tires them, so the next year is an off year with a lighter harvest, and after a light year they rebound. The game shows which year is coming, and thinning the fruit smooths the swing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is the oil graded?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Five grades: Lampante, Virgin, Extra Virgin, Premium EVOO and Grand Cru EVOO. Each lot takes the lower of two grades, one from its tasting score and one from its acidity: Extra Virgin needs quality 80 and acidity of 0.8% or less, and acidity climbs while the fruit waits for the mill."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the oil tasting?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "After the mill, hold the phone like the cobalt tasting glass: rub the fog off with your thumbs, tip the top of the phone away to slurp, and feel the oil's pepper, bitterness and defects through the haptics. Pick up to three notes, then read the lab sheet. You can skip the tasting."
         }
       },
       {
@@ -156,6 +182,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "No. It's an optional long goal inside the game: earn your region's seal for oil pressed fast and kept clean, two years running. It is not a real DOP or legal certification."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are there achievements?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes: 23 achievements in Game Center, from your first picking to your region's Protected Origin seal. Each finished run also earns a legacy title."
         }
       },
       {
@@ -179,7 +213,7 @@
         "name": "Which devices and languages does it support?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "iPhone and iPad on iOS 15 or later, rated 4+. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese."
+          "text": "iPhone and iPad on iOS 15 or later, rated 4+; on iPhone Duo, the inner display opens in two panes. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese."
         }
       }
     ]
@@ -649,6 +683,10 @@
     .footer-links { flex-wrap: wrap; row-gap: 0.6rem; }
     .footer-links a { white-space: nowrap; }
     .mast-nav { flex-wrap: wrap; row-gap: 0.5rem; }
+    @media (max-width: 359px) {
+      .mast { gap: 0.8rem; }
+      .mast-nav { column-gap: 1rem; letter-spacing: 0.1em; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -758,7 +796,7 @@
       <article class="year-card">
         <span class="year-num">i.</span>
         <h3 class="year-title">Grow &amp; Tend</h3>
-        <p>Prune in winter dormancy, guard the spring bloom, irrigate through summer drought, and scout for the olive fly before it takes the crop. Then harvest in three passes — October, November, December — and race each lot to the mill before its acidity climbs.</p>
+        <p>Prune in winter dormancy, guard the spring bloom, irrigate through summer drought, and scout for the olive fly before it spoils the oil. Then harvest in three passes — October, November, December — and race each lot to the mill before its acidity climbs.</p>
       </article>
       <article class="year-card">
         <span class="year-num">ii.</span>
@@ -785,15 +823,31 @@
       </details>
       <details>
         <summary>How long is a game?</summary>
-        <p>Three campaign lengths, all played season by season: Quick (5 years), a 20-year estate arc, or Endless, open from your first game.</p>
+        <p>Three campaign lengths, all played season by season: a 20-year Full Arc, a 5-year Quick Harvest, or Endless, open from your first game.</p>
       </details>
       <details>
         <summary>What's the yearly loop?</summary>
-        <p>Prune, irrigate and scout the grove season by season, harvest in three passes (October, November, December), race each lot to the mill before its acidity climbs, choose a mill and a filtration, then sell the oil to buyers gated by quality and reputation.</p>
+        <p>Prune, irrigate and scout the grove season by season, harvest in three passes (October, November, December), race each lot to the mill before its acidity climbs, choose a mill and a filtration, then sell the oil to buyers gated by quality and reputation. Between years you plan the next one: upgrades, supply contracts and the Protected Origin seal.</p>
+      </details>
+      <details>
+        <summary>What are on years and off years?</summary>
+        <p>Olive trees alternate. A heavy crop tires them, so the next year is an off year with a lighter harvest, and after a light year they rebound. The game shows which year is coming, and thinning the fruit smooths the swing.</p>
+      </details>
+      <details>
+        <summary>How is the oil graded?</summary>
+        <p>Five grades: Lampante, Virgin, Extra Virgin, Premium EVOO and Grand Cru EVOO. Each lot takes the lower of two grades, one from its tasting score and one from its acidity: Extra Virgin needs quality 80 and acidity of 0.8% or less, and acidity climbs while the fruit waits for the mill.</p>
+      </details>
+      <details>
+        <summary>What is the oil tasting?</summary>
+        <p>After the mill, hold the phone like the cobalt tasting glass: rub the fog off with your thumbs, tip the top of the phone away to slurp, and feel the oil's pepper, bitterness and defects through the haptics. Pick up to three notes, then read the lab sheet. You can skip the tasting.</p>
       </details>
       <details>
         <summary>Is the Protected Origin seal a real certification?</summary>
         <p>No. It's an optional long goal inside the game: earn your region's seal for oil pressed fast and kept clean, two years running. It is not a real DOP or legal certification.</p>
+      </details>
+      <details>
+        <summary>Are there achievements?</summary>
+        <p>Yes: 23 achievements in Game Center, from your first picking to your region's Protected Origin seal. Each finished run also earns a legacy title.</p>
       </details>
       <details>
         <summary>Do I need an account to play?</summary>
@@ -805,7 +859,7 @@
       </details>
       <details>
         <summary>Which devices and languages does it support?</summary>
-        <p>iPhone and iPad on iOS 15 or later, rated 4+. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese.</p>
+        <p>iPhone and iPad on iOS 15 or later, rated 4+; on iPhone Duo, the inner display opens in two panes. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese.</p>
       </details>
     </section>
 

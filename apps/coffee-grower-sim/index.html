@@ -102,9 +102,12 @@
       "Picking passes across three harvest months, and Pick by Feel with haptics on iPhone",
       "A cupping table that scores every lot on ten attributes; 80+ is specialty",
       "A buyer ladder: Local Buyer, Growers Cooperative, Specialty Exporter, Direct Trade Roaster",
-      "Washed, natural and honey processing; patio, raised-bed and mechanical drying with rain risk",
+      "Four varieties, each with its own ceiling on the buyer ladder, and variety synergies with process and drying",
+      "Washed, natural and honey processing; patio or raised-bed drying with rain risk, or a mechanical dryer",
       "A world coffee price that moves every year",
-      "Four regions: Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Highlands",
+      "A year summary that names what held the harvest back, and a plan that recommends the fix",
+      "An ending with a shelf of every lot sold and a title from the best buyer reached; records and legacy titles across playthroughs",
+      "Four regions: Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands",
       "19 Game Center achievements (Specialty to Outstanding grades, Direct Trade, finished campaigns)",
       "Optimized for iPhone Duo: a two-pane layout on the inner display",
       "No ads, no account, playable offline, 10 languages"
@@ -131,7 +134,7 @@
         "name": "Is Coffee Farm Sim free to play?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes — it's free to download with no ads, ever, not even rewarded video. Brazil Cerrado and Colombia Andean are free regions; Ethiopia Highlands, Vietnam Highlands and the All Regions Bundle are optional in-app purchases."
+          "text": "Yes — it's free to download with no ads, ever, not even rewarded video. Brazil Cerrado and Colombia Andean are free regions. Ethiopia Highlands and Vietnam Central Highlands are optional in-app purchases, alone or in the All Regions Bundle, which also brings full market intel, a maturity forecast and three farm slots."
         }
       },
       {
@@ -147,7 +150,7 @@
         "name": "How long is a game?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Pick a campaign: Quick (5 years), Full Arc (15 years, as your trees grow, peak and age) or Endless. Every turn is one season. Finishing any campaign unlocks Endless; the All Regions Bundle includes it."
+          "text": "Pick a campaign: Full Arc (15 years, as your trees grow, peak and age), Quick (5 years) or Endless, with no end year. All three are played season by season, and a new farm opens at harvest, so your first lot is cupped within a few decisions."
         }
       },
       {
@@ -155,7 +158,31 @@
         "name": "What's the core loop?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Each year you tend the farm season by season, pick in passes across the three harvest months, process the lot washed, natural or honey, dry it, send it to the cupping table for a score out of 100, and sell it to the best buyer your reputation reaches."
+          "text": "Each year you tend the farm season by season, pick in passes across the three harvest months, process the lot washed, natural or honey, dry it, send it to the cupping table for a score out of 100, and sell it to the best buyer your reputation reaches. Then the year summary names what held the harvest back, and the plan for the next year recommends the fix."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do the regions and varieties differ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each region has its own weather, yields and prices, from forgiving Brazil Cerrado to Ethiopia Highlands, with the best quality ceiling but brutal disease and dry seasons. Each region grows two of the four varieties, and the variety sets how high your lots can climb the buyer ladder; some varieties pair better than others with a process and a drying method."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does a campaign end?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A finished campaign ends with a shelf of every lot you sold and a title earned from the best buyer you reached; records and titles carry across playthroughs. In Endless, you can retire from a farm once it has twenty completed years."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it have Game Center achievements?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes: 19 achievements, from your first Specialty lot (80+) to retiring an Endless farm after 20 years. The game also keeps its own list under Settings › Achievements, which works without Game Center."
         }
       },
       {
@@ -180,6 +207,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "iPhone and iPad on iOS 15 or later, rated 4+. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it support iPhone Duo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. On the inner display, the farm, the Picking Board and the market sit side by side."
         }
       }
     ]
@@ -952,6 +987,10 @@
       .hero-title { font-size: clamp(2.5rem, 12vw, 3.5rem); }
       .plate { transform: none; }
       .plate::before, .plate::after { display: none; }
+      .world, .colophon { grid-template-columns: minmax(0, 1fr); }
+      .colophon-body, .section-head-tag { min-width: 0; }
+      a.email-reveal, .section-head-tag, .region-gloss { overflow-wrap: anywhere; }
+      a.email-reveal { max-width: 100%; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -995,7 +1034,7 @@
         <span class="hero-eyebrow">Field Dispatch № 01 &nbsp;·&nbsp; iOS</span>
         <h1 class="hero-title" id="hero-title">Field notes <em>from a</em> coffee estate.</h1>
         <p class="hero-kicker">
-          A study in patience, rain, and ripening — decide when to pick, how to process, and which buyer to chase, over a quick five years, a fifteen-year arc, or a farm with no end. On the App Store as <em>Coffee Farm Sim: Tycoon</em>.
+          A study in patience, rain, and ripening — decide when to pick, how to process, and which buyer to chase, over a fifteen-year arc, a quick five years, or a farm with no end. On the App Store as <em>Coffee Farm Sim: Tycoon</em>.
         </p>
         <div class="hero-actions">
           <a class="app-store-cta" href="https://apps.apple.com/app/coffee-grower-sim/id6760603696?ct=app-coffee-hero" target="_blank" rel="noopener" aria-label="Download on the App Store — Coffee Farm Sim" data-app="coffee-grower-sim" data-placement="app-hero">
@@ -1023,7 +1062,7 @@
         <span>The premise</span>
       </aside>
       <div class="dispatch-body">
-        <p><span class="dropcap">C</span>offee does not reward hurry. It rewards reading the sky, tasting the soil, and knowing, in a particular week of a particular season, whether to wait another day. You run a farm one season at a time — for five years, fifteen, or no end at all. Every season is a decision — prune or hold, irrigate, scout for rust, feed the trees through cherry fill. When the harvest comes in, you pick in passes: only the ripe reds, wait a month for more to turn, or strip the branch for volume. Then you process: washed for clarity, natural for sweetness, honey for a little of both. Dry it, cup it, and sell into a world price that has moods.</p>
+        <p><span class="dropcap">C</span>offee does not reward hurry. It rewards reading the sky, tasting the soil, and knowing, in a particular week of a particular season, whether to wait another day. You run a farm one season at a time — for fifteen years, five, or no end at all. Every season is a decision — prune or hold, irrigate, scout for disease, feed the trees through cherry fill. When the harvest comes in, you pick in passes: only the ripe reds, wait a month for more to turn, or strip the branch for volume. Then you process: washed for clarity, natural for sweetness, honey for a little of both. Dry it, cup it, and sell into a world price that has moods.</p>
         <p>No tap-to-win. No timers to skip. Your farm is the sum of the choices you made when it would have been easier to leave the decision alone. Finish a good year and the cherries taste different the next one.</p>
       </div>
     </section>
@@ -1053,7 +1092,7 @@
         <div class="region-caption">
           <span class="region-num">ii</span>
           <span class="region-name">Colombia Andean<span>Free</span></span>
-          <span class="region-gloss">cloud forest, two pickings</span>
+          <span class="region-gloss">cloud forest, premium prices</span>
         </div>
       </article>
 
@@ -1074,7 +1113,7 @@
         </figure>
         <div class="region-caption">
           <span class="region-num">iv</span>
-          <span class="region-name">Vietnam Highlands<span>Premium</span></span>
+          <span class="region-name">Vietnam Central Highlands<span>Premium</span></span>
           <span class="region-gloss">robust, resilient, dense</span>
         </div>
       </article>
@@ -1090,7 +1129,7 @@
       <article class="loop-item">
         <div class="loop-num">Phase one · tend</div>
         <h3 class="loop-title">Grow &amp; Pick</h3>
-        <p class="loop-body">A turn per season between harvests, then picking passes across three harvest months. Pick by Feel: on iPhone you pick a branch with your fingers — ripe cherries pop, green ones hold on, and you feel each one.</p>
+        <p class="loop-body">A turn per season between harvests, then picking passes across three harvest months. Pick by Feel: you pick a branch with your fingers — ripe cherries pop, green ones hold on, and on iPhone you feel each one.</p>
         <div class="loop-tags"><span>Seasons</span><span>Ripeness</span><span>Pick by Feel</span></div>
       </article>
       <article class="loop-item">
@@ -1116,7 +1155,7 @@
     <section class="faq" aria-label="Frequently asked questions">
       <details>
         <summary>Is Coffee Farm Sim free to play?</summary>
-        <p>Yes — it's free to download with no ads, ever, not even rewarded video. Brazil Cerrado and Colombia Andean are free regions; Ethiopia Highlands, Vietnam Highlands and the All Regions Bundle are optional in-app purchases.</p>
+        <p>Yes — it's free to download with no ads, ever, not even rewarded video. Brazil Cerrado and Colombia Andean are free regions. Ethiopia Highlands and Vietnam Central Highlands are optional in-app purchases, alone or in the All Regions Bundle, which also brings full market intel, a maturity forecast and three farm slots.</p>
       </details>
       <details>
         <summary>Is it a coffee shop game?</summary>
@@ -1124,11 +1163,23 @@
       </details>
       <details>
         <summary>How long is a game?</summary>
-        <p>Pick a campaign: Quick (5 years), Full Arc (15 years, as your trees grow, peak and age) or Endless. Every turn is one season. Finishing any campaign unlocks Endless; the All Regions Bundle includes it.</p>
+        <p>Pick a campaign: Full Arc (15 years, as your trees grow, peak and age), Quick (5 years) or Endless, with no end year. All three are played season by season, and a new farm opens at harvest, so your first lot is cupped within a few decisions.</p>
       </details>
       <details>
         <summary>What's the core loop?</summary>
-        <p>Each year you tend the farm season by season, pick in passes across the three harvest months, process the lot washed, natural or honey, dry it, send it to the cupping table for a score out of 100, and sell it to the best buyer your reputation reaches.</p>
+        <p>Each year you tend the farm season by season, pick in passes across the three harvest months, process the lot washed, natural or honey, dry it, send it to the cupping table for a score out of 100, and sell it to the best buyer your reputation reaches. Then the year summary names what held the harvest back, and the plan for the next year recommends the fix.</p>
+      </details>
+      <details>
+        <summary>How do the regions and varieties differ?</summary>
+        <p>Each region has its own weather, yields and prices, from forgiving Brazil Cerrado to Ethiopia Highlands, with the best quality ceiling but brutal disease and dry seasons. Each region grows two of the four varieties, and the variety sets how high your lots can climb the buyer ladder; some varieties pair better than others with a process and a drying method.</p>
+      </details>
+      <details>
+        <summary>How does a campaign end?</summary>
+        <p>A finished campaign ends with a shelf of every lot you sold and a title earned from the best buyer you reached; records and titles carry across playthroughs. In Endless, you can retire from a farm once it has twenty completed years.</p>
+      </details>
+      <details>
+        <summary>Does it have Game Center achievements?</summary>
+        <p>Yes: 19 achievements, from your first Specialty lot (80+) to retiring an Endless farm after 20 years. The game also keeps its own list under Settings › Achievements, which works without Game Center.</p>
       </details>
       <details>
         <summary>Do I need an account to play?</summary>
@@ -1141,6 +1192,10 @@
       <details>
         <summary>Which devices and languages does it support?</summary>
         <p>iPhone and iPad on iOS 15 or later, rated 4+. The game plays in 10 languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese.</p>
+      </details>
+      <details>
+        <summary>Does it support iPhone Duo?</summary>
+        <p>Yes. On the inner display, the farm, the Picking Board and the market sit side by side.</p>
       </details>
     </section>
 
