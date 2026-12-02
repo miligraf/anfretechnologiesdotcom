@@ -392,6 +392,12 @@
       .doc-body section { grid-template-columns: 1fr; gap: 0.25rem; }
     }
 
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      a.email-reveal { max-width: 100%; padding: 0.7rem 0.9rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+      .footer-links { flex-wrap: wrap; row-gap: 0.4rem; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -432,7 +438,7 @@
       <div class="doc-title-rule" aria-hidden="true"></div>
       <p class="doc-sub">Vineyard Sim 如何处理您的信息。</p>
       <div class="doc-meta">
-        <span>更新于 · 2026年6月3日</span>
+        <span>更新于 · 2026年12月2日</span>
         <span>通俗易懂的语言</span>
       </div>
 
@@ -466,10 +472,9 @@
           <p>本应用无需账户、登录或注册即可游玩。它不会收集您的姓名、电子邮箱或其他个人身份信息。</p>
           <p>应用内集成的第三方服务可能会收集下文所述的有限数据。</p>
           <ul>
-            <li><strong>广告(Google AdMob)——</strong> 本应用展示广告以支持免费游玩。Google AdMob 可能会收集设备标识符(如 Apple 设备上的 iOS 广告标识符/IDFA,或 Android 上的 Android 广告 ID)、大致位置和使用数据,以展示相关广告。在 iOS 上,应用会在进行任何跨应用追踪前,通过“App 跟踪透明度”(ATT)提示请求您的许可。若您拒绝,仍会看到广告,但不会是个性化广告。您可以随时在 iOS 的“设置 › 隐私与安全 › 跟踪”或 Android 的“设置 › Google › 广告”中更改此决定。参见 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</li>
-            <li><strong>应用内购买(RevenueCat)——</strong> 本应用使用 RevenueCat 管理可选的应用内购买。RevenueCat 可能会收集匿名设备标识符和交易数据以处理和验证购买。不会共享任何个人信息。参见 <a href="https://www.revenuecat.com/privacy/">RevenueCat 隐私权政策</a>。</li>
-            <li><strong>分析(Firebase / Google Analytics)——</strong> 本应用会记录匿名的、以应用实例为范围的使用事件(如开始游戏或完成一个季节)以及汇总属性,以了解游戏的使用情况。此数据是假名化的——不与登录信息或您的真实身份关联——Google 可能会根据您的 IP 地址推断大致位置。参见 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>和 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</li>
-            <li><strong>崩溃与性能诊断(Firebase Crashlytics 和 Performance Monitoring)——</strong> 当应用崩溃或为监控稳定性时,会向 Google 发送崩溃日志、设备和诊断信息以及安装标识符。这有助于我们修复错误和改进性能,不会用于识别您的身份。本应用还使用 Firebase Remote Config(仅安装标识符)远程调整设置。参见 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
+            <li><strong>应用内购买（RevenueCat）——</strong> 本应用使用 RevenueCat 管理可选的应用内购买。RevenueCat 可能会收集匿名设备标识符和交易数据以处理和验证购买。不会共享任何个人信息。参见 <a href="https://www.revenuecat.com/privacy/">RevenueCat 隐私权政策</a>。</li>
+            <li><strong>分析（Firebase / Google Analytics）——</strong> 本应用会记录匿名的、以应用实例为范围的使用事件（如开始游戏或完成一个季节）以及汇总属性，以了解游戏的使用情况。此数据是假名化的——不与登录信息或您的真实身份关联——Google 可能会根据您的 IP 地址推断大致位置。参见 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>和 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</li>
+            <li><strong>崩溃与性能诊断（Firebase Crashlytics 和 Performance Monitoring）——</strong> 当应用崩溃或为监控稳定性时，会向 Google 发送崩溃日志、设备和诊断信息以及安装标识符。这有助于我们修复错误和改进性能，不会用于识别您的身份。本应用还使用 Firebase Remote Config（仅安装标识符）远程调整设置。参见 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
           </ul>
         </div>
       </section>
@@ -478,7 +483,7 @@
         <span class="doc-num">III.</span>
         <div>
           <h2>本地存储</h2>
-          <p>游戏存档数据——您的庄园进度、设置和成就——使用标准平台存储在您的设备本地保存。此数据永远不会离开您的设备,我们和任何第三方均无法访问。</p>
+          <p>游戏存档数据——您的庄园进度、设置和成就——使用标准平台存储在您的设备本地保存。此数据永远不会离开您的设备，我们和任何第三方均无法访问。唯一的例外：如果您已登录 Game Center，您获得的成就也会发送到 Apple 的 Game Center。</p>
         </div>
       </section>
 
@@ -486,17 +491,15 @@
         <span class="doc-num">IV.</span>
         <div>
           <h2>网络使用</h2>
-          <p>本应用使用 Google Fonts 提供字体排印,首次启动时可能会发起网络请求以下载字体文件。参见 <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts 隐私常见问题</a>。</p>
-          <p>本应用还会发起网络请求以加载广告(Google AdMob)、验证应用内购买(RevenueCat),并向 Firebase(Google)发送匿名分析及崩溃/性能诊断数据。核心游戏玩法完全离线,无需互联网连接。</p>
+          <p>本应用会发起网络请求以验证应用内购买（RevenueCat），并向 Firebase（Google）发送匿名分析及崩溃/性能诊断数据。它还会向 Firebase Remote Config（Google）获取游戏设置；如果您已登录 Game Center，还会把您获得的成就发送给 Apple。应用启动时，还会向我们的更新服务 Shorebird 检查是否有针对游戏代码的小更新。核心游戏玩法完全离线，无需互联网连接。</p>
         </div>
       </section>
 
       <section>
         <span class="doc-num">V.</span>
         <div>
-          <h2>广告</h2>
-          <p>本应用会在游戏自然停顿处(例如游戏画面切换之间)展示插页式广告。您可以通过应用内购买永久移除所有插页式广告。</p>
-          <p>广告由 Google AdMob 提供。Google 可能使用设备标识符和使用数据来个性化广告。您可以随时选择退出个性化广告。在 iOS 上,前往“设置 › 隐私与安全 › 跟踪”以撤销 App 跟踪透明度权限,或前往“设置 › 隐私与安全 › Apple 广告”在系统范围内关闭 Apple 的个性化广告。在 Android 上,前往“设置 › Google › 广告”。</p>
+          <h2>无广告，无追踪</h2>
+          <p>Vineyard Sim 不展示任何广告，也不包含任何广告 SDK。本应用不会访问 iOS 广告标识符（IDFA），不会显示应用跟踪透明度提示（因为它从不进行追踪），也不会与数据代理商或广告网络共享数据。</p>
         </div>
       </section>
 
@@ -504,7 +507,7 @@
         <span class="doc-num">VI.</span>
         <div>
           <h2>儿童隐私</h2>
-          <p>本应用不会故意收集任何人(包括 13 岁以下儿童)的姓名、电子邮箱等个人身份信息。上文所述的分析和广告标识符均为假名化数据,不用于识别个人身份。</p>
+          <p>本应用不会故意收集任何人（包括 13 岁以下儿童）的姓名、电子邮箱等个人身份信息。上文所述的分析标识符均为假名化数据，不用于识别个人身份。</p>
         </div>
       </section>
 
@@ -512,13 +515,14 @@
         <span class="doc-num">VII.</span>
         <div>
           <h2>第三方服务</h2>
-          <p>Vineyard Sim 集成了以下第三方服务:</p>
+          <p>Vineyard Sim 集成了以下第三方服务：</p>
           <ul>
-            <li><strong>Google AdMob ——</strong> 广告投放。 <a href="https://policies.google.com/privacy">隐私权政策</a>.</li>
-            <li><strong>RevenueCat ——</strong> 应用内购买管理。 <a href="https://www.revenuecat.com/privacy/">隐私权政策</a>.</li>
-            <li><strong>Firebase Analytics(Google)——</strong> 匿名使用分析。 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>.</li>
-            <li><strong>Firebase Crashlytics 与 Performance(Google)——</strong> 崩溃报告与性能诊断。 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>.</li>
-            <li><strong>Google Fonts ——</strong> 字体排印。 <a href="https://developers.google.com/fonts/faq/privacy">隐私常见问题</a>.</li>
+            <li><strong>RevenueCat ——</strong> 应用内购买管理。<a href="https://www.revenuecat.com/privacy/">隐私权政策</a>。</li>
+            <li><strong>Firebase Analytics（Google）——</strong> 匿名使用分析。<a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
+            <li><strong>Firebase Crashlytics 与 Performance（Google）——</strong> 崩溃报告与性能诊断。<a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
+            <li><strong>Game Center（Apple）——</strong> 成就（如已登录）。<a href="https://www.apple.com/legal/privacy/">隐私权政策</a>。</li>
+            <li><strong>Firebase Remote Config（Google）——</strong> 游戏设置。<a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
+            <li><strong>Shorebird ——</strong> 应用更新。<a href="https://shorebird.dev/privacy/">隐私权政策</a>。</li>
           </ul>
         </div>
       </section>
@@ -527,7 +531,7 @@
         <span class="doc-num">VIII.</span>
         <div>
           <h2>本政策的变更</h2>
-          <p>如本政策更新,变更内容将连同更新日期一并发布在本页面上。</p>
+          <p>如本政策更新，变更内容将连同更新日期一并发布在本页面上。</p>
         </div>
       </section>
 
@@ -535,14 +539,14 @@
         <span class="doc-num">IX.</span>
         <div>
           <h2>联系我们</h2>
-          <p>有关本隐私政策的问题可发送至:</p>
+          <p>有关本隐私政策的问题可发送至：</p>
           <div class="contact-block">
             <a class="email-reveal" id="privacy-email-link" href="#" aria-label="就隐私问题联系 Anfre Technologies LLC">
               点击显示邮箱
             </a>
             <noscript>
               <p style="font-size:0.9rem; color:var(--muted); margin-top:0.75rem;">
-                JavaScript 已禁用 — 邮箱:contactus [at] anfretechnologies [dot] com
+                JavaScript 已禁用 — 邮箱：contactus [at] anfretechnologies [dot] com
               </p>
             </noscript>
           </div>

@@ -392,6 +392,12 @@
       .doc-body section { grid-template-columns: 1fr; gap: 0.25rem; }
     }
 
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      a.email-reveal { max-width: 100%; padding: 0.7rem 0.9rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+      .footer-links { flex-wrap: wrap; row-gap: 0.4rem; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -432,7 +438,7 @@
       <div class="doc-title-rule" aria-hidden="true"></div>
       <p class="doc-sub">Vineyard Simがお客様の情報をどのように扱うか。</p>
       <div class="doc-meta">
-        <span>更新日・2026年6月3日</span>
+        <span>更新日・2026年12月2日</span>
         <span>平易な言葉で</span>
       </div>
 
@@ -466,7 +472,6 @@
           <p>本アプリのプレイにアカウント、ログイン、登録は必要ありません。お客様の氏名、メールアドレス、その他の個人を特定できる情報は収集しません。</p>
           <p>アプリに組み込まれたサードパーティサービスが、以下に説明する限られたデータを収集する場合があります。</p>
           <ul>
-            <li><strong>広告(Google AdMob)—</strong> 本アプリは無料プレイを支えるため広告を表示します。Google AdMobは、関連性の高い広告を表示するために、デバイス識別子(Appleデバイスの場合はiOS広告識別子/IDFA、Androidの場合はAndroid広告ID)、おおよその位置情報、利用データを収集することがあります。iOSでは、アプリ間トラッキングが行われる前に、App Tracking Transparency(ATT)のプロンプトを通じて許可を求めます。拒否した場合も広告は表示されますが、パーソナライズされません。この設定はいつでも、iOSでは「設定 › プライバシーとセキュリティ › トラッキング」、Androidでは「設定 › Google › 広告」から変更できます。<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>アプリ内購入(RevenueCat)—</strong> 本アプリは、任意のアプリ内購入を管理するためにRevenueCatを使用しています。RevenueCatは購入を処理・検証するために匿名のデバイス識別子と取引データを収集することがあります。個人情報は共有されません。<a href="https://www.revenuecat.com/privacy/">RevenueCatプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>解析(Firebase / Google Analytics)—</strong> 本アプリは、ゲームのプレイ状況を把握するため、匿名かつアプリインスタンス単位の利用イベント(ゲーム開始やシーズン完了など)と集計プロパティを記録します。このデータは仮名化されており、ログインや実際の身元とは結びついていません。また、GoogleはIPアドレスからおおよその位置情報を推定する場合があります。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>および<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>クラッシュおよびパフォーマンス診断(Firebase Crashlytics & Performance Monitoring)—</strong> アプリがクラッシュした場合、または安定性を監視するために、クラッシュログ、デバイスおよび診断情報、インストール識別子がGoogleに送信されます。これはバグ修正とパフォーマンス改善に役立てられ、お客様を特定するためには使用されません。本アプリは設定をリモートで調整するためFirebase Remote Config(インストール識別子のみ)も使用します。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>をご覧ください。</li>
@@ -478,7 +483,7 @@
         <span class="doc-num">III.</span>
         <div>
           <h2>ローカルストレージ</h2>
-          <p>ゲームのセーブデータ(農園の進行状況、設定、実績)は、標準的なプラットフォームストレージを使用してお客様の端末にローカル保存されます。このデータが端末外に送信されることはなく、私たちや第三者がアクセスすることもできません。</p>
+          <p>ゲームのセーブデータ（農園の進行状況、設定、実績）は、標準的なプラットフォームストレージを使用してお客様の端末にローカル保存されます。このデータが端末外に送信されることはなく、私たちや第三者がアクセスすることもできません。唯一の例外として、Game Centerにサインインしている場合は、獲得した実績がAppleのGame Centerにも送信されます。</p>
         </div>
       </section>
 
@@ -486,17 +491,15 @@
         <span class="doc-num">IV.</span>
         <div>
           <h2>ネットワークの利用</h2>
-          <p>本アプリはタイポグラフィにGoogle Fontsを使用しており、初回起動時にフォントファイルをダウンロードするためネットワークリクエストが発生する場合があります。<a href="https://developers.google.com/fonts/faq/privacy">Google Fontsプライバシーに関するFAQ</a>をご覧ください。</p>
-          <p>本アプリは、広告の読み込み(Google AdMob)、アプリ内購入の検証(RevenueCat)、匿名の解析データおよびクラッシュ/パフォーマンス診断データをFirebase(Google)へ送信するためにもネットワークリクエストを行います。コアとなるゲームプレイ自体は完全にオフラインで、インターネット接続を必要としません。</p>
+          <p>本アプリは、アプリ内購入の検証（RevenueCat）、匿名の解析データおよびクラッシュ/パフォーマンス診断データをFirebase（Google）へ送信するためにネットワークリクエストを行います。また、ゲーム設定のためにFirebase Remote Config（Google）を確認し、Game Centerにサインインしている場合は、獲得した実績をAppleに送信します。また、起動時には、当社のアップデートサービスであるShorebirdに、ゲームのコードの小さな更新がないかを確認します。コアとなるゲームプレイ自体は完全にオフラインで、インターネット接続を必要としません。</p>
         </div>
       </section>
 
       <section>
         <span class="doc-num">V.</span>
         <div>
-          <h2>広告</h2>
-          <p>本アプリは、ゲームプレイの自然な区切り(画面の切り替え時など)にインターステイシャル広告を表示します。アプリ内購入により、すべてのインターステイシャル広告を恒久的に非表示にできます。</p>
-          <p>広告はGoogle AdMobによって配信されます。Googleは広告をパーソナライズするためにデバイス識別子と利用データを使用する場合があります。パーソナライズ広告はいつでもオプトアウトできます。iOSでは「設定 › プライバシーとセキュリティ › トラッキング」でApp Tracking Transparencyの許可を取り消すか、「設定 › プライバシーとセキュリティ › Apple広告」でApple全体のパーソナライズ広告をオフにできます。Androidでは「設定 › Google › 広告」をご覧ください。</p>
+          <h2>広告なし、追跡なし</h2>
+          <p>Vineyard Sim は広告を表示せず、広告SDKも一切含まれていません。本アプリはiOSの広告識別子（IDFA）にアクセスせず、App Tracking Transparencyのプロンプトも表示しません（そもそも追跡を行わないため）。また、データブローカーや広告ネットワークとデータを共有することもありません。</p>
         </div>
       </section>
 
@@ -504,7 +507,7 @@
         <span class="doc-num">VI.</span>
         <div>
           <h2>お子様のプライバシー</h2>
-          <p>本アプリは、13歳未満のお子様を含め、氏名やメールアドレスなどの個人を特定できる情報を意図的に収集することはありません。上記の解析・広告識別子は仮名化されており、個人の特定には使用されません。</p>
+          <p>本アプリは、13歳未満のお子様を含め、氏名やメールアドレスなどの個人を特定できる情報を意図的に収集することはありません。上記の解析識別子は仮名化されており、個人の特定には使用されません。</p>
         </div>
       </section>
 
@@ -514,11 +517,12 @@
           <h2>サードパーティサービス</h2>
           <p>Vineyard Simは以下のサードパーティサービスを組み込んでいます:</p>
           <ul>
-            <li><strong>Google AdMob —</strong> 広告配信。 <a href="https://policies.google.com/privacy">プライバシーポリシー</a>.</li>
-            <li><strong>RevenueCat —</strong> アプリ内購入管理。 <a href="https://www.revenuecat.com/privacy/">プライバシーポリシー</a>.</li>
-            <li><strong>Firebase Analytics(Google)—</strong> 匿名の利用解析。 <a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>.</li>
-            <li><strong>Firebase Crashlytics & Performance(Google)—</strong> クラッシュレポートおよびパフォーマンス診断。 <a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>.</li>
-            <li><strong>Google Fonts —</strong> タイポグラフィ。 <a href="https://developers.google.com/fonts/faq/privacy">プライバシーFAQ</a>.</li>
+            <li><strong>RevenueCat —</strong> アプリ内購入管理。<a href="https://www.revenuecat.com/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Firebase Analytics（Google）—</strong> 匿名の利用解析。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
+            <li><strong>Firebase Crashlytics & Performance（Google）—</strong> クラッシュレポートおよびパフォーマンス診断。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
+            <li><strong>Game Center（Apple）—</strong> 実績（サインインしている場合）。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Firebase Remote Config（Google）—</strong> ゲーム設定。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
+            <li><strong>Shorebird —</strong> アプリのアップデート。<a href="https://shorebird.dev/privacy/">プライバシーポリシー</a>。</li>
           </ul>
         </div>
       </section>

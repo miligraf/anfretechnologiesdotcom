@@ -94,6 +94,10 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +122,7 @@
       <h1 class="doc-title">Política de privacidad</h1>
       <p class="doc-sub">Cómo Olive Farm Sim gestiona tu información.</p>
       <div class="doc-meta">
-        <span>Última actualización · Jul 23, 2026</span>
+        <span>Última actualización · 2 de diciembre de 2026</span>
         <span>Lenguaje claro</span>
       </div>
       <nav class="lang-row" aria-label="Esta política en otros idiomas">
@@ -171,7 +175,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Almacenamiento local</h2>
-          <p>Los datos de guardado — el progreso de tu olivar en hasta tres espacios de finca, los ajustes y los logros — se almacenan localmente en tu dispositivo mediante el almacenamiento estándar de la plataforma. Estos datos nunca salen de tu dispositivo y no son accesibles ni para nosotros ni para terceros.</p>
+          <p>Los datos de guardado — el progreso de tu olivar en hasta tres espacios de finca, los ajustes y los logros — se almacenan localmente en tu dispositivo mediante el almacenamiento estándar de la plataforma. Estos datos nunca salen de tu dispositivo y no son accesibles ni para nosotros ni para terceros. La única excepción: si has iniciado sesión en Game Center, los logros que consigas también se envían a Game Center de Apple.</p>
         </div>
       </section>
 
@@ -179,7 +183,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>Uso de la red</h2>
-          <p>La app realiza solicitudes de red para verificar las compras dentro de la app (RevenueCat) y para enviar analíticas anónimas y diagnósticos de fallos a Firebase (Google). En algunas plataformas también puede cargar fuentes mediante Google Fonts; consulta las <a href="https://developers.google.com/fonts/faq/privacy">preguntas frecuentes sobre privacidad de Google Fonts</a>.</p>
+          <p>La app realiza solicitudes de red para verificar las compras dentro de la app (RevenueCat) y para enviar analíticas anónimas y diagnósticos de fallos a Firebase (Google). También consulta Firebase Remote Config (Google) para obtener ajustes del juego y, si has iniciado sesión en Game Center, envía a Apple los logros que consigas. Al iniciarse, la app también consulta Shorebird, nuestro servicio de actualizaciones, para buscar pequeñas actualizaciones del código del juego.</p>
           <p>El juego en sí funciona completamente sin conexión y no requiere Internet.</p>
         </div>
       </section>
@@ -209,7 +213,9 @@
             <li><strong>RevenueCat —</strong> gestión de compras dentro de la app. <a href="https://www.revenuecat.com/privacy/">Política de privacidad</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> analíticas de uso anónimas. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> informes de fallos. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
-            <li><strong>Google Fonts —</strong> tipografía. <a href="https://developers.google.com/fonts/faq/privacy">Preguntas frecuentes sobre privacidad</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> logros, si has iniciado sesión. <a href="https://www.apple.com/legal/privacy/">Política de privacidad</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> ajustes del juego. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
+            <li><strong>Shorebird —</strong> actualizaciones de la app. <a href="https://shorebird.dev/privacy/">Política de privacidad</a>.</li>
           </ul>
         </div>
       </section>

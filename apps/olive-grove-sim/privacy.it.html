@@ -94,6 +94,10 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +122,7 @@
       <h1 class="doc-title">Informativa sulla privacy</h1>
       <p class="doc-sub">Come Olive Farm Sim gestisce le tue informazioni.</p>
       <div class="doc-meta">
-        <span>Ultimo aggiornamento · Jul 23, 2026</span>
+        <span>Ultimo aggiornamento · 2 dicembre 2026</span>
         <span>Linguaggio semplice</span>
       </div>
       <nav class="lang-row" aria-label="Questa informativa in altre lingue">
@@ -171,7 +175,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Archiviazione locale</h2>
-          <p>I salvataggi di gioco — i progressi del tuo uliveto in un massimo di tre slot tenuta, le impostazioni e gli obiettivi raggiunti — sono archiviati localmente sul tuo dispositivo tramite l'archiviazione standard della piattaforma. Questi dati non lasciano mai il tuo dispositivo e non sono accessibili né a noi né a terzi.</p>
+          <p>I salvataggi di gioco — i progressi del tuo uliveto in un massimo di tre slot tenuta, le impostazioni e i traguardi raggiunti — sono archiviati localmente sul tuo dispositivo tramite l'archiviazione standard della piattaforma. Questi dati non lasciano mai il tuo dispositivo e non sono accessibili né a noi né a terzi. Unica eccezione: se hai effettuato l'accesso a Game Center, i traguardi che ottieni vengono inviati anche a Game Center di Apple.</p>
         </div>
       </section>
 
@@ -179,7 +183,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>Utilizzo della rete</h2>
-          <p>L'app effettua richieste di rete per verificare gli acquisti in-app (RevenueCat) e per inviare analisi anonime e diagnostica degli arresti anomali a Firebase (Google). Su alcune piattaforme l'app può inoltre caricare i caratteri tramite Google Fonts; consulta le <a href="https://developers.google.com/fonts/faq/privacy">FAQ sulla privacy di Google Fonts</a>.</p>
+          <p>L'app effettua richieste di rete per verificare gli acquisti in-app (RevenueCat) e per inviare analisi anonime e diagnostica degli arresti anomali a Firebase (Google). Consulta inoltre Firebase Remote Config (Google) per le impostazioni di gioco e, se hai effettuato l'accesso a Game Center, invia ad Apple i traguardi che ottieni. All'avvio l'app controlla anche Shorebird, il nostro servizio di aggiornamento, per piccoli aggiornamenti del codice del gioco.</p>
           <p>Il gioco vero e proprio funziona completamente offline e non richiede una connessione a Internet.</p>
         </div>
       </section>
@@ -209,7 +213,9 @@
             <li><strong>RevenueCat —</strong> gestione degli acquisti in-app. <a href="https://www.revenuecat.com/privacy/">Informativa sulla privacy</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> analisi anonima dell'utilizzo. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> segnalazione degli arresti anomali. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
-            <li><strong>Google Fonts —</strong> tipografia. <a href="https://developers.google.com/fonts/faq/privacy">FAQ sulla privacy</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> traguardi, se hai effettuato l'accesso. <a href="https://www.apple.com/legal/privacy/">Informativa sulla privacy</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> impostazioni di gioco. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
+            <li><strong>Shorebird —</strong> aggiornamenti dell'app. <a href="https://shorebird.dev/privacy/">Informativa sulla privacy</a>.</li>
           </ul>
         </div>
       </section>

@@ -94,6 +94,10 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +122,7 @@
       <h1 class="doc-title">Politique de confidentialité</h1>
       <p class="doc-sub">Comment Olive Farm Sim traite vos informations.</p>
       <div class="doc-meta">
-        <span>Dernière mise à jour · Jul 23, 2026</span>
+        <span>Dernière mise à jour · 2 décembre 2026</span>
         <span>Langage clair</span>
       </div>
       <nav class="lang-row" aria-label="Cette politique dans d'autres langues">
@@ -171,7 +175,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Stockage local</h2>
-          <p>Les données de sauvegarde — la progression de votre oliveraie sur un maximum de trois emplacements de domaine, vos réglages et vos succès — sont stockées localement sur votre appareil, via le stockage standard de la plateforme. Ces données ne quittent jamais votre appareil et ne sont accessibles ni à nous ni à aucun tiers.</p>
+          <p>Les données de sauvegarde — la progression de votre oliveraie sur un maximum de trois emplacements de domaine, vos réglages et vos succès — sont stockées localement sur votre appareil, via le stockage standard de la plateforme. Ces données ne quittent jamais votre appareil et ne sont accessibles ni à nous ni à aucun tiers. Seule exception : si vous êtes connecté à Game Center, les succès que vous obtenez sont aussi envoyés à Game Center d'Apple.</p>
         </div>
       </section>
 
@@ -179,7 +183,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>Utilisation du réseau</h2>
-          <p>L'application effectue des requêtes réseau pour vérifier les achats intégrés (RevenueCat) et pour envoyer des statistiques anonymes et des diagnostics de plantage à Firebase (Google). Sur certaines plateformes, elle peut également charger des polices via Google Fonts ; consultez la <a href="https://developers.google.com/fonts/faq/privacy">FAQ confidentialité de Google Fonts</a>.</p>
+          <p>L'application effectue des requêtes réseau pour vérifier les achats intégrés (RevenueCat) et pour envoyer des statistiques anonymes et des diagnostics de plantage à Firebase (Google). Elle consulte aussi Firebase Remote Config (Google) pour les réglages du jeu et, si vous êtes connecté à Game Center, transmet à Apple les succès que vous obtenez. Au lancement, l'application interroge aussi Shorebird, notre service de mise à jour, pour vérifier s'il existe de petites mises à jour du code du jeu.</p>
           <p>Le cœur du jeu fonctionne entièrement hors ligne et ne nécessite aucune connexion Internet.</p>
         </div>
       </section>
@@ -209,7 +213,9 @@
             <li><strong>RevenueCat —</strong> gestion des achats intégrés. <a href="https://www.revenuecat.com/privacy/">Politique de confidentialité</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> statistiques d'utilisation anonymes. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> rapports de plantage. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
-            <li><strong>Google Fonts —</strong> typographie. <a href="https://developers.google.com/fonts/faq/privacy">FAQ confidentialité</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> succès, si vous êtes connecté. <a href="https://www.apple.com/legal/privacy/">Politique de confidentialité</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> réglages du jeu. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
+            <li><strong>Shorebird —</strong> mises à jour de l'application. <a href="https://shorebird.dev/privacy/">Politique de confidentialité</a>.</li>
           </ul>
         </div>
       </section>

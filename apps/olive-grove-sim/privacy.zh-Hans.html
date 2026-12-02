@@ -94,6 +94,10 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +122,7 @@
       <h1 class="doc-title">隐私政策</h1>
       <p class="doc-sub">Olive Farm Sim 如何处理您的信息。</p>
       <div class="doc-meta">
-        <span>最后更新 · 2026年7月23日</span>
+        <span>最后更新 · 2026年12月2日</span>
         <span>通俗易懂的语言</span>
       </div>
       <nav class="lang-row" aria-label="本政策的其他语言版本">
@@ -171,7 +175,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>本地存储</h2>
-          <p>存档数据——最多三个农场存档位中的橄榄园进度、设置和成就——通过标准平台存储在您的设备本地保存。这些数据永远不会离开您的设备，我们和任何第三方都无法访问。</p>
+          <p>存档数据——最多三个农场存档位中的橄榄园进度、设置和成就——通过标准平台存储在您的设备本地保存。这些数据永远不会离开您的设备，我们和任何第三方都无法访问。唯一的例外：如果您已登录 Game Center，您获得的成就也会发送到 Apple 的 Game Center。</p>
         </div>
       </section>
 
@@ -179,7 +183,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>网络使用</h2>
-          <p>本应用会发起网络请求，用于验证应用内购买（RevenueCat），以及向 Firebase（Google）发送匿名分析数据和崩溃诊断信息。在某些平台上，它还可能通过 Google Fonts 加载字体；请参阅 <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts 隐私常见问题</a>。</p>
+          <p>本应用会发起网络请求，用于验证应用内购买（RevenueCat），以及向 Firebase（Google）发送匿名分析数据和崩溃诊断信息。它还会向 Firebase Remote Config（Google）获取游戏设置；如果您已登录 Game Center，还会把您获得的成就发送给 Apple。应用启动时，还会向我们的更新服务 Shorebird 检查是否有针对游戏代码的小更新。</p>
           <p>游戏本身完全离线运行，不需要联网。</p>
         </div>
       </section>
@@ -209,7 +213,9 @@
             <li><strong>RevenueCat ——</strong>应用内购买管理。<a href="https://www.revenuecat.com/privacy/">隐私政策</a>。</li>
             <li><strong>Firebase Analytics（Google）——</strong>匿名使用情况分析。<a href="https://firebase.google.com/support/privacy">隐私与安全</a>。</li>
             <li><strong>Firebase Crashlytics（Google）——</strong>崩溃报告。<a href="https://firebase.google.com/support/privacy">隐私与安全</a>。</li>
-            <li><strong>Google Fonts ——</strong>字体排版。<a href="https://developers.google.com/fonts/faq/privacy">隐私常见问题</a>。</li>
+            <li><strong>Game Center（Apple）——</strong>成就（如已登录）。<a href="https://www.apple.com/legal/privacy/">隐私政策</a>。</li>
+            <li><strong>Firebase Remote Config（Google）——</strong>游戏设置。<a href="https://firebase.google.com/support/privacy">隐私与安全</a>。</li>
+            <li><strong>Shorebird ——</strong>应用更新。<a href="https://shorebird.dev/privacy/">隐私政策</a>。</li>
           </ul>
         </div>
       </section>

@@ -392,6 +392,12 @@
       .doc-body section { grid-template-columns: 1fr; gap: 0.25rem; }
     }
 
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      a.email-reveal { max-width: 100%; padding: 0.7rem 0.9rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+      .footer-links { flex-wrap: wrap; row-gap: 0.4rem; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -432,7 +438,7 @@
       <div class="doc-title-rule" aria-hidden="true"></div>
       <p class="doc-sub">Come Vineyard Sim gestisce le tue informazioni.</p>
       <div class="doc-meta">
-        <span>Aggiornato · 3 giugno 2026</span>
+        <span>Aggiornato · 2 dicembre 2026</span>
         <span>Linguaggio semplice</span>
       </div>
 
@@ -466,7 +472,6 @@
           <p>L'app non richiede un account, un accesso o una registrazione per giocare. Non raccoglie il tuo nome, il tuo indirizzo email o altre informazioni personali identificabili.</p>
           <p>I servizi di terze parti integrati nell'app possono raccogliere dati limitati, come descritto di seguito.</p>
           <ul>
-            <li><strong>Pubblicità (Google AdMob) —</strong> l'app mostra annunci per sostenere il gioco gratuito. Google AdMob può raccogliere identificatori del dispositivo (come l'Identificatore Pubblicitario iOS / IDFA sui dispositivi Apple o l'ID pubblicità Android su Android), la posizione approssimativa e i dati di utilizzo per mostrare annunci pertinenti. Su iOS, l'app chiederà il tuo consenso tramite la richiesta App Tracking Transparency (ATT) prima che avvenga qualsiasi tracciamento tra app. Se rifiuti, continuerai a vedere annunci, ma non personalizzati. Puoi modificare la tua scelta in qualsiasi momento in Impostazioni › Privacy e sicurezza › Tracciamento su iOS, oppure Impostazioni › Google › Annunci su Android. Consulta l'<a href="https://policies.google.com/privacy">Informativa sulla privacy di Google</a>.</li>
             <li><strong>Acquisti in-app (RevenueCat) —</strong> l'app utilizza RevenueCat per gestire gli acquisti in-app facoltativi. RevenueCat può raccogliere identificatori anonimi del dispositivo e dati delle transazioni per elaborare e verificare gli acquisti. Non viene condivisa alcuna informazione personale. Consulta l'<a href="https://www.revenuecat.com/privacy/">Informativa sulla privacy di RevenueCat</a>.</li>
             <li><strong>Analisi (Firebase / Google Analytics) —</strong> l'app registra eventi di utilizzo anonimi e limitati all'istanza dell'app (come l'avvio di una partita o il completamento di una stagione) e proprietà aggregate per capire come viene giocato il gioco. Questi dati sono pseudonimi — non sono collegati a un accesso o alla tua identità reale — e Google può ricavare una posizione approssimativa dal tuo indirizzo IP. Consulta <a href="https://firebase.google.com/support/privacy">Firebase Privacy e sicurezza</a> e l'<a href="https://policies.google.com/privacy">Informativa sulla privacy di Google</a>.</li>
             <li><strong>Diagnostica di arresti anomali e prestazioni (Firebase Crashlytics &amp; Performance Monitoring) —</strong> in caso di arresto anomalo o per monitorare la stabilità, l'app invia a Google i log degli arresti, informazioni sul dispositivo e diagnostiche e un identificatore di installazione. Questo ci aiuta a correggere i bug e a migliorare le prestazioni e non viene usato per identificarti. L'app utilizza inoltre Firebase Remote Config (solo identificatore di installazione) per modificare le impostazioni da remoto. Consulta <a href="https://firebase.google.com/support/privacy">Firebase Privacy e sicurezza</a>.</li>
@@ -478,7 +483,7 @@
         <span class="doc-num">III.</span>
         <div>
           <h2>Archiviazione locale</h2>
-          <p>I dati di salvataggio — i progressi del tuo vigneto, le impostazioni e gli obiettivi — sono memorizzati localmente sul tuo dispositivo tramite l'archiviazione standard della piattaforma. Questi dati non lasciano mai il tuo dispositivo e non sono accessibili a noi né a terzi.</p>
+          <p>I dati di salvataggio — i progressi del tuo vigneto, le impostazioni e gli obiettivi — sono memorizzati localmente sul tuo dispositivo tramite l'archiviazione standard della piattaforma. Questi dati non lasciano mai il tuo dispositivo e non sono accessibili a noi né a terzi. Unica eccezione: se hai effettuato l'accesso a Game Center, gli obiettivi che ottieni vengono inviati anche a Game Center di Apple.</p>
         </div>
       </section>
 
@@ -486,17 +491,15 @@
         <span class="doc-num">IV.</span>
         <div>
           <h2>Utilizzo della rete</h2>
-          <p>L'app utilizza Google Fonts per la tipografia, il che può comportare richieste di rete per scaricare i file dei caratteri al primo avvio. Consulta le <a href="https://developers.google.com/fonts/faq/privacy">FAQ sulla privacy di Google Fonts</a>.</p>
-          <p>L'app effettua inoltre richieste di rete per caricare gli annunci (Google AdMob), verificare gli acquisti in-app (RevenueCat) e inviare dati di analisi anonimi e diagnostiche di arresti anomali/prestazioni a Firebase (Google). Il gioco vero e proprio è completamente offline e non richiede una connessione a Internet.</p>
+          <p>L'app effettua richieste di rete per verificare gli acquisti in-app (RevenueCat) e inviare dati di analisi anonimi e diagnostiche di arresti anomali/prestazioni a Firebase (Google). Consulta inoltre Firebase Remote Config (Google) per le impostazioni di gioco e, se hai effettuato l'accesso a Game Center, invia ad Apple gli obiettivi che ottieni. All'avvio l'app controlla anche Shorebird, il nostro servizio di aggiornamento, per piccoli aggiornamenti del codice del gioco. Il gioco vero e proprio è completamente offline e non richiede una connessione a Internet.</p>
         </div>
       </section>
 
       <section>
         <span class="doc-num">V.</span>
         <div>
-          <h2>Pubblicità</h2>
-          <p>L'app mostra annunci interstitial nelle pause naturali del gioco (ad esempio, tra una schermata e l'altra). Puoi rimuovere definitivamente tutti gli annunci interstitial tramite un acquisto in-app.</p>
-          <p>Gli annunci sono forniti da Google AdMob. Google può utilizzare identificatori del dispositivo e dati di utilizzo per personalizzare gli annunci. Puoi disattivare gli annunci personalizzati in qualsiasi momento. Su iOS, vai su Impostazioni › Privacy e sicurezza › Tracciamento per revocare l'autorizzazione App Tracking Transparency, oppure su Impostazioni › Privacy e sicurezza › Pubblicità di Apple per disattivare la pubblicità personalizzata di Apple a livello di sistema. Su Android, vai su Impostazioni › Google › Annunci.</p>
+          <h2>Niente pubblicità, niente tracciamento</h2>
+          <p>Vineyard Sim non mostra pubblicità e non include alcun SDK pubblicitario. L'app non accede all'identificatore pubblicitario di iOS (IDFA), non mostra la richiesta App Tracking Transparency (perché non traccia mai) e non condivide dati con broker di dati o reti pubblicitarie.</p>
         </div>
       </section>
 
@@ -504,7 +507,7 @@
         <span class="doc-num">VI.</span>
         <div>
           <h2>Privacy dei minori</h2>
-          <p>L'app non raccoglie consapevolmente informazioni personali identificabili — come nome o indirizzo email — da nessuno, compresi i minori di 13 anni. Gli identificatori di analisi e pubblicità descritti sopra sono pseudonimi e non vengono usati per identificare le persone.</p>
+          <p>L'app non raccoglie consapevolmente informazioni personali identificabili — come nome o indirizzo email — da nessuno, compresi i minori di 13 anni. Gli identificatori di analisi descritti sopra sono pseudonimi e non vengono usati per identificare le persone.</p>
         </div>
       </section>
 
@@ -514,11 +517,12 @@
           <h2>Servizi di terze parti</h2>
           <p>Vineyard Sim integra i seguenti servizi di terze parti:</p>
           <ul>
-            <li><strong>Google AdMob —</strong> distribuzione di annunci. <a href="https://policies.google.com/privacy">Informativa sulla privacy</a>.</li>
             <li><strong>RevenueCat —</strong> gestione degli acquisti in-app. <a href="https://www.revenuecat.com/privacy/">Informativa sulla privacy</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> analisi d'uso anonima. <a href="https://firebase.google.com/support/privacy">Privacy e sicurezza</a>.</li>
             <li><strong>Firebase Crashlytics &amp; Performance (Google) —</strong> report di arresti anomali e diagnostica delle prestazioni. <a href="https://firebase.google.com/support/privacy">Privacy e sicurezza</a>.</li>
-            <li><strong>Google Fonts —</strong> tipografia. <a href="https://developers.google.com/fonts/faq/privacy">FAQ sulla privacy</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> obiettivi, se hai effettuato l'accesso. <a href="https://www.apple.com/legal/privacy/">Informativa sulla privacy</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> impostazioni di gioco. <a href="https://firebase.google.com/support/privacy">Privacy e sicurezza</a>.</li>
+            <li><strong>Shorebird —</strong> aggiornamenti dell'app. <a href="https://shorebird.dev/privacy/">Informativa sulla privacy</a>.</li>
           </ul>
         </div>
       </section>

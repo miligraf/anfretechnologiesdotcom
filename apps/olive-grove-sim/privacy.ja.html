@@ -94,6 +94,10 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +122,7 @@
       <h1 class="doc-title">プライバシーポリシー</h1>
       <p class="doc-sub">Olive Farm Sim がお客様の情報をどのように扱うか。</p>
       <div class="doc-meta">
-        <span>最終更新日 · 2026年7月23日</span>
+        <span>最終更新日 · 2026年12月2日</span>
         <span>平易な言葉で説明</span>
       </div>
       <nav class="lang-row" aria-label="このポリシーの他言語版">
@@ -171,7 +175,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>ローカルストレージ</h2>
-          <p>最大3つのファームスロットにおける農園の進行状況、設定、実績などのセーブデータは、標準のプラットフォームストレージを通じてお客様のデバイスにローカルに保存されます。このデータがデバイスの外に出ることはなく、私たちや第三者がアクセスすることもできません。</p>
+          <p>最大3つのファームスロットにおける農園の進行状況、設定、実績などのセーブデータは、標準のプラットフォームストレージを通じてお客様のデバイスにローカルに保存されます。このデータがデバイスの外に出ることはなく、私たちや第三者がアクセスすることもできません。唯一の例外として、Game Centerにサインインしている場合は、獲得した実績がAppleのGame Centerにも送信されます。</p>
         </div>
       </section>
 
@@ -179,7 +183,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>ネットワークの使用</h2>
-          <p>本アプリは、アプリ内課金の確認（RevenueCat）、および匿名のアナリティクスとクラッシュ診断をFirebase（Google）に送信するためにネットワークリクエストを行います。一部のプラットフォームでは、Google Fontsを通じてフォントを読み込む場合もあります。<a href="https://developers.google.com/fonts/faq/privacy">Google Fontsプライバシーに関するよくある質問</a>をご覧ください。</p>
+          <p>本アプリは、アプリ内課金の確認（RevenueCat）、および匿名のアナリティクスとクラッシュ診断をFirebase（Google）に送信するためにネットワークリクエストを行います。また、ゲーム設定のためにFirebase Remote Config（Google）を確認し、Game Centerにサインインしている場合は、獲得した実績をAppleに送信します。また、起動時には、当社のアップデートサービスであるShorebirdに、ゲームのコードの小さな更新がないかを確認します。</p>
           <p>ゲーム本体は完全にオフラインで動作し、インターネットは不要です。</p>
         </div>
       </section>
@@ -209,7 +213,9 @@
             <li><strong>RevenueCat —</strong> アプリ内課金の管理。<a href="https://www.revenuecat.com/privacy/">プライバシーポリシー</a>。</li>
             <li><strong>Firebase Analytics（Google）—</strong> 匿名の利用状況アナリティクス。<a href="https://firebase.google.com/support/privacy">プライバシーとセキュリティ</a>。</li>
             <li><strong>Firebase Crashlytics（Google）—</strong> クラッシュレポート。<a href="https://firebase.google.com/support/privacy">プライバシーとセキュリティ</a>。</li>
-            <li><strong>Google Fonts —</strong> タイポグラフィ。<a href="https://developers.google.com/fonts/faq/privacy">プライバシーに関するよくある質問</a>。</li>
+            <li><strong>Game Center（Apple）—</strong> 実績（サインインしている場合）。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Firebase Remote Config（Google）—</strong> ゲーム設定。<a href="https://firebase.google.com/support/privacy">プライバシーとセキュリティ</a>。</li>
+            <li><strong>Shorebird —</strong> アプリのアップデート。<a href="https://shorebird.dev/privacy/">プライバシーポリシー</a>。</li>
           </ul>
         </div>
       </section>

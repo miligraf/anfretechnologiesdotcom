@@ -94,6 +94,10 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +122,7 @@
       <h1 class="doc-title">Privacy Policy</h1>
       <p class="doc-sub">How Olive Farm Sim handles your information.</p>
       <div class="doc-meta">
-        <span>Last updated · Jul 23, 2026</span>
+        <span>Last updated · Dec 2, 2026</span>
         <span>Plain language</span>
       </div>
       <nav class="lang-row" aria-label="This policy in other languages">
@@ -171,7 +175,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Local storage</h2>
-          <p>Game save data — your grove's progress across up to three estate slots, settings, and achievements — is stored locally on your device using standard platform storage. This data never leaves your device and is not accessible to us or any third party.</p>
+          <p>Game save data — your grove's progress across up to three estate slots, settings, and achievements — is stored locally on your device using standard platform storage. This data never leaves your device and is not accessible to us or any third party. The one exception: if you are signed in to Game Center, the achievements you earn are also sent to Apple's Game Center.</p>
         </div>
       </section>
 
@@ -179,7 +183,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>Network usage</h2>
-          <p>The app makes network requests to verify in-app purchases (RevenueCat) and to send anonymous analytics and crash diagnostics to Firebase (Google). The app may also load fonts via Google Fonts on some platforms; see the <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts Privacy FAQ</a>.</p>
+          <p>The app makes network requests to verify in-app purchases (RevenueCat) and to send anonymous analytics and crash diagnostics to Firebase (Google). It also checks Firebase Remote Config (Google) for game settings and, if you are signed in to Game Center, reports the achievements you earn to Apple. At launch the app also checks Shorebird, our update service, for small updates to the game's code.</p>
           <p>Core gameplay is fully offline and does not require an internet connection.</p>
         </div>
       </section>
@@ -209,7 +213,9 @@
             <li><strong>RevenueCat —</strong> in-app purchase management. <a href="https://www.revenuecat.com/privacy/">Privacy policy</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> anonymous usage analytics. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> crash reporting. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
-            <li><strong>Google Fonts —</strong> typography. <a href="https://developers.google.com/fonts/faq/privacy">Privacy FAQ</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> achievements, if you are signed in. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> game settings. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
+            <li><strong>Shorebird —</strong> app updates. <a href="https://shorebird.dev/privacy/">Privacy policy</a>.</li>
           </ul>
         </div>
       </section>

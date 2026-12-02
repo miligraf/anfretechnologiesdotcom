@@ -94,6 +94,11 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+      .doc-title { -webkit-hyphens: auto; hyphens: auto; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +123,7 @@
       <h1 class="doc-title">Datenschutzerklärung</h1>
       <p class="doc-sub">Wie Olive Farm Sim mit Ihren Daten umgeht.</p>
       <div class="doc-meta">
-        <span>Zuletzt aktualisiert · Jul 23, 2026</span>
+        <span>Zuletzt aktualisiert · 2. Dezember 2026</span>
         <span>In klarer Sprache</span>
       </div>
       <nav class="lang-row" aria-label="Diese Richtlinie in anderen Sprachen">
@@ -171,7 +176,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Lokale Speicherung</h2>
-          <p>Spielstände — der Fortschritt Ihres Hains in bis zu drei Gutshof-Slots, Einstellungen und Erfolge — werden lokal auf Ihrem Gerät im Standardspeicher der Plattform abgelegt. Diese Daten verlassen Ihr Gerät nie und sind weder für uns noch für Dritte zugänglich.</p>
+          <p>Spielstände — der Fortschritt Ihres Hains in bis zu drei Gutshof-Slots, Einstellungen und Erfolge — werden lokal auf Ihrem Gerät im Standardspeicher der Plattform abgelegt. Diese Daten verlassen Ihr Gerät nie und sind weder für uns noch für Dritte zugänglich. Die einzige Ausnahme: Wenn Sie bei Game Center angemeldet sind, werden Ihre freigeschalteten Erfolge auch an Apples Game Center übermittelt.</p>
         </div>
       </section>
 
@@ -179,7 +184,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>Netzwerknutzung</h2>
-          <p>Die App stellt Netzwerkanfragen, um In-App-Käufe zu verifizieren (RevenueCat) und um anonyme Analyse- und Absturzdaten an Firebase (Google) zu senden. Auf einigen Plattformen kann die App außerdem Schriften über Google Fonts laden; siehe die <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts Privacy FAQ</a>.</p>
+          <p>Die App stellt Netzwerkanfragen, um In-App-Käufe zu verifizieren (RevenueCat) und um anonyme Analyse- und Absturzdaten an Firebase (Google) zu senden. Außerdem ruft sie Spieleinstellungen über Firebase Remote Config (Google) ab und meldet, wenn Sie bei Game Center angemeldet sind, Ihre freigeschalteten Erfolge an Apple. Beim Start prüft die App außerdem bei Shorebird, unserem Update-Dienst, ob kleine Updates für den Spielcode vorliegen.</p>
           <p>Das eigentliche Spiel läuft vollständig offline und benötigt keine Internetverbindung.</p>
         </div>
       </section>
@@ -209,7 +214,9 @@
             <li><strong>RevenueCat —</strong> Verwaltung von In-App-Käufen. <a href="https://www.revenuecat.com/privacy/">Datenschutzerklärung</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> anonyme Nutzungsanalyse. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> Absturzberichte. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
-            <li><strong>Google Fonts —</strong> Typografie. <a href="https://developers.google.com/fonts/faq/privacy">Privacy FAQ</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> Erfolge, wenn Sie angemeldet sind. <a href="https://www.apple.com/legal/privacy/">Datenschutzrichtlinie</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> Spieleinstellungen. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
+            <li><strong>Shorebird —</strong> App-Updates. <a href="https://shorebird.dev/privacy/">Datenschutzrichtlinie</a>.</li>
           </ul>
         </div>
       </section>

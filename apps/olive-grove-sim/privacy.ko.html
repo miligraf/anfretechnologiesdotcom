@@ -94,6 +94,10 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +122,7 @@
       <h1 class="doc-title">개인정보처리방침</h1>
       <p class="doc-sub">Olive Farm Sim이 귀하의 정보를 처리하는 방식.</p>
       <div class="doc-meta">
-        <span>최종 업데이트 · 2026년 7월 23일</span>
+        <span>최종 업데이트 · 2026년 12월 2일</span>
         <span>이해하기 쉬운 언어</span>
       </div>
       <nav class="lang-row" aria-label="이 정책의 다른 언어 버전">
@@ -171,7 +175,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>로컬 저장소</h2>
-          <p>최대 세 개의 농장 슬롯에 걸친 농원 진행 상황, 설정, 업적 등 저장 데이터는 표준 플랫폼 저장소를 통해 귀하의 기기에 로컬로 저장됩니다. 이 데이터는 귀하의 기기를 벗어나지 않으며 저희나 제3자가 접근할 수 없습니다.</p>
+          <p>최대 세 개의 농장 슬롯에 걸친 농원 진행 상황, 설정, 업적 등 저장 데이터는 표준 플랫폼 저장소를 통해 귀하의 기기에 로컬로 저장됩니다. 이 데이터는 귀하의 기기를 벗어나지 않으며 저희나 제3자가 접근할 수 없습니다. 단 한 가지 예외로, Game Center에 로그인되어 있으면 획득한 업적이 Apple의 Game Center에도 전송됩니다.</p>
         </div>
       </section>
 
@@ -179,7 +183,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>네트워크 사용</h2>
-          <p>본 앱은 인앱 구매를 확인하기 위해(RevenueCat), 그리고 익명의 분석 및 충돌 진단 정보를 Firebase(Google)로 전송하기 위해 네트워크 요청을 수행합니다. 일부 플랫폼에서는 Google Fonts를 통해 글꼴을 불러올 수도 있습니다. <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts 개인정보 FAQ</a>를 참조하세요.</p>
+          <p>본 앱은 인앱 구매를 확인하기 위해(RevenueCat), 그리고 익명의 분석 및 충돌 진단 정보를 Firebase(Google)로 전송하기 위해 네트워크 요청을 수행합니다. 또한 게임 설정을 위해 Firebase Remote Config(Google)를 확인하며, Game Center에 로그인되어 있으면 획득한 업적을 Apple에 전송합니다. 또한 앱은 실행 시 업데이트 서비스인 Shorebird에서 게임 코드의 작은 업데이트가 있는지 확인합니다.</p>
           <p>게임 자체는 완전히 오프라인으로 작동하며 인터넷이 필요하지 않습니다.</p>
         </div>
       </section>
@@ -209,7 +213,9 @@
             <li><strong>RevenueCat —</strong> 인앱 구매 관리. <a href="https://www.revenuecat.com/privacy/">개인정보처리방침</a>.</li>
             <li><strong>Firebase Analytics(Google) —</strong> 익명 사용 분석. <a href="https://firebase.google.com/support/privacy">개인정보 및 보안</a>.</li>
             <li><strong>Firebase Crashlytics(Google) —</strong> 충돌 보고. <a href="https://firebase.google.com/support/privacy">개인정보 및 보안</a>.</li>
-            <li><strong>Google Fonts —</strong> 타이포그래피. <a href="https://developers.google.com/fonts/faq/privacy">개인정보 FAQ</a>.</li>
+            <li><strong>Game Center(Apple) —</strong> 업적(로그인한 경우). <a href="https://www.apple.com/legal/privacy/">개인정보처리방침</a>.</li>
+            <li><strong>Firebase Remote Config(Google) —</strong> 게임 설정. <a href="https://firebase.google.com/support/privacy">개인정보 및 보안</a>.</li>
+            <li><strong>Shorebird —</strong> 앱 업데이트. <a href="https://shorebird.dev/privacy/">개인정보처리방침</a>.</li>
           </ul>
         </div>
       </section>

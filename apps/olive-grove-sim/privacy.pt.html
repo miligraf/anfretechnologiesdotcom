@@ -94,6 +94,10 @@
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
     .footer-links { display: flex; gap: 1.2rem; }
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
+    }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -118,7 +122,7 @@
       <h1 class="doc-title">Política de Privacidade</h1>
       <p class="doc-sub">Como o Olive Farm Sim trata as suas informações.</p>
       <div class="doc-meta">
-        <span>Última atualização · Jul 23, 2026</span>
+        <span>Última atualização · 2 de dezembro de 2026</span>
         <span>Linguagem simples</span>
       </div>
       <nav class="lang-row" aria-label="Esta política em outros idiomas">
@@ -171,7 +175,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Armazenamento local</h2>
-          <p>Os dados salvos do jogo — o progresso do seu olival em até três espaços de propriedade, as configurações e as conquistas — ficam armazenados localmente no seu dispositivo, no armazenamento padrão da plataforma. Esses dados nunca saem do seu dispositivo e não são acessíveis a nós nem a terceiros.</p>
+          <p>Os dados salvos do jogo — o progresso do seu olival em até três espaços de propriedade, as configurações e as conquistas — ficam armazenados localmente no seu dispositivo, no armazenamento padrão da plataforma. Esses dados nunca saem do seu dispositivo e não são acessíveis a nós nem a terceiros. A única exceção: se você estiver conectado ao Game Center, as conquistas que você ganhar também são enviadas ao Game Center da Apple.</p>
         </div>
       </section>
 
@@ -179,7 +183,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>Uso de rede</h2>
-          <p>O app faz solicitações de rede para verificar compras no app (RevenueCat) e para enviar análises anônimas e diagnósticos de falhas ao Firebase (Google). Em algumas plataformas, o app também pode carregar fontes via Google Fonts; consulte as <a href="https://developers.google.com/fonts/faq/privacy">Perguntas frequentes sobre privacidade do Google Fonts</a>.</p>
+          <p>O app faz solicitações de rede para verificar compras no app (RevenueCat) e para enviar análises anônimas e diagnósticos de falhas ao Firebase (Google). Ele também consulta o Firebase Remote Config (Google) para obter configurações do jogo e, se você estiver conectado ao Game Center, envia à Apple as conquistas que você ganhar. Ao abrir, o app também consulta o Shorebird, nosso serviço de atualização, em busca de pequenas atualizações do código do jogo.</p>
           <p>O jogo em si funciona totalmente offline e não exige conexão com a internet.</p>
         </div>
       </section>
@@ -209,7 +213,9 @@
             <li><strong>RevenueCat —</strong> gerenciamento de compras no app. <a href="https://www.revenuecat.com/privacy/">Política de privacidade</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> análises de uso anônimas. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> relatórios de falhas. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
-            <li><strong>Google Fonts —</strong> tipografia. <a href="https://developers.google.com/fonts/faq/privacy">Perguntas frequentes sobre privacidade</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> conquistas, se você estiver conectado. <a href="https://www.apple.com/legal/privacy/">Política de privacidade</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> configurações do jogo. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
+            <li><strong>Shorebird —</strong> atualizações do app. <a href="https://shorebird.dev/privacy/">Política de privacidade</a>.</li>
           </ul>
         </div>
       </section>
