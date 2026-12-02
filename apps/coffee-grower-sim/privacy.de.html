@@ -374,6 +374,13 @@
       .nav { flex-wrap: wrap; }
       .doc-body section { grid-template-columns: 1fr; gap: 0.25rem; }
       .doc-num { font-size: 1.15rem; }
+      h1.doc-title { -webkit-hyphens: auto; hyphens: auto; }
+    }
+
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      a.email-reveal { max-width: 100%; padding: 0.7rem 0.9rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+      .footer-links { flex-wrap: wrap; row-gap: 0.4rem; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -415,7 +422,7 @@
       <h1 class="doc-title">Datenschutzrichtlinie</h1>
       <p class="doc-sub">Wie Coffee Farm Sim mit deinen Daten umgeht.</p>
       <div class="doc-meta">
-        <span>Aktualisiert · 5. Juni 2026</span>
+        <span>Aktualisiert · 2. Dezember 2026</span>
         <span>Verständliche Sprache</span>
       </div>
       <nav class="lang-row" aria-label="Diese Richtlinie in anderen Sprachen">
@@ -448,7 +455,6 @@
           <p>Die App erfordert kein Konto, keine Anmeldung und keine Registrierung, um zu spielen. Sie erfasst weder deinen Namen noch deine E-Mail-Adresse oder andere personenbezogene Daten.</p>
           <p>In die App integrierte Drittanbieterdienste können wie unten beschrieben begrenzte Daten erfassen.</p>
           <ul>
-            <li><strong>Werbung (Google AdMob) —</strong> die App zeigt Werbung an, um das kostenlose Spielen zu finanzieren. Google AdMob kann Gerätekennungen (wie den iOS-Werbe-Identifier / IDFA auf Apple-Geräten oder die Android-Werbe-ID auf Android), den ungefähren Standort und Nutzungsdaten erfassen, um relevante Werbung auszuspielen. Unter iOS fragt die App über den App-Tracking-Transparency-(ATT-)Dialog deine Erlaubnis ab, bevor ein app-übergreifendes Tracking stattfindet. Wenn du ablehnst, siehst du weiterhin Werbung, jedoch nicht personalisiert. Du kannst deine Entscheidung jederzeit ändern: unter iOS via Einstellungen › Datenschutz &amp; Sicherheit › Tracking oder unter Android via Einstellungen › Google › Anzeigen. Siehe die <a href="https://policies.google.com/privacy">Google-Datenschutzerklärung</a>.</li>
             <li><strong>In-App-Käufe (RevenueCat) —</strong> die App nutzt RevenueCat zur Verwaltung optionaler In-App-Käufe. RevenueCat kann anonyme Gerätekennungen und Transaktionsdaten erfassen, um Käufe zu verarbeiten und zu verifizieren. Es werden keine personenbezogenen Daten weitergegeben. Siehe die <a href="https://www.revenuecat.com/privacy/">RevenueCat-Datenschutzerklärung</a>.</li>
             <li><strong>Analyse (Firebase / Google Analytics) —</strong> die App erfasst anonyme, auf die App-Instanz beschränkte Nutzungsereignisse (etwa das Starten eines Spiels oder das Abschließen einer Saison) sowie aggregierte Eigenschaften, um zu verstehen, wie das Spiel gespielt wird. Diese Daten sind pseudonym – sie sind nicht mit einem Login oder deiner echten Identität verknüpft – und Google kann aus deiner IP-Adresse einen ungefähren Standort ableiten. Siehe <a href="https://firebase.google.com/support/privacy">Firebase – Datenschutz &amp; Sicherheit</a> und die <a href="https://policies.google.com/privacy">Google-Datenschutzerklärung</a>.</li>
             <li><strong>Absturzdiagnose (Firebase Crashlytics) —</strong> bei einem Absturz sendet die App Absturzprotokolle, Geräte- und Diagnoseinformationen sowie eine Installationskennung an Google. Das hilft uns, Fehler zu beheben, und dient nicht dazu, dich zu identifizieren. Die App nutzt außerdem Firebase Remote Config (nur Installationskennung), um Einstellungen aus der Ferne anzupassen. Siehe <a href="https://firebase.google.com/support/privacy">Firebase – Datenschutz &amp; Sicherheit</a>.</li>
@@ -460,7 +466,7 @@
         <span class="doc-num">iii.</span>
         <div>
           <h2>Lokale Speicherung</h2>
-          <p>Spielstände – dein Farmfortschritt, deine Einstellungen und Erfolge – werden lokal auf deinem Gerät über den Standardspeicher der Plattform gespeichert. Diese Daten verlassen dein Gerät nie und sind weder für uns noch für Dritte zugänglich.</p>
+          <p>Spielstände – dein Farmfortschritt, deine Einstellungen und Erfolge – werden lokal auf deinem Gerät über den Standardspeicher der Plattform gespeichert. Diese Daten verlassen dein Gerät nie und sind weder für uns noch für Dritte zugänglich. Die einzige Ausnahme: Wenn du bei Game Center angemeldet bist, werden deine freigeschalteten Erfolge auch an Apples Game Center übermittelt.</p>
         </div>
       </section>
 
@@ -468,17 +474,15 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Netzwerknutzung</h2>
-          <p>Die App verwendet Google Fonts für die Typografie, was beim ersten Start Netzwerkanfragen zum Herunterladen von Schriftdateien auslösen kann. Siehe die <a href="https://developers.google.com/fonts/faq/privacy">Datenschutz-FAQ von Google Fonts</a>.</p>
-          <p>Die App stellt außerdem Netzwerkanfragen, um Werbung zu laden (Google AdMob), In-App-Käufe zu verifizieren (RevenueCat) und anonyme Analyse- sowie Absturzdiagnosedaten an Firebase (Google) zu senden. Das eigentliche Spiel funktioniert vollständig offline und erfordert keine Internetverbindung.</p>
+          <p>Die App stellt Netzwerkanfragen, um In-App-Käufe zu verifizieren (RevenueCat) und anonyme Analyse- sowie Absturzdiagnosedaten an Firebase (Google) zu senden. Außerdem ruft sie Spieleinstellungen über Firebase Remote Config (Google) ab und meldet, wenn du bei Game Center angemeldet bist, deine freigeschalteten Erfolge an Apple. Beim Start prüft die App außerdem bei Shorebird, unserem Update-Dienst, ob kleine Updates für den Spielcode vorliegen. Das eigentliche Spiel funktioniert vollständig offline und erfordert keine Internetverbindung.</p>
         </div>
       </section>
 
       <section>
         <span class="doc-num">v.</span>
         <div>
-          <h2>Werbung</h2>
-          <p>Die App zeigt Interstitial-Werbung bei natürlichen Pausen im Spielverlauf (z. B. zwischen Spielbildschirmen). Eine optionale belohnte Anzeige ermöglicht es dir, Marktinformationen anzusehen, wenn du dir dafür eine Anzeige ansiehst. Du kannst alle Interstitial-Anzeigen dauerhaft über einen In-App-Kauf entfernen.</p>
-          <p>Die Werbung wird von Google AdMob ausgeliefert. Google kann Gerätekennungen und Nutzungsdaten verwenden, um Werbung zu personalisieren. Du kannst personalisierte Werbung jederzeit deaktivieren. Gehe unter iOS zu Einstellungen › Datenschutz &amp; Sicherheit › Tracking, um die App-Tracking-Transparency-Erlaubnis zu widerrufen, oder zu Einstellungen › Datenschutz &amp; Sicherheit › Apple Werbung, um Apples personalisierte Werbung systemweit zu deaktivieren. Gehe unter Android zu Einstellungen › Google › Anzeigen.</p>
+          <h2>Keine Werbung, kein Tracking</h2>
+          <p>Coffee Farm Sim zeigt keine Werbung an und enthält kein Werbe-SDK. Die App greift nicht auf die iOS-Werbekennung (IDFA) zu, zeigt keine App-Tracking-Transparency-Abfrage an (weil sie niemals trackt) und teilt keine Daten mit Datenhändlern oder Werbenetzwerken.</p>
         </div>
       </section>
 
@@ -486,7 +490,7 @@
         <span class="doc-num">vi.</span>
         <div>
           <h2>Privatsphäre von Kindern</h2>
-          <p>Die App erfasst wissentlich von niemandem personenbezogene Daten – etwa Namen oder E-Mail-Adresse –, auch nicht von Kindern unter 13 Jahren. Die oben beschriebenen Analyse- und Werbekennungen sind pseudonym und werden nicht zur Identifizierung von Personen verwendet. Die App ist für alle Altersgruppen geeignet.</p>
+          <p>Die App erfasst wissentlich von niemandem personenbezogene Daten – etwa Namen oder E-Mail-Adresse –, auch nicht von Kindern unter 13 Jahren. Die oben beschriebenen Analysekennungen sind pseudonym und werden nicht zur Identifizierung von Personen verwendet. Die App ist für alle Altersgruppen geeignet.</p>
         </div>
       </section>
 
@@ -496,11 +500,12 @@
           <h2>Drittanbieterdienste</h2>
           <p>Coffee Farm Sim bindet die folgenden Drittanbieterdienste ein:</p>
           <ul>
-            <li><strong>Google AdMob —</strong> Werbeauslieferung. <a href="https://policies.google.com/privacy">Datenschutzerklärung</a>.</li>
             <li><strong>RevenueCat —</strong> Verwaltung von In-App-Käufen. <a href="https://www.revenuecat.com/privacy/">Datenschutzerklärung</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> anonyme Nutzungsanalyse. <a href="https://firebase.google.com/support/privacy">Datenschutz &amp; Sicherheit</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> Absturzberichte. <a href="https://firebase.google.com/support/privacy">Datenschutz &amp; Sicherheit</a>.</li>
-            <li><strong>Google Fonts —</strong> Typografie. <a href="https://developers.google.com/fonts/faq/privacy">Datenschutz-FAQ</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> Erfolge, wenn du angemeldet bist. <a href="https://www.apple.com/legal/privacy/">Datenschutzerklärung</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> Spieleinstellungen. <a href="https://firebase.google.com/support/privacy">Datenschutz &amp; Sicherheit</a>.</li>
+            <li><strong>Shorebird —</strong> App-Updates. <a href="https://shorebird.dev/privacy/">Datenschutzerklärung</a>.</li>
           </ul>
         </div>
       </section>

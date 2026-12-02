@@ -376,6 +376,12 @@
       .doc-num { font-size: 1.15rem; }
     }
 
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      a.email-reveal { max-width: 100%; padding: 0.7rem 0.9rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+      .footer-links { flex-wrap: wrap; row-gap: 0.4rem; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -415,7 +421,7 @@
       <h1 class="doc-title">隐私政策</h1>
       <p class="doc-sub">Coffee Farm Sim 如何处理你的信息。</p>
       <div class="doc-meta">
-        <span>更新于 · 2026年6月5日</span>
+        <span>更新于 · 2026年12月2日</span>
         <span>通俗易懂</span>
       </div>
       <nav class="lang-row" aria-label="本政策的其他语言版本">
@@ -448,7 +454,6 @@
           <p>本应用无需账号、登录或注册即可游玩。它不会收集你的姓名、电子邮件地址或其他个人身份信息。</p>
           <p>应用内集成的第三方服务可能会收集下列有限的数据。</p>
           <ul>
-            <li><strong>广告（Google AdMob）—</strong> 为支持免费游玩，本应用会展示广告。Google AdMob 可能会收集设备标识符（如 Apple 设备上的 IDFA、Android 上的 Android 广告 ID）、大致位置和使用数据，以展示相关广告。在 iOS 上，应用会在进行任何跨应用追踪之前，通过“应用跟踪透明度”（ATT）提示征求你的许可。若你拒绝，仍可看到广告，但不会是个性化广告。你可以随时在 iOS 的“设置 › 隐私与安全性 › 跟踪”或 Android 的“设置 › Google › 广告”中更改此选择。请参阅 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</li>
             <li><strong>应用内购买（RevenueCat）—</strong> 本应用使用 RevenueCat 管理可选的应用内购买。RevenueCat 可能会收集匿名设备标识符和交易数据，用于处理和验证购买。不会共享任何个人信息。请参阅 <a href="https://www.revenuecat.com/privacy/">RevenueCat 隐私权政策</a>。</li>
             <li><strong>分析（Firebase / Google Analytics）—</strong> 为了解玩法，应用会记录匿名且仅限于该应用实例的使用事件（如开始游戏或完成一个赛季）以及汇总属性。这些数据经过假名化处理——不与登录信息或你的真实身份关联——但 Google 可能会根据你的 IP 地址推断大致位置。请参阅 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>及 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</li>
             <li><strong>崩溃诊断（Firebase Crashlytics）—</strong> 当应用崩溃时，会向 Google 发送崩溃日志、设备与诊断信息以及安装标识符。这有助于我们修复错误，不会用于识别你的身份。应用还会使用 Firebase Remote Config（仅安装标识符）来远程调整配置。请参阅 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
@@ -460,7 +465,7 @@
         <span class="doc-num">iii.</span>
         <div>
           <h2>本地存储</h2>
-          <p>游戏数据——你的农场进度、设置与成就——通过标准平台存储机制保存在你的设备本地。这些数据永远不会离开你的设备，我们和第三方均无法访问。</p>
+          <p>游戏数据——你的农场进度、设置与成就——通过标准平台存储机制保存在你的设备本地。这些数据永远不会离开你的设备，我们和第三方均无法访问。唯一的例外：如果你已登录 Game Center，你获得的成就也会发送到 Apple 的 Game Center。</p>
         </div>
       </section>
 
@@ -468,17 +473,15 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>网络使用</h2>
-          <p>本应用使用 Google Fonts 提供排版字体，首次启动时可能会产生下载字体文件的网络请求。请参阅 <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts 隐私常见问题</a>。</p>
-          <p>本应用还会发出网络请求，用于加载广告（Google AdMob）、验证应用内购买（RevenueCat），以及向 Firebase（Google）发送匿名分析数据和崩溃诊断信息。游戏本身完全可离线运行，无需联网。</p>
+          <p>本应用会发出网络请求，用于验证应用内购买（RevenueCat），以及向 Firebase（Google）发送匿名分析数据和崩溃诊断信息。它还会向 Firebase Remote Config（Google）获取游戏设置；如果你已登录 Game Center，还会把你获得的成就发送给 Apple。应用启动时，还会向我们的更新服务 Shorebird 检查是否有针对游戏代码的小更新。游戏本身完全可离线运行，无需联网。</p>
         </div>
       </section>
 
       <section>
         <span class="doc-num">v.</span>
         <div>
-          <h2>广告</h2>
-          <p>本应用会在游戏的自然间隔（例如切换画面之间）展示插页广告。可选的激励广告让你在观看广告后查看市场信息。你可以通过应用内购买永久移除所有插页广告。</p>
-          <p>广告由 Google AdMob 提供。Google 可能会使用设备标识符和使用数据来个性化广告。你可以随时关闭个性化广告。在 iOS 上，前往“设置 › 隐私与安全性 › 跟踪”撤销“应用跟踪透明度”授权，或前往“设置 › 隐私与安全性 › Apple 广告”关闭系统级 Apple 个性化广告。在 Android 上，请前往“设置 › Google › 广告”。</p>
+          <h2>无广告，无追踪</h2>
+          <p>Coffee Farm Sim 不展示任何广告，也不包含任何广告 SDK。本应用不会访问 iOS 广告标识符（IDFA），不会显示应用跟踪透明度提示（因为它从不进行追踪），也不会与数据代理商或广告网络共享数据。</p>
         </div>
       </section>
 
@@ -486,7 +489,7 @@
         <span class="doc-num">vi.</span>
         <div>
           <h2>儿童隐私</h2>
-          <p>本应用不会故意收集任何人（包括 13 岁以下儿童）的姓名、电子邮件地址等个人身份信息。上述分析和广告标识符均经过假名化处理，不用于识别个人身份。本应用适合所有年龄段的用户。</p>
+          <p>本应用不会故意收集任何人（包括 13 岁以下儿童）的姓名、电子邮件地址等个人身份信息。上述分析标识符均经过假名化处理，不用于识别个人身份。本应用适合所有年龄段的用户。</p>
         </div>
       </section>
 
@@ -496,11 +499,12 @@
           <h2>第三方服务</h2>
           <p>Coffee Farm Sim 集成了以下第三方服务：</p>
           <ul>
-            <li><strong>Google AdMob —</strong> 广告投放。<a href="https://policies.google.com/privacy">隐私权政策</a>。</li>
             <li><strong>RevenueCat —</strong> 应用内购买管理。<a href="https://www.revenuecat.com/privacy/">隐私权政策</a>。</li>
             <li><strong>Firebase Analytics（Google）—</strong> 匿名使用情况分析。<a href="https://firebase.google.com/support/privacy">隐私与安全</a>。</li>
             <li><strong>Firebase Crashlytics（Google）—</strong> 崩溃报告。<a href="https://firebase.google.com/support/privacy">隐私与安全</a>。</li>
-            <li><strong>Google Fonts —</strong> 排版字体。<a href="https://developers.google.com/fonts/faq/privacy">隐私常见问题</a>。</li>
+            <li><strong>Game Center（Apple）—</strong> 成就（如已登录）。<a href="https://www.apple.com/legal/privacy/">隐私权政策</a>。</li>
+            <li><strong>Firebase Remote Config（Google）—</strong> 游戏设置。<a href="https://firebase.google.com/support/privacy">隐私与安全</a>。</li>
+            <li><strong>Shorebird —</strong> 应用更新。<a href="https://shorebird.dev/privacy/">隐私权政策</a>。</li>
           </ul>
         </div>
       </section>

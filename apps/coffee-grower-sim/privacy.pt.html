@@ -376,6 +376,12 @@
       .doc-num { font-size: 1.15rem; }
     }
 
+    @media (max-width: 359px) {
+      .doc-body section > div { min-width: 0; }
+      a.email-reveal { max-width: 100%; padding: 0.7rem 0.9rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+      .footer-links { flex-wrap: wrap; row-gap: 0.4rem; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -415,7 +421,7 @@
       <h1 class="doc-title">Política de privacidade</h1>
       <p class="doc-sub">Como o Coffee Farm Sim trata as suas informações.</p>
       <div class="doc-meta">
-        <span>Atualizado · 5 de junho de 2026</span>
+        <span>Atualizado · 2 de dezembro de 2026</span>
         <span>Linguagem clara</span>
       </div>
       <nav class="lang-row" aria-label="Esta política em outros idiomas">
@@ -448,7 +454,6 @@
           <p>O app não exige conta, login ou cadastro para jogar. Ele não coleta o seu nome, endereço de e-mail ou outras informações de identificação pessoal.</p>
           <p>Os serviços de terceiros integrados ao app podem coletar dados limitados, conforme descrito abaixo.</p>
           <ul>
-            <li><strong>Publicidade (Google AdMob) —</strong> o app exibe anúncios para manter o jogo gratuito. O Google AdMob pode coletar identificadores do dispositivo (como o Identificador de Publicidade do iOS / IDFA em dispositivos Apple, ou o ID de Publicidade do Android no Android), localização aproximada e dados de uso para exibir anúncios relevantes. No iOS, o app solicitará a sua permissão por meio do aviso App Tracking Transparency (ATT) antes de qualquer rastreamento entre apps. Se você recusar, continuará vendo anúncios, mas eles não serão personalizados. Você pode mudar a sua decisão a qualquer momento em Ajustes › Privacidade e Segurança › Rastreamento no iOS, ou Configurações › Google › Anúncios no Android. Consulte a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
             <li><strong>Compras no app (RevenueCat) —</strong> o app usa o RevenueCat para gerenciar compras opcionais no app. O RevenueCat pode coletar identificadores anônimos do dispositivo e dados de transações para processar e verificar as compras. Nenhuma informação pessoal é compartilhada. Consulte a <a href="https://www.revenuecat.com/privacy/">Política de Privacidade do RevenueCat</a>.</li>
             <li><strong>Análise (Firebase / Google Analytics) —</strong> o app registra eventos de uso anônimos e restritos à instância do app (como iniciar uma partida ou concluir uma temporada) e propriedades agregadas para entender como o jogo é jogado. Esses dados são pseudônimos — não estão vinculados a um login nem à sua identidade real — e o Google pode derivar uma localização aproximada do seu endereço IP. Consulte <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança do Firebase</a> e a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
             <li><strong>Diagnóstico de falhas (Firebase Crashlytics) —</strong> quando o app trava, ele envia ao Google registros de falhas, informações do dispositivo e de diagnóstico e um identificador de instalação. Isso nos ajuda a corrigir bugs e não é usado para identificá-lo. O app também usa o Firebase Remote Config (apenas o identificador de instalação) para ajustar configurações remotamente. Consulte <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança do Firebase</a>.</li>
@@ -460,7 +465,7 @@
         <span class="doc-num">iii.</span>
         <div>
           <h2>Armazenamento local</h2>
-          <p>Os dados de salvamento — o progresso da sua fazenda, as configurações e as conquistas — são armazenados localmente no seu dispositivo usando o armazenamento padrão da plataforma. Esses dados nunca saem do seu dispositivo e não podem ser acessados por nós nem por terceiros.</p>
+          <p>Os dados de salvamento — o progresso da sua fazenda, as configurações e as conquistas — são armazenados localmente no seu dispositivo usando o armazenamento padrão da plataforma. Esses dados nunca saem do seu dispositivo e não podem ser acessados por nós nem por terceiros. A única exceção: se você estiver conectado ao Game Center, as conquistas que você ganhar também são enviadas ao Game Center da Apple.</p>
         </div>
       </section>
 
@@ -468,17 +473,15 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Uso da rede</h2>
-          <p>O app usa o Google Fonts para a tipografia, o que pode gerar solicitações de rede para baixar os arquivos de fontes no primeiro início. Consulte as <a href="https://developers.google.com/fonts/faq/privacy">Perguntas frequentes de privacidade do Google Fonts</a>.</p>
-          <p>O app também faz solicitações de rede para carregar anúncios (Google AdMob), verificar compras no app (RevenueCat) e enviar dados analíticos anônimos e diagnósticos de falhas ao Firebase (Google). O jogo em si é totalmente off-line e não exige conexão com a internet.</p>
+          <p>O app faz solicitações de rede para verificar compras no app (RevenueCat) e enviar dados analíticos anônimos e diagnósticos de falhas ao Firebase (Google). Ele também consulta o Firebase Remote Config (Google) para obter configurações do jogo e, se você estiver conectado ao Game Center, envia à Apple as conquistas que você ganhar. Ao abrir, o app também consulta o Shorebird, nosso serviço de atualização, em busca de pequenas atualizações do código do jogo. O jogo em si é totalmente off-line e não exige conexão com a internet.</p>
         </div>
       </section>
 
       <section>
         <span class="doc-num">v.</span>
         <div>
-          <h2>Publicidade</h2>
-          <p>O app exibe anúncios intersticiais nas pausas naturais do jogo (por exemplo, entre telas). Um anúncio premiado opcional permite que você veja informações de mercado em troca de assistir a um anúncio. Você pode remover todos os anúncios intersticiais permanentemente por meio de uma compra no app.</p>
-          <p>Os anúncios são fornecidos pelo Google AdMob. O Google pode usar identificadores do dispositivo e dados de uso para personalizar os anúncios. Você pode desativar os anúncios personalizados a qualquer momento. No iOS, vá em Ajustes › Privacidade e Segurança › Rastreamento para revogar a permissão do App Tracking Transparency, ou em Ajustes › Privacidade e Segurança › Publicidade da Apple para desativar a publicidade personalizada da Apple em todo o sistema. No Android, vá em Configurações › Google › Anúncios.</p>
+          <h2>Sem publicidade, sem rastreamento</h2>
+          <p>O Coffee Farm Sim não exibe anúncios e não inclui nenhum SDK de publicidade. O app não acessa o identificador de publicidade do iOS (IDFA), não apresenta o aviso do App Tracking Transparency (porque nunca rastreia) e não compartilha dados com corretores de dados nem redes de publicidade.</p>
         </div>
       </section>
 
@@ -486,7 +489,7 @@
         <span class="doc-num">vi.</span>
         <div>
           <h2>Privacidade das crianças</h2>
-          <p>O app não coleta intencionalmente informações de identificação pessoal — como nome ou endereço de e-mail — de ninguém, inclusive de crianças menores de 13 anos. Os identificadores de análise e publicidade descritos acima são pseudônimos e não são usados para identificar pessoas. O app é adequado para todas as idades.</p>
+          <p>O app não coleta intencionalmente informações de identificação pessoal — como nome ou endereço de e-mail — de ninguém, inclusive de crianças menores de 13 anos. Os identificadores de análise descritos acima são pseudônimos e não são usados para identificar pessoas. O app é adequado para todas as idades.</p>
         </div>
       </section>
 
@@ -496,11 +499,12 @@
           <h2>Serviços de terceiros</h2>
           <p>O Coffee Farm Sim integra os seguintes serviços de terceiros:</p>
           <ul>
-            <li><strong>Google AdMob —</strong> exibição de anúncios. <a href="https://policies.google.com/privacy">Política de privacidade</a>.</li>
             <li><strong>RevenueCat —</strong> gerenciamento de compras no app. <a href="https://www.revenuecat.com/privacy/">Política de privacidade</a>.</li>
             <li><strong>Firebase Analytics (Google) —</strong> análise de uso anônima. <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> relatórios de falhas. <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança</a>.</li>
-            <li><strong>Google Fonts —</strong> tipografia. <a href="https://developers.google.com/fonts/faq/privacy">Perguntas frequentes de privacidade</a>.</li>
+            <li><strong>Game Center (Apple) —</strong> conquistas, se você estiver conectado. <a href="https://www.apple.com/legal/privacy/">Política de privacidade</a>.</li>
+            <li><strong>Firebase Remote Config (Google) —</strong> configurações do jogo. <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança</a>.</li>
+            <li><strong>Shorebird —</strong> atualizações do app. <a href="https://shorebird.dev/privacy/">Política de privacidade</a>.</li>
           </ul>
         </div>
       </section>
