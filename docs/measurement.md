@@ -99,3 +99,20 @@ Current Vineyard Sim localized hero campaigns:
 All four retain `data-app="vineyard-sim"` and `data-placement="app-hero"`;
 the locale distinction is in Apple's `ct` token, not the provider-neutral
 event detail.
+
+## Smart App Banner (2026-12-08)
+
+Each game page (`apps/*/index*.html`, 30 pages) carries
+`<meta name="apple-itunes-app" content="app-id=…">`. iOS Safari shows Apple's
+own banner at the top of the page ("View" / "Open"); other browsers and
+in-app browsers ignore the tag. A tap on it is **not** a `store_click`: the
+banner is Safari's, not the page's, so no script sees it. From this date the
+GA4 `store_click` count is a floor for store visits from phones, not the
+total. The home page has three games and no banner.
+
+## Open: the `pt` provider token (2026-12-08)
+
+No store link carries `pt=`. Apple's help says a campaign needs both a
+provider token and a campaign token, and that the provider token only comes
+from App Store Connect's campaign link generator. Until `pt` is added, the
+`ct` values above are probably not recorded by App Analytics.

@@ -5,7 +5,8 @@
 Run before committing a site change (with sitemap_lastmod.py). Written 2026-12-02, when 25 of 33 pages scrolled sideways at 320 px
 and the localized pages had four FAQ entries against the English seven.
 Checks per page: JSON-LD parses; FAQPage JSON-LD (if present) says exactly what the visible FAQ says; FAQ count;
-sideways scroll at 320 and 390 px with every <details> open (prints the elements that stick out).
+sideways scroll at 320 and 390 px with every <details> open (prints the elements that stick out); on a game page, the Smart App
+Banner tag carries the app id of the page's store links.
 Exit 1 if any FAIL line was printed."""
 import html, json, os, re, sys
 from pathlib import Path
@@ -46,6 +47,9 @@ with sync_playwright() as pw:
                 fail(f'FAQPage JSON-LD ({len(ld)}) differs from the visible FAQ ({len(vis)})')
                 for i, (a, c) in enumerate(zip(ld, vis)):
                     if a != c: print('     first difference at entry', i + 1, '|', a[0][:50]); break
+        if re.fullmatch(r'apps/[^/]+/index[^/]*\.html', rel):   # Smart App Banner (iOS Safari): present, and for this page's game
+            ban = re.findall(r'<meta name="apple-itunes-app" content="app-id=(\d+)">', s); link = set(re.findall(r'apps\.apple\.com/app/[^/"]+/id(\d+)', s))
+            if len(ban) != 1 or {ban[0]} != link: fail(f'Smart App Banner app-id {ban} does not match the store links {sorted(link)}')
         lm = re.search(r'<html[^>]*lang="([^"]+)"', s)
         print('  FAQ visible %d, FAQPage JSON-LD %s, featureList %s, lang %s' % (len(vis), 'yes' if faq else 'no', feats or 'none', lm.group(1) if lm else '?'))
         for w, pg in ((320, p320), (390, p390)):
