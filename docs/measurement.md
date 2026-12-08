@@ -80,8 +80,8 @@ come from the standard `gtag("config", …)` call.
 
 ## Apple `ct` campaign token
 
-Separately from the JS hook, each App Store link's `href` carries a `?ct=`
-query parameter, e.g. `?ct=home-coffee` or `?ct=app-vineyard-hero-de`. This
+Separately from the JS hook, each App Store link's `href` carries a `ct`
+query parameter, e.g. `ct=home-coffee` or `ct=app-vineyard-hero-de`. This
 is Apple's own campaign-attribution token, read by App Store Connect/App
 Analytics on the App Store side after the user lands there — it is not read
 or set by the `store_click` JS and doesn't appear in the event `detail`. It
@@ -110,9 +110,17 @@ banner is Safari's, not the page's, so no script sees it. From this date the
 GA4 `store_click` count is a floor for store visits from phones, not the
 total. The home page has three games and no banner.
 
-## Open: the `pt` provider token (2026-12-08)
+## Apple `pt` provider token (2026-12-08)
 
-No store link carries `pt=`. Apple's help says a campaign needs both a
-provider token and a campaign token, and that the provider token only comes
-from App Store Connect's campaign link generator. Until `pt` is added, the
-`ct` values above are probably not recorded by App Analytics.
+Apple's help says a campaign needs both a provider token and a campaign
+token. The studio's provider token is **`pt=128630411`**, read on 2026-12-08
+from App Store Connect › Analytics › Campaigns › Generate a Campaign Link.
+All App Store links that carry a `ct` now have the generator's
+form: `?pt=128630411&ct=<campaign>&mt=8` (written `&amp;` inside HTML
+attributes, plain `&` in JSON-LD and `llms.txt`). A new store link needs all
+three. The JSON-LD `sameAs` links and the developer-page links stay bare: they
+identify the game or the studio and carry no campaign.
+
+App Analytics lists a campaign only once at least 5 Apple Accounts have
+installed the app through it. Before this change Vineyard's Campaigns page
+had no data (90 days to 2026-12-07).

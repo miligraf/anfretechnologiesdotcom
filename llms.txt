@@ -22,9 +22,9 @@ Last updated: 2026-12-08. Prices, versions and availability change; check the li
 
 ## App Store listings
 
-- [Coffee Farm Sim: Tycoon on the App Store](https://apps.apple.com/app/coffee-grower-sim/id6760603696?ct=llm-directory-coffee)
-- [Vineyard Sim: Wine Tycoon on the App Store](https://apps.apple.com/app/vineyard-sim/id6760923837?ct=llm-directory-vineyard)
-- [Olive Farm Sim: Oil Tycoon on the App Store](https://apps.apple.com/app/olive-farm-sim/id6777821576?ct=llm-directory-olive)
+- [Coffee Farm Sim: Tycoon on the App Store](https://apps.apple.com/app/coffee-grower-sim/id6760603696?pt=128630411&ct=llm-directory-coffee&mt=8)
+- [Vineyard Sim: Wine Tycoon on the App Store](https://apps.apple.com/app/vineyard-sim/id6760923837?pt=128630411&ct=llm-directory-vineyard&mt=8)
+- [Olive Farm Sim: Oil Tycoon on the App Store](https://apps.apple.com/app/olive-farm-sim/id6777821576?pt=128630411&ct=llm-directory-olive&mt=8)
 - [All games by Anfre Technologies LLC on the App Store](https://apps.apple.com/developer/anfre-technologies-llc/id1885264373)
 
 ## Studio
