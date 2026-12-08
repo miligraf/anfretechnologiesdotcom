@@ -6,11 +6,14 @@ Run before committing a site change (with sitemap_lastmod.py). Written 2026-12-0
 and the localized pages had four FAQ entries against the English seven.
 Checks per page: JSON-LD parses; FAQPage JSON-LD (if present) says exactly what the visible FAQ says; FAQ count;
 sideways scroll at 320 and 390 px with every <details> open (prints the elements that stick out); on a game page, the Smart App
-Banner tag carries the app id of the page's store links.
+Banner tag carries the app id of the page's store links. Once per run: llms.txt's «Last updated» is not older than the newest
+English game page (its last commit, or today if uncommitted), the rule the portfolio's studio_site_health.py applies after the push.
 Exit 1 if any FAIL line was printed."""
 import html, json, os, re, sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+sys.dont_write_bytecode = True
+from sitemap_lastmod import last_date
 ROOT = Path(__file__).resolve().parent.parent
 JS = """() => { document.querySelectorAll('details').forEach(x => x.open = true);
  const W = document.documentElement.clientWidth; const out = [];
@@ -57,4 +60,9 @@ with sync_playwright() as pw:
             if r['over'] > 0: fail(f'{w} px: scrolls sideways by {r["over"]} px: {r["els"]}')
     b.close()
 if sys.argv[1] != '--all' and len(set(counts.values())) > 1: fail(f'FAQ counts differ between languages: {counts}')
+upd = re.search(r'Last updated: (\d{4}-\d{2}-\d{2})', (ROOT/'llms.txt').read_text())
+new, page = max((last_date(f), str(f.relative_to(ROOT))) for f in ROOT.glob('apps/*/index.html'))
+print('llms.txt')
+if not upd: fail('no «Last updated: YYYY-MM-DD» line')
+elif upd.group(1) < new: fail(f'«Last updated» {upd.group(1)} is older than {page} ({new}): re-check its facts and set the date in the same commit')
 print('FAILS:', fails); sys.exit(1 if fails else 0)
