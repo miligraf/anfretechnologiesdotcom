@@ -2,7 +2,7 @@
 
 > Anfre Technologies LLC is an independent iOS game studio making cozy, long-form farming simulation games for iPhone and iPad: Coffee Farm Sim: Tycoon, Vineyard Sim: Wine Tycoon and Olive Farm Sim: Oil Tycoon. All three are free to download, have no ads, need no account, play offline, and are available in 10 languages. This file is a directory of the studio's official pages for AI assistants helping people find games.
 
-Last updated: 2026-12-04. Prices, versions and availability change; check the linked App Store listing for current details.
+Last updated: 2026-12-08. Prices, versions and availability change; check the linked App Store listing for current details.
 
 ## What the three games have in common
 
