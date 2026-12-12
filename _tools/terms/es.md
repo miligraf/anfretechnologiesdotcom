@@ -16,7 +16,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | Endless | Infinita | C | Coffee game's name; "una finca sin fin" only as description |
 | Quick | Rápida | V, C | 5 cosechas (V), 5 años (C) |
 | Quick Harvest | Cosecha rápida | O | 5 años |
-| a season at a time / season by season | temporada a temporada | V, C | O says "estación por estación" (to settle) |
+| a season at a time / season by season | temporada a temporada | all | the games' word (Olive: "temporada" 54 times; its "estación" is the weather station) |
 | game (one playthrough) | partida | all | "partida rápida", "en esta partida" |
 | estate; farm (Coffee) | finca | all | O cards: "Finca I · España" |
 | vintage | cosecha | V | also the Olive and Coffee harvest |
@@ -25,13 +25,15 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | cellar | cava | V | game sale chip; cellar door = "puerta de la bodega" |
 | vessel; oak, concrete | recipiente / barricas de roble / huevo de concreto | V | game vessel names |
 | grower's lot | el lote de un viticultor | V | |
-| Read the rim | Leer el ribete | V | game button says "Leer el borde" (to settle) |
+| Read the rim | Leer el ribete | V | feature name, as in the live store and the achievement text; the rim itself is "borde" ("el color del borde", "un borde brillante"), as in game and store |
+| blending | mezcla / mezclar | V | game term; chip "Mezcla" (not "Ensamblaje") |
+| Sell & Build (act heading) | Vender y crecer | V, O | |
 | finest season | mejor temporada | V | |
 | Estate Projects: Bottling Line, Permanent Crew, Guest House; estate standing | Proyectos de la finca / Línea de embotellado / Cuadrilla fija / Casa de huéspedes / rango de la finca | V | |
 | Vintage Report | Informe de cosecha | V | |
 | vertical | vertical | V | feminine: "la vertical" |
 | Drip Irrigation, Weather Station, Barrel Program, Tasting Room | Riego por goteo / Estación meteorológica / Programa de barricas / Sala de cata | V | the four upgrades |
-| Wine Quality Contract | contrato de calidad de vino | V | lower case on the page; game "Contrato de calidad de vino" |
+| Wine Quality Contract | Contrato de calidad de vino | V | capital C as the game and the other feature names |
 | Volume Contract | Contrato de volumen | V | game string; not on the pages |
 | Aged Wine (contract); Reserve | vino añejo / Reserva | V | |
 | the Competition / Medal Case | Concurso / Vitrina de Medallas | V | game names |
@@ -41,7 +43,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | estate slots (V) / farm slots (C) | ranuras de finca / espacios de finca | V, C | each its game's term |
 | grove / olive tree | olivar / olivo | O | |
 | olive fly | mosca del olivo | O | |
-| mill (the place) | almazara | O | badge and meta say "molino" (to settle) |
+| mill (the place) | almazara | O | also badge "Una almazara", meta, og and hero; game upgrade "Instalación de almazara", seal rules, store; "molino" only for the milling method ("Molino de piedra", "elige molino") |
 | stone mill / centrifuge / hydraulic press | Molino de piedra / centrífuga / prensa hidráulica | O | |
 | Olio Nuovo / paper / natural settling | Olio Nuovo / filtro de papel / decantación natural | O | |
 | on years / off years | años de carga / de descanso | O | game: "Año de carga", "Año de descanso" |
@@ -51,7 +53,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | DOP Estate | Finca DOP | O | |
 | buyer channels / supply contracts | canales de venta / contratos de suministro | O | |
 | cherries / picking passes | cerezas / pasadas de cosecha | C | |
-| Pick by Feel | Recolección al tacto | C | owner, 2026-12-11 |
+| Pick by Feel | Recolección al tacto | C | owner, 2026-12-11; capital R everywhere, featureList included |
 | Picking Board | tablero de cosecha | C | |
 | processing | beneficio | C | verb "beneficiar"; lavado, natural, honey |
 | patio / raised bed / mechanical dryer | patio / cama elevada / secadora mecánica | C | |
@@ -69,6 +71,8 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | in-app purchases (one-time); Family Sharing | compras dentro de la app / compras únicas opcionales / Compartir en familia | all | |
 | cozy | acogedor | all | |
 | Free / No ads / offline | Gratis / Sin anuncios / sin conexión | all | |
+| Free w/ IAP (V hero row) / Free with IAP (C chip) | Gratis + compras / Gratis con compras en la app | V / C | the V hero row is short and letter-spaced, as the English short form; kept |
+| JavaScript disabled (noscript) | JavaScript desactivado | all | |
 | single-player / no timers | para un jugador / sin temporizadores | O | C: "Sin temporizadores que saltarte" |
 
 ## Decided today (2026-12-11)
@@ -76,13 +80,10 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 - Pick by Feel (C) = "Recolección al tacto": owner approved. The game has no Spanish feature name (screen title "Recoge una rama a mano").
 - Headings in sentence case on all three pages: owner.
 - Triage (`site-es.md`, `site-es-round2.md`): "el App Store" on all three (Olive had "la"); Vineyard tags "Bloques" (not "Parcelas") and "Cava" (not "Bodega"), as in the game; "compras únicas" on all three; game terms kept: "Grand Cru AOVE", "escalera de compradores", "espacios de finca", "raspa la rama", "techo de calidad", "Vitrina de Medallas", "ranuras de finca".
+- Term settle (`terms-settle-es-pt-it.md`): Olive "temporada a temporada", "almazara" for the place (badge "Una almazara"), "Vender y crecer", "JavaScript desactivado"; Vineyard chip "Mezcla", "el color del borde", "Contrato de calidad de vino"; Coffee featureList "Recolección al tacto".
 
 ## Inconsistent, to settle
 
-- Read the rim (V): page "Leer el ribete" (FAQ question, Act II, featureList), "el color del ribete", but "un borde brillante" in the same answer. Game: button "Leer el borde" (`rimReadAction`), achievement text "Lee el ribete…".
-- Mill (O): "almazara" (Grow body, FAQ loop, grading, tasting, featureList) vs "molino" (badge "Un molino", meta, og and hero "olivares, molino"). The game uses both; triage kept the badge.
-- Season cadence: "temporada a temporada" (V, C) vs "estación por estación" (O FAQ, loop answer, featureList); the Olive game says "temporada" 54 times, "estación" 4.
-- Sell & Build: "Vender y crecer" (V Act III) vs "Vender y construir" (O). Blending (V): chip "Ensamblaje" vs featureList "mezcla las dos" and game "Mezclas".
-- Campaign names differ by game: "Arco completo"/"Sin fin" (V, O) vs "Ciclo Completo"/"Infinita" (C). Each matches its game, so settle in the games first; "Ciclo Completo" also breaks sentence case.
-- Case: "recolección al tacto" lower case in the C featureList (capitalized in body and tag); "contrato de calidad de vino" lower case (V) while other feature names are capitalized.
-- Minor: badge "Gratis + compras" (V) vs "Gratis con compras en la app" (C); "JavaScript desactivado" (V, C) vs "deshabilitado" (O).
+- Game, next version: campaign names differ by game: "Arco completo"/"Sin fin" (V, O) vs "Ciclo Completo"/"Infinita" (C); each page follows its game. Proposed: Coffee `campaignModeFullName` → "Arco completo", `campaignModeEndlessName` → "Sin fin", then the Coffee page follows (report `terms-settle-es-pt-it.md`).
+- Game, next version: Read the rim (V): the page and the store say «Leer el ribete» (feature) and "borde" (the rim itself); the game button says "Leer el borde" (`rimReadAction`, `rimReadActionFinest`). Proposed: the button takes «Leer el ribete».
+- Game, next version: mill (O): the game says "almazara" for the facility (`upgMillName`, seal rules) but "molino" for the same place in `hdWaits`, `obPasses`, `processingMillReport`, `hubMillReserve`, `hubMillIdle`. The page now says "almazara" for the place throughout.
