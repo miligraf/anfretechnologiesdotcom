@@ -2,10 +2,10 @@
 
 Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.html` (O), `apps/coffee-grower-sim/index.ko.html` (C), as of 2026-12-11 after the second-model review. The pages are the reference; in-app names come from each game's `lib/l10n/app_ko.arb`.
 
-- **Language:** Korean (South Korea), standard written. FAQ answers and support text in 합니다체 (-ㅂ니다, questions -나요?); a few instructions in -세요. Literary blocks (overture, acts/phases, region notes) in 해라체 (-다, -라: 수확 시기를 정하라). Pull quote: 한다체 on V and C, 합니다체 on O (see below). One register per block.
-- **Punctuation and spacing:** half-width , . : ? ( ) with normal word spacing; no space before a parenthesis in running text (무료(인앱 구매 포함), 양(kg)), but nav labels write 스튜디오 (영문). Particles attach directly to Latin names (Vineyard Sim은, App Store에서는). Middle dot · in iPhone·iPad (C chip: iPhone · iPad). Dash " — ".
+- **Language:** Korean (South Korea), standard written. FAQ answers and support text in 합니다체 (-ㅂ니다, questions -나요?); a few instructions in -세요. Literary blocks (overture, acts/phases, region notes) in 해라체 (-다, -라: 수확 시기를 정하라). Pull quote in 한다체 on all three (시뮬레이션한다). One register per block.
+- **Punctuation and spacing:** half-width , . : ? ( ) with normal word spacing; no space before a parenthesis in running text (무료(인앱 구매 포함), 양(kg)), but nav labels write 스튜디오 (영문); every link to an English-only page ends in (영문). Particles attach directly to Latin names (Vineyard Sim은, App Store에서는). Middle dot · in iPhone·iPad (C chip: iPhone · iPad). Dash " — ".
 - **Numbers and units:** Arabic numerals with counters, no space (20빈티지, 5년, 업적 21개, 10개 언어, 80점 이상, 0.8%); native numerals in literary lines (스무 빈티지, 다섯 빈티지, 네 지역). Age rating 12세 이상 등급 (V), 4+ 등급 (O, C).
-- **Store:** "App Store" stays in Latin. Hero: App Store에서는 *game name*(으)로 만나보세요. CTA: App Store에서 다운로드 (V, O), 지금 만나보세요 / App Store (C).
+- **Store:** "App Store" stays in Latin. Hero: App Store에서는 *game name*(으)로 만나보세요. CTA: App Store에서 다운로드 (C in two lines: App Store에서 / 다운로드); its aria-label App Store에서 다운로드 — *game name* on all three. Privacy link: 개인정보처리방침 (no space). Language list: 중국어 간체.
 - **Names in Latin:** game and store names exactly as on the English page (Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon), plus Game Center, iPhone, iPad, iPhone Duo, iOS, EVOO, DOP and the olive variety names (Picual · Arbequina).
 
 | English | 한국어 | Game | Note |
@@ -19,7 +19,7 @@ Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.htm
 | grove (Olive) / farm (Coffee) | 농원 / 농장 | O C | 농원 is Olive's, 농장 Coffee's |
 | block | 구획 | V | app |
 | cellar | 셀러 | V | |
-| region | 지역 | V O C | C also 산지, see below |
+| region | 지역 | V O C | 산지 only where English says "origins" (C JSON-LD description) |
 | buyer | 구매자 | V O C | |
 | grower | 재배자 | V O C | |
 | reputation | 평판 | V O C | |
@@ -52,24 +52,28 @@ Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.htm
 | on years / off years; fruit thinning | 풍년 / 쉬는 해 / 적과 | O | app; alternate bearing = 해거리; thinning glossed 적과(열매 솎기) |
 | supply contracts | 공급 계약 | O | app |
 | DOP Estate | DOP 에스테이트 | O | app buyer name |
+| bulk / gourmet retailer / premium chef | 대량 구매자 / 고급 식료품점 / 프리미엄 셰프 | O | app buyer names (`buyerNameBulk`, `buyerNameChef`) |
+| olive fly | 올리브파리 | O | app; 올리브 열매파리 retired |
 | pepper (oil) / haptics | 알싸함 / 햅틱 | O C | C featureList: iPhone 햅틱 |
 | Pick by Feel | 가지를 손으로 따기(Pick by Feel) | C | app title + Latin; tag 손으로 따기 |
 | picking passes / Picking Board | 수확 회차 / 수확 보드 | C | app 수확 회차 |
 | buyer ladder | 구매자 사다리 | C | app |
 | cupping table / Specialty | 커핑 테이블 / 스페셜티 | C | 80점 이상이면 스페셜티 |
 | washed / natural / honey | 워시드 / 내추럴 / 허니 | C | processing = 가공 |
-| patio / raised bed / mechanical dryer | 파티오 / 아프리칸 베드 / 기계식 건조기 | C | raised bed: see below |
-| year summary | 연말 요약 | C | see below |
+| patio / raised bed / mechanical dryer | 파티오 / 건조대 / 기계식 건조기 | C | app (`drying_raised_bed_name` 건조대) |
+| year summary | 연간 요약 | C | app |
 | lot | 로트 | V O C | |
 | Mendoza, Marlborough, Napa Valley, Tuscany | 멘도사 / 말버러 / 나파 밸리 / 토스카나 | V | |
 | Andalusia, Kalamata, Tuscany, Tunisia | 안달루시아 / 칼라마타 / 토스카나 / 튀니지 | O | |
 | Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands | 브라질 세하두 / 콜롬비아 안데스 / 에티오피아 고원 / 베트남 중부 고원 | C | 세하두, not 세하도 |
 | Premium (paid region) | 프리미엄 | V C | |
-| forgiving | 실수에 너그러운 | V O | C differs, see below |
+| forgiving | 실수에 너그러운 | V O C | C: 실수에 너그러운 브라질 세하두 |
 | two-pane layout (iPhone Duo) | 2분할 레이아웃 | V O C | |
 | cozy | 아늑한 | V O C | titles and descriptions |
 | no ads | 광고 없음 | V O C | O badge: 광고 절대 없음 |
 | playable offline | 오프라인 플레이 | V O C | |
+| core gameplay (offline FAQ, C loop FAQ) | 핵심 게임플레이 | V O C | 네 — 핵심 게임플레이는 완전히 오프라인으로 진행되며 인터넷 연결이 필요하지 않습니다. on all three |
+| no account | 계정 없음 | V O C | 계정 불필요 retired |
 | Free with IAP (badge) | 무료(인앱 구매 포함) | V C | |
 | single-player, no timers | 싱글 플레이어 게임 / 타이머 없음 / 건너뛸 수 있는 타이머 | O C | C: 건너뛸 수 있는 타이머도 없다 |
 
@@ -81,12 +85,12 @@ Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.htm
 - Grape ripening 포도 성숙 and canopy 잎층 관리 (여름 숙성 retired); 맷돌 for stone mill; 햅틱 not 진동; 알싸함 for pepper; 선택형 1회 for one-time purchases; 수확 보드 for the Picking Board.
 - Kept because they are in-app: 리제르바, 콘크리트 에그, 품질 계약, 재배자의 로트, 통 장인의 재고, 구매자 사다리, 수확 회차. Kept: 콜로폰 (V, O), (영문) after links to English-only pages (V).
 
+## Settled 2026-12-11 (terms-settle)
+
+- 실수에 너그러운 on C too; 핵심 게임플레이 in the offline answer, one sentence on all three; 계정 없음; 지역 in C's aria-label (산지 kept for "origins" in the JSON-LD description).
+- Olive and Coffee pages take the app's words: 올리브파리, 대량 구매자, 프리미엄 셰프, 종이 여과, 건조대, 연간 요약. Olive pull quote in 한다체.
+- Page chrome: store aria-label App Store에서 다운로드 (C's visible CTA now App Store에서 / 다운로드); (영문) on every link to an English-only page; 중국어 간체; 개인정보처리방침.
+
 ## Inconsistent, to settle
 
-- **Forgiving:** 실수에 너그러운 (V, O) vs 무난한 브라질 세하두 (C FAQ and its JSON-LD twin).
-- **Offline answer** (same English on all three): 핵심 게임플레이는 완전히 오프라인으로 진행 (V) vs 메인 게임은 완전히 오프라인으로 작동 (O, C).
-- **No account:** 계정 불필요 (V featureList) vs 계정 없음 (O, C).
-- **Region:** C uses 산지 in the section aria-label and the JSON-LD description; 지역 elsewhere.
-- **Page vs app:** olive fly 올리브 열매파리 (O page) vs 올리브파리 (app); premium chef 최고급 셰프 and bulk 벌크 트럭 (O page) vs 프리미엄 셰프 and 대량 구매자 (app buyer names); raised bed 아프리칸 베드 (C page) vs 건조대 (app); year summary 연말 요약 (C page) vs 연간 요약 (app); paper 종이 필터 (O prose) vs 종이 여과 (O featureList, app).
-- **Pull quote register:** 한다체 on V and C (시뮬레이션한다) vs 합니다체 on O (시뮬레이션합니다).
-- **Page chrome:** store aria-label App Store에서 다운로드 (V) vs App Store에서 만나보세요 (O, C); (영문) only on V links; languages 중국어 간체 (V, C) vs 중국어(간체) (O); 개인정보처리방침 vs 개인정보 처리방침 읽기 (C link).
+None open.
