@@ -18,16 +18,16 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 | season by season | stagione per stagione | all | |
 | game (one playthrough) | partita | all | "partita rapida", "in questa partita" |
 | estate | tenuta | V, O | O cards: "Tenuta I · Spagna" |
-| farm (Coffee) | fattoria | C | game term; the page also says "piantagione" (to settle) |
+| farm (Coffee) | fattoria | C | game term (55 times, never "piantagione"); body text throughout; `<title>` and H1 still "piantagione di caffè" (owner question) |
 | vintage | annata | V | |
 | harvest (grapes) | vendemmia | V | verb "vendemmiare" |
 | harvest / picking | raccolto / raccolta | O, C | crop vs the act of picking |
 | block | filari | V | game term ("Filare {n}"), not "appezzamenti" |
 | cellar | cantina | V | cellar door = "porta della cantina" |
 | vessel; oak, concrete | contenitore / botti di rovere / uovo di cemento | V | game vessel names |
-| blending | Assemblaggio / taglio | V | to settle; game "Taglio" |
+| blending | taglio / tagliare | V | game term; chip "Taglio" (not "Assemblaggio") |
 | grower's lot | la partita di un viticoltore | V | game term |
-| Read the rim | Leggi l'unghia | V | game button "Leggi il bordo" (to settle) |
+| Read the rim | Leggi l'unghia | V | feature name, as in the live store and the achievement text; the rim itself is "bordo" ("il colore del bordo", "un bordo luminoso"), as in game and store |
 | finest season; peak windows | stagione migliore / finestre di picco | V | game words |
 | Estate Projects: Bottling Line, Permanent Crew, Guest House; estate standing | Progetti della tenuta / Linea di imbottigliamento / Squadra fissa / Foresteria / rango della tenuta | V | |
 | Vintage Report | Rapporto d'annata | V | |
@@ -65,12 +65,15 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 | Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands | Brasile – Cerrado / Colombia – Ande / Etiopia – Altopiani / Vietnam – Altopiani Centrali | C | |
 | Andalusia / Tuscany / Tunisia | Andalusia / Toscana / Tunisia | O | Kalamata unchanged; Toscana also V |
 | Marlborough · New Zealand / Napa Valley · USA | Marlborough · Nuova Zelanda / Napa Valley · USA | V | "la Napa Valley"; Mendoza · Argentina unchanged |
-| buyers / reputation / upgrades | acquirenti / reputazione / miglioramenti | V, O | C chip says "Potenziamenti" (to settle) |
+| buyers / reputation / upgrades | acquirenti / reputazione / miglioramenti | all | C chip "Miglioramenti" too (the Coffee game's word) |
 | reputation opens the better buyers | ti apre le porte degli acquirenti migliori | V, C | O: "sbloccati in base a qualità e reputazione" |
-| achievements / Settings › Achievements | obiettivi / Impostazioni › Obiettivi | V, C | O says "traguardi" (to settle) |
-| in-app purchases (one-time); Family Sharing | acquisti in-app / una tantum facoltativi / In famiglia | all | «In famiglia» in guillemets |
+| legacy title | titolo di eredità | all | plural "titoli di eredità"; C chip "Eredità" |
+| achievements / Settings › Achievements | obiettivi / Impostazioni › Obiettivi | all | the Olive game's dominant word too (25 against 3) |
+| in-app purchases (one-time); Family Sharing | acquisti in-app / una tantum facoltativi / In famiglia | all | «In famiglia» in guillemets; "facoltativi", not "opzionali" |
 | cozy | rilassante | all | not "accogliente" |
-| Free / No ads / offline | Gratis / senza pubblicità / offline | all | badges: "Niente pubblicità" |
+| Free / No ads / offline | Gratis / senza pubblicità / offline | all | badges: "Niente pubblicità"; offline answer "il cuore del gioco" |
+| Free w/ IAP (V hero row) / Free with IAP (C chip) | Gratis + acquisti / Gratis con acquisti in-app | V / C | the V hero row is short and letter-spaced, as the English short form; kept |
+| Is … free? (FAQ) / motto / noscript | … è gratuito? / La chiarezza batte il realismo / JavaScript disabilitato | all | |
 | single-player / no timers | per singolo giocatore / senza timer | O | C: "Nessun timer da saltare" |
 | iPhone Duo inner display, two panes | schermo interno / due pannelli | all | |
 
@@ -78,14 +81,10 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 
 - Headings in sentence case: owner (decided for es, fr, pt, it). Triage applied it to every Italian section and act heading on all three pages, plus "Prima spremitura", "Dispaccio dal campo", "Manuale operativo dello studio" and the nav "L'anno".
 - Triage (`site-it.md`): "rilassante" for cozy on all three; Vineyard tag "Appezzamenti" → "Filari" (game); "due pannelli sullo schermo interno" on all three; "una tantum facoltativi" in the Olive offer as on V and C; "Scarica su App Store" on all three; game terms kept against the reviewer: "partita" (grower's lot), "anno di riposo", "Chef stellato", "olio molito", "Referto del laboratorio", "tetto di qualità", "Leggi l'unghia", "finestre di picco", "Pick by Feel" in English. Owner may revisit "anno di riposo" (agronomic "anno di scarica") and "partita" in the games themselves.
+- Term settle (`terms-settle-es-pt-it.md`): Coffee body "fattoria" (9 → 2 left: title, H1), chip "Miglioramenti", "è gratuito?", "il cuore del gioco", "disabilitato", "facoltativi"; Olive "obiettivi", "titolo/titoli di eredità", "batte il realismo", "facoltativi"; Vineyard chip "Taglio".
 
 ## Inconsistent, to settle
 
-- Read the rim (V): "Leggi l'unghia" (FAQ question, Act II, featureList) vs "il colore del bordo", "un bordo luminoso" (FAQ answer) and the game button "Leggi il bordo", achievement "Il bordo luminoso" (its text says "Leggi l'unghia").
-- Coffee farm (C): "piantagione" 9 times (title, H1, hero, dispatch, Climb body, contact) vs "fattoria" 12 times (meta, og, FAQ, Duo, "slot fattoria"); the Coffee game uses only "fattoria".
-- Achievements: "traguardi" (O, 5 times) vs "obiettivi" (V, C); the Olive game has both ("Traguardi" in Settings, "Obiettivi" in the campaign screen).
-- Upgrades: C chip "Potenziamenti" vs "Miglioramenti" (V, O; the Coffee game says "miglioramenti").
-- Full Arc: "Arco Completo" (C, as its game) vs "Arco completo" (V, O).
-- Blending (V): chip "Assemblaggio" vs featureList "in un taglio" and game "Taglio".
-- Legacy titles: "titolo d'eredità" (O), "titoli di eredità" (V, C), game "titolo eredità"; C chip "Eredità".
-- Minor: "Coffee Farm Sim è gratis?" vs "… è gratuito?" (V, O); offline answer "il gameplay principale" (C) vs "il cuore del gioco" (V, O); motto "batte il realismo" (V, C) vs "vince sul realismo" (O); "JavaScript disabilitato" (V, O) vs "disattivato" (C); badge "Gratis + acquisti" (V) vs "Gratis con acquisti in-app" (C); "facoltativi" vs "opzionali" (O support line, C FAQ).
+- Owner: Coffee `<title>` and H1 keep "piantagione di caffè" (chosen in triage so the title does not read as a café game); the body now says "fattoria" as the game. Keep, or move the title and H1 to "fattoria di caffè" too?
+- Game, next version: Full Arc "Arco Completo" (C, as its game) vs "Arco completo" (V, O). Proposed: Coffee `campaignModeFullName` → "Arco completo"; then the Coffee page follows.
+- Game, next version: Read the rim (V): page and store say «Leggi l'unghia» (feature) and "bordo" (the rim itself); the game button says "Leggi il bordo" (`rimReadAction`, `rimReadActionFinest`). Proposed: the button takes «Leggi l'unghia».
