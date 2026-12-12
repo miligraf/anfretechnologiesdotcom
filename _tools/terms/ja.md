@@ -3,9 +3,9 @@
 Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.html` (O), `apps/coffee-grower-sim/index.ja.html` (C), as of 2026-12-11 after the second-model review. The pages are the reference; in-app names come from each game's `lib/l10n/app_ja.arb`.
 
 - **Language:** Japanese, standard written. Polite です/ます in FAQ answers, support text and featureList sentences; questions end in ですか？ or とは？. Literary blocks (overture, acts/phases, region notes, pull quote) use plain だ/である style (試練の地, 決断そのものだ). One style per block.
-- **Punctuation and spacing:** full-width 、。：？（）「」 (FAQ feature names in 「」). The interpunct ・ joins pairs and compound names (iPhone・iPad, ブラジル・セラード, ナパ・ヴァレー). Dashes differ by page. No space between Latin and kana on O and C (Olive Farm Simは, App Storeでは, Game Centerの); V has a space in some places (App Store では, Vineyard Sim は) and not in others (see below).
+- **Punctuation and spacing:** full-width 、。：？（）「」 (FAQ feature names in 「」). The interpunct ・ joins pairs and compound names (iPhone・iPad, ブラジル・セラード, ナパ・ヴァレー). Dash —— (two U+2014) in Japanese text, FAQ answers and alt text included (はい——…); " — " only after a Latin game name in `<title>`, the meta description and the store aria-label. No space between Latin and kana on any page (Vineyard Simは, App Storeでは, Game Centerの, JavaScriptが).
 - **Numbers and units:** Arabic numerals with counters in FAQ and lists (3つ, 20年, 5ヴィンテージ, 10言語, 実績21個, 80点以上, 0.8%, 12+ / 4+); kanji numerals in literary lines (二十ヴィンテージ, 十五年, 四つの地域).
-- **Store:** "App Store" stays in Latin. Hero: App Storeでは *game name* として配信(中). CTA: App Store でダウンロード (V), App Storeでダウンロード (O), App Storeから / ダウンロード (C). **Names in Latin:** game and store names exactly as on the English page (Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon), plus Game Center, iPhone, iPad, iPhone Duo, iOS, EVOO, DOP and the olive variety names (Picual · Arbequina).
+- **Store:** "App Store" stays in Latin. Hero: App Storeでは *game name* として配信(中). CTA: App Storeでダウンロード (C in two lines: App Storeで / ダウンロード); its aria-label App Storeでダウンロード — *game name* on all three. Footer: 無断転載を禁じます. Links to English-only pages end in （英語）. Age rating: 年齢制限は12+です / 4+です. **Names in Latin:** game and store names exactly as on the English page (Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon), plus Game Center, iPhone, iPad, iPhone Duo, iOS, EVOO, DOP and the olive variety names (Picual · Arbequina).
 
 | English | 日本語 | Game | Note |
 |---|---|---|---|
@@ -19,12 +19,12 @@ Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.htm
 | block | 区画 | V | app 区画 |
 | cellar | セラー | V | |
 | grape | ぶどう | V | hiragana |
-| region | 地域 | V O C | C also 産地, see below |
+| region | 地域 | V O C | 産地 only where English says "origins" (C JSON-LD description) |
 | buyer | 買い手 | V O C | the "a buyer" contract is 取引先 (V) |
 | reputation | 評判 | V O C | |
 | upgrade | アップグレード | V O C | |
-| achievements | 実績 | V O C | C also 達成項目, see below |
-| legacy title | 称号 | V O C | no レガシー称号 |
+| achievements | 実績 | V O C | all three apps; 達成項目 retired |
+| legacy title / Legacy (C tag) | 称号 | V O C | no レガシー; the Coffee app says 遺産 / 軌跡 (see the 2026-12-11 settle report) |
 | Estate Bundle / All Regions Bundle | エステートバンドル / 全地域バンドル | V O C | 全地域バンドル is Coffee's |
 | Vintner's Patron pack | 「ワイナリーのパトロン」パック | V | |
 | in-app purchase | アプリ内課金 | V O C | "optional one-time purchase" (O): 任意で買い切り購入 |
@@ -51,9 +51,10 @@ Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.htm
 | supply contracts | 供給契約 | O | app |
 | DOP Estate | DOPエステート | O | app writes DOP エステート |
 | bulk / gourmet retailer / premium chef | バルク業者 / グルメ小売店 / 一流シェフ | O | app buyer names |
-| Pick by Feel | Pick by Feel | C | Latin on the page; see below |
+| Pick by Feel | 手で枝を摘む | C | app `pickByFeelTitle`; in 「」 in running text, bare in the tag; app bonus line 手摘み |
+| haptics | 触覚フィードバック | O C | both apps' settings; 振動 retired |
 | picking passes / Picking Board | 摘み取りの回 / 摘み取りボード | C | 摘み取りボード: no app string found |
-| buyer ladder | 買い手のはしご | C | app hub title |
+| buyer ladder | 買い手のはしご | C | app hub title; the app also says 階段 (see below) |
 | cupping table / Specialty | カッピングテーブル / スペシャルティ | C | 80点以上がスペシャルティ |
 | washed / natural / honey | ウォッシュト / ナチュラル / ハニー | C | processing = 精製 |
 | patio / raised bed / mechanical dryer | パティオ / アフリカンベッド / 機械乾燥機 | C | app |
@@ -68,6 +69,8 @@ Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.htm
 | cozy | くつろぎの | V O C | titles and descriptions |
 | no ads | 広告なし | V O C | O badge: 広告は一切なし |
 | playable offline | オフラインでプレイ可能 | V O C | featureList |
+| core gameplay (offline FAQ, C loop FAQ) | 基本的なゲームプレイ | V O C | はい——基本的なゲームプレイは完全にオフラインで動作し、インターネット接続は不要です。 on all three |
+| Free with IAP (badge) | 基本無料（アプリ内課金あり） | V C | |
 | no account | アカウント不要 | V O C | |
 | single-player, no timers | シングルプレイヤーゲーム / タイマーなし / 飛ばせるタイマーもない | O C | C: 飛ばせるタイマーもない |
 
@@ -79,14 +82,11 @@ Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.htm
 - より良い買い手と取引できるようになり for "reputation opens buyers" (買い手が開き retired); 最高段階 for top tier; ぶどう in hiragana; 奥付 for Colophon.
 - Kept because they are in-app: コンクリートエッグ, 最高の季節, はしご, 摘み取りの回, 機械乾燥機. Kept: 無断転載を禁じます (V, O) and （英語） after links to English-only pages (V).
 
+## Settled 2026-12-11 (terms-settle)
+
+- 実績 for achievements (C's 達成項目 replaced); 基本的なゲームプレイ in the offline answer, one sentence on all three; 基本無料（アプリ内課金あり） as the badge; 地域 in C's section tag and aria-label (産地 kept for "origins" in the JSON-LD description); 触覚フィードバック for haptics (O's 振動 replaced); 手で枝を摘む for Pick by Feel (app name); 称号 for C's Legacy tag.
+- Page chrome: dash ——; no Latin–kana space; store aria-label App Storeでダウンロード; 無断転載を禁じます; （英語） on every link to an English-only page; 年齢制限は…です.
+
 ## Inconsistent, to settle
 
-- **Achievements:** 実績 (V, O, and C's 「設定 › 実績」; all three apps) vs 達成項目 (C FAQ question, answer and featureList).
-- **Offline answer** (same English on all three): 基本的なゲームプレイは完全オフライン (V) vs メインのゲームは完全にオフラインで動作 (O) / メインゲームは… (C).
-- **Free with IAP badge:** 基本無料（アプリ内課金あり） (V) vs アプリ内課金ありの無料アプリ (C).
-- **Region:** C uses 産地 in the section tag 4つの産地・4つの気候, its aria-label and the JSON-LD description; 地域 elsewhere on C and on V, O.
-- **Haptics:** 振動 (O FAQ and featureList) vs 触覚フィードバック (C); both apps' settings say 触覚フィードバック.
-- **Pick by Feel:** Latin on the C page; the app calls it 手で枝を摘む (title) and 手摘み (bonus line).
-- **Legacy:** C section tag レガシー vs 称号 everywhere else; the Coffee app uses 遺産 / 軌跡.
-- **Buyer ladder in the app:** 買い手のはしご (hub title) vs 買い手の階段 (new-game subtitle); pages use はしご.
-- **Page chrome:** dashes ―― (V), —— (O), " — " (C); Latin spacing (V spaced, O and C not); store aria-label App Store でダウンロード (V) vs App Storeで配信中 (O, C); all rights reserved 無断転載を禁じます (V, O) vs 全著作権所有 (C); （英語） only on V links; age rating 年齢制限12+ (V), 年齢制限は4+ (O), 年齢区分は4+ (C).
+- **Game, next version: buyer ladder.** Coffee app: 買い手のはしご (`hubLadderTitle`) vs 買い手の階段 (`newGameChooseVarietySubtitle`, `onboardingBeatLadderTitle`); pages use はしご. Proposed: はしご in both keys.
