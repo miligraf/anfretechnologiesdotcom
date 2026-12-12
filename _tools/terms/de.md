@@ -25,14 +25,15 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | A grower's lot / its own batch | Die Partie eines Winzers / eigene Charge | V | in-game title; "zugekaufter Wein" |
 | the vertical / three vintages running | Vertikale / drei aufeinanderfolgende Jahrgänge | V | |
 | Drip Irrigation / Weather Station / Barrel Program / Tasting Room | Tröpfchenbewässerung / Wetterstation / Fassprogramm / Vinothek | V | in-game upgrade names |
-| upgrades | Ausbauten / Ausbau | V | differs per page (to settle) |
+| upgrades | Upgrades (V, C) / Verbesserungen (O) | all | each as its game: V `upgradesTitle`, O `planUpgrades`, C; not "Ausbau" (in the V app that is the cellar ageing) |
 | The Competition / Medal Case | Wettbewerb / Medaillenvitrine | V | in-game |
 | Local Wine Shop / International Distributor | Lokalen Weingeschäft / Internationalen Distributor | V | dative on the page; in-game "Lokales Weingeschäft", "Internationaler Distributor" |
 | Table Wine / Reserve / Grand Cru; Unknown / Prestigious | Tafelwein / Reserve / Grand Cru / Unbekannt / Renommiert | V | quality, then reputation tiers |
 | stainless steel / oak / concrete egg | Edelstahl / Eichenfässer / Betonei | V | in-game vessel names |
 | cool / warm / wild fermentation | Kühle / warme / wilde Gärung | V | app: "Kühle Gärung", "Wildhefe" |
 | estate / estate slots | Weingut / Weingut-Slots | V | in-game |
-| cellar / vintage / blending / vessel / grape variety / grape harvest | Keller / Jahrgang / Verschnitt / Gefäß / Rebsorte / Lese | V | "Lesezeitpunkt" |
+| cellar / vintage / blending / vessel / grape variety / grape harvest | Keller / Jahrgang / Verschnitt / Gefäß / Rebsorte / Lese | V | "Lesezeitpunkt" (featureList too) |
+| blocks | Blöcke | V | in-game "Block"; not "Parzellen" |
 | grove / mill / Estate I–IV | Hain / Mühle / Gut I | O | grove labels "Gut I" to "Gut IV" |
 | Protected Origin seal | Siegel Geschützte Herkunft | O | in-game, no quotes |
 | on years / off years | Tragjahre / Ruhejahr | O | in-game |
@@ -43,25 +44,27 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | bulk truck / gourmet retailers / premium chefs | Großhandels-Lkw / Feinkosthändlern / Spitzenköchen | O | app "Großabnehmer", "Spitzenkoch" |
 | DOP Estate / supply contracts / Taste the oil | DOP-Gut / Lieferverträge / Das Öl verkosten | O | in-game; FAQ "Verkostung des Öls" |
 | Pick by Feel / picking passes | Von Hand pflücken / Pflücken von Hand / Pflückdurchgänge | C | decided today; app "Einen Zweig von Hand pflücken"; playthroughs are "Durchläufe" |
-| Picking Board | Ernte | C | no name in the app (to settle) |
+| Picking Board | Ernte-Bildschirm | C | no name in the Coffee app; the Vineyard app's word for its harvest screen |
 | cupping table / to cup | Cupping-Tisch / verkosten | C | tag "Cupping"; no "cuppen" |
 | buyer ladder | Käuferleiter | C | in-game; heading "Die Leiter hinauf" |
 | Local Buyer / Growers Cooperative / Specialty Exporter / Direct Trade Roaster | Lokaler Käufer / Erzeugergenossenschaft / Spezialitäten-Exporteur / Direct-Trade-Rösterei | C | in-game |
 | washed / natural / honey | Gewaschen / Natural / Honey | C | capitalised, as in-game |
 | patio / raised bed / mechanical dryer | Patio / Trockenbett / mechanischer Trockner | C | "Trockenbett" in-game |
-| world price / year summary | Weltmarktpreis / Jahresrückblick | C | app "Jahresübersicht" (to settle) |
+| world price / year summary | Weltmarktpreis / Jahresübersicht | C | in-game (V and C) |
+| Direct Trade | Direct Trade | C | in-game; meta and description too, not "Direkthandel" |
 | Specialty / Outstanding | Spezialität / Herausragend | C | grades; "Spezialitätenkaffee" |
 | retire / retirement | zur Ruhe setzen / Ruhestand | C | decided today |
 | All Regions Bundle / farm slots | Alle-Regionen-Paket / Betriebs-Slots | C | in-game |
-| farm / reputation | Farm / Ruf | C | V "Reputation", O "Ansehen" (to settle) |
+| farm / reputation | Farm / Ruf | C | reputation as each game: V "Reputation", O "Ansehen", C "Ruf" (game, next version); new farm "neuer Betrieb", "Betriebs-Slots" as in-game |
 | lot | Partie | all | buyers: "Käufer" (V, C), "Abnehmer" (O) |
-| achievements / legacy titles | Erfolge / Vermächtnis-Titel | all | "Einstellungen › Erfolge" |
+| achievements / legacy titles | Erfolge / Vermächtnis-Titel | all | "Einstellungen › Erfolge"; "Erfolge in Game Center" (app "In Game Center ansehen"), not "Game Center-Erfolge" |
 | in-app purchases / Family Sharing | In-App-Käufe / Familienfreigabe | all | Olive also "Einmalkäufe" |
 | cozy | gemütlich | all | |
 | Free with IAP | Kostenlos mit In-App-Käufen | V, C | estate/region label "Kostenlos" |
 | No ads / no account / playable offline | Keine Werbung / kein Konto / offline spielbar | all | Olive badge "Keine Werbung, niemals" |
 | single-player game / no timers | Einzelspieler-Spiel / keine Timer | O | |
-| two-pane layout | zweigeteilte Ansicht | V, O | Coffee differs (to settle) |
+| two-pane layout | zweigeteilte Ansicht | all | |
+| e-mail button | Klicken, um E-Mail anzuzeigen | all | |
 | Mendoza, Marlborough, Napa Valley, Tuscany | Mendoza · Argentinien / Marlborough · Neuseeland / Napa Valley · USA / Toskana · Italien | V | |
 | Andalusia, Kalamata, Tuscany, Tunisia | Andalusien / Kalamata / Toskana / Tunesien | O | |
 | Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands | Brasilien – Cerrado / Kolumbien – Anden / Äthiopien – Hochland / Vietnam – Zentrales Hochland | C | in-game names, decided today |
@@ -75,16 +78,13 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 - Olive: "Absatzkanäle" unified; "zweigeteilte Ansicht" for the Duo, as Vineyard.
 - Kept on purpose: in-game names (Betonei, Reifevertrag, Voller Bogen, Trockenbett, Käuferleiter), "Keine Werbung, niemals", capitalised headings with "&", "Vermächtnis-Titel" with a hyphen (Coffee changed to match).
 
+- Term settling (2026-12-11, `triage/2026-12-11/terms-settle-fr-de-hi.md`): V "Blöcke", "Upgrades" (not "Ausbau"), "Erfolge in Game Center", featureList "Lesezeitpunkt"; C "zweigeteilte Ansicht", "Jahresübersicht", "Direct Trade" in meta and description, Duo FAQ "Ernte-Bildschirm", e-mail button as V and O.
+
 ## Inconsistent, to settle
 
-- **Blocks (V):** tag "Parzellen" (Act I) against "Blöcke" (FAQ) and the app ("Block").
-- **Upgrades:** "Ausbauten" / "Ausbau" (V tag, FAQ, featureList; the V app says "Upgrades"), "Verbesserungen" (O FAQ, featureList; = O app), "Upgrades" (C tag; = C app).
-- **Reputation:** "Reputation" (V; = V app), "Ansehen" (O; the O app says "Reputation"), "Ruf" (C; = C app).
-- **Two-pane:** "zweigeteilte Ansicht" (V, O) against "ein zweispaltiges Layout" (C featureList).
-- **Game Center achievements:** "Game Center-Erfolge" (V FAQ question, featureList) against "Erfolge in Game Center" (O, C; round 2 called the compound broken).
-- **Farm (C):** "Farm" on most of the page against "ein neuer Betrieb" (FAQ) and "Betriebs-Slots"; the app has "Deine Betriebe", "Hof-Vitalwerte".
-- **Lot:** pages say "Partie"; the Coffee app mixes "Partie", "Charge" and "Los"; Vineyard's page says "eigene Charge" for batch.
-- **Picking Board (C):** "Ernte" in the Duo FAQ, unsure; the app has no German name for it.
-- **Year summary (C):** page "Jahresrückblick", app "Jahresübersicht".
-- **Campaign names differ by game**, each matching its app: Voller Bogen / Der große Bogen / Volle Laufbahn; Quick is "Kurz" (V, C) but "Schnelle Ernte" (O).
-- **Smaller:** e-mail label "Klicken, um E-Mail anzuzeigen" (V, O) against "…, um die E-Mail anzuzeigen" (C); "Direkthandel" (C meta, description) against "Direct Trade" (C featureList, app); V harvest "Lese" (body) against "Erntezeitpunkt" (featureList); retire: page "zur Ruhe setzen", app button "Zurücktreten".
+- **Game, next version: Upgrades (O):** V and C say "Upgrades" (app and page); the Olive app's plan heading `planUpgrades` says "Verbesserungen" (and `achievementDescFullyUpgraded` "Gut-Upgrade"), so the Olive page keeps "Verbesserungen". Proposed: `planUpgrades` → "Upgrades".
+- **Game, next version: Reputation:** V app "Reputation" (46 strings); O app mixes "Reputation" (stat labels, 7) and "Ansehen" (`saleRepUp`, `saleRepDown`, `yearSummaryCompetitionMedal`, `celebrationMedalSubtitle`, `celebrationBuyerUnlockSubtitle`); C app "Ruf" (13 strings, e.g. `farmReputationTitle`, `hubReputation`). Pages follow their apps. Proposed: "Reputation" in all three (O's five "Ansehen" strings; C's thirteen "Ruf" strings).
+- **Game, next version: Farm (C):** the Coffee app mixes "Betrieb" (41 strings: slots, settings, new farm, abandon, bankruptcy) and "Farm" (about 25, incl. the achievements and the retire button). The page says "Farm" and keeps the in-game "neuer Betrieb", "Betriebs-Slots". Proposed: "Farm" throughout the app (title word, page, achievements).
+- **Game, next version: Lot (C):** pages say "Partie" (= V and O apps); the Coffee app mixes "Partie" (11), "Charge" (24) and "Los" (5), e.g. `buyer_local_description`, `cuppingYearOneHint`, `worldPriceLotFeels`. Proposed: "Partie". Vineyard's page "eigene Charge" means a batch in the cellar, not a lot; kept.
+- **Game, next version: Retire (C):** page "zur Ruhe setzen" / "Ruhestand" (as the V app and C's `campaignModeEndlessSubtitle`); C buttons `annualPlanningRetireButton` "Von dieser Farm zurücktreten", `annualPlanningRetireTitle` "Nach {years} Jahren zurücktreten?", `annualPlanningRetireConfirm` "Zurücktreten". Proposed: "Auf dieser Farm in den Ruhestand gehen", "Nach {years} Jahren in den Ruhestand gehen?", "In den Ruhestand gehen".
+- **Game, next version: Campaign names differ by game:** Full Arc is Voller Bogen (V `campaign_full_name`), Der große Bogen (O `campaignFullTitle`), Volle Laufbahn (C `campaignModeFullName`, `achievement_full_arc_complete_title`). Proposed: "Voller Bogen" in all three. Quick "Kurz" (V, C) against "Schnelle Ernte" (O) is right: O's English is "Quick Harvest".
