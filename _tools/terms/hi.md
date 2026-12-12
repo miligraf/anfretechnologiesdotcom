@@ -19,7 +19,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | Full Arc / Endless / Quick | पूर्ण यात्रा / अनंत / त्वरित | C | in-game |
 | campaign / game / season by season | अभियान / गेम / मौसम-दर-मौसम | all | |
 | Read the rim / the rim's color / finest season | किनारा पढ़ें / किनारे का रंग / सबसे अच्छा मौसम | V | in-game |
-| Estate Projects / one estate purchase a year | एस्टेट प्रोजेक्ट / साल में एक एस्टेट ख़रीद | V | in-game |
+| Estate Projects / one estate purchase a year | एस्टेट प्रोजेक्ट / साल में एक एस्टेट खरीद | V | in-game |
 | Bottling Line / Permanent Crew / Guest House | बॉटलिंग लाइन / स्थायी दल / गेस्ट हाउस | V | in-game |
 | Contracts: quality, volume, a buyer, Aged Wine; Wine Quality Contract | अनुबंध / गुणवत्ता / मात्रा / पुरानी वाइन / वाइन गुणवत्ता अनुबंध | V | Volume Contract is "मात्रा अनुबंध" in the app |
 | The Vintage Report | विंटेज रिपोर्ट | V | in-game |
@@ -49,18 +49,22 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | buyer ladder | खरीदार सीढ़ी | C | in-game; heading "सीढ़ी चढ़ना" |
 | Local Buyer / Growers Cooperative / Specialty Exporter / Direct Trade Roaster | स्थानीय खरीदार / किसान सहकारी संघ / स्पेशलिटी निर्यातक / डायरेक्ट ट्रेड रोस्टर | C | in-game |
 | washed / natural / honey | वॉश्ड / नेचुरल / हनी | C | in-game |
-| patio / raised bed / mechanical dryer | पैटियो / ऊँचा बेड / मशीनी ड्रायर | C | app differs (to settle) |
-| world price / year summary | विश्व कीमत / सालाना सारांश | C | "विश्व कीमत" in-game |
+| patio / raised bed / mechanical dryer | पेटियो / रेज़्ड बेड / मशीनी ड्रायर | C | in-game (`drying_patio_name`, `drying_raised_bed_name`) |
+| world price / year summary | विश्व कीमत / वार्षिक सारांश | C | in-game (V and C) |
 | Specialty / Outstanding | स्पेशलिटी / असाधारण | C | grades, in-game |
 | All Regions Bundle / farm slots | सभी क्षेत्र बंडल / 3 खेत स्लॉट | C | in-game |
-| farm / retire / reputation | फ़ार्म / रिटायर / साख | C | see to settle |
+| farm / retire | फ़ार्म / रिटायर | C | the C app mixes खेत and फ़ार्म (game, next version); रिटायर is the C app's main form |
 | lot | लॉट | V, C | |
-| reputation | प्रतिष्ठा | V, O | in-game in all three apps |
+| reputation | प्रतिष्ठा | all | the main form in all three apps; not "साख" |
+| buyer / purchase | खरीदार / खरीद | all | without nukta, as the apps write it ~10 to 1 |
 | achievements | उपलब्धियाँ | all | "सेटिंग्स › उपलब्धियाँ" |
-| legacy titles | विरासत उपाधि | V, O | Coffee differs (to settle) |
-| in-app purchases / Family Sharing | इन-ऐप / फ़ैमिली शेयरिंग | all | "इन-ऐप ख़रीद" / "इन-ऐप खरीद" (to settle) |
+| legacy titles / a title | विरासत उपाधि / उपाधि | all | not "खिताब" |
+| in-app purchases / Family Sharing | इन-ऐप खरीद / फ़ैमिली शेयरिंग | all | |
+| buyer channels | बिक्री चैनल | O | as fr "circuits de vente", de "Absatzkanäle" |
+| Grand Cru oil | ग्रैंड क्रू तेल | O | in-game `achievementTitleFirstGrandCru`; meta and hero too, not Latin |
+| inner display | अंदर की डिस्प्ले | all | not "भीतरी डिस्प्ले" |
 | cozy | आरामदायक | all | |
-| Free / Free with IAP / Premium | मुफ़्त / इन-ऐप ख़रीद के साथ मुफ़्त / प्रीमियम | V, C | estate and region labels, badge |
+| Free / Free with IAP / Premium | मुफ़्त / इन-ऐप खरीद के साथ मुफ़्त / प्रीमियम | V, C | estate and region labels, badge |
 | No ads / no account / offline | कोई विज्ञापन नहीं / कोई खाता नहीं / ऑफ़लाइन | all | "No ads, ever": "कोई विज्ञापन नहीं, कभी नहीं" |
 | single-player game / no timers | सिंगल-प्लेयर / कोई टाइमर नहीं | O | |
 | two-pane layout | दो-पैनल लेआउट | all | |
@@ -78,13 +82,12 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 - Coffee: "हाथ से तुड़ाई", Devanagari region names, "तुड़ाई बोर्ड"; CTA "App Store पर / डाउनलोड करें"; the dropcap holds "कॉ" whole.
 - Footer "(अंग्रेज़ी)" labels on all three; account answer word for word as Vineyard ("रजिस्ट्रेशन").
 
+- Term settling (2026-12-11, `triage/2026-12-11/terms-settle-fr-de-hi.md`): "खरीद…" without nukta on all three pages (the apps' main form); C "प्रतिष्ठा", "पेटियो", "रेज़्ड बेड", "वार्षिक सारांश", "उपाधि" for titles, hero "…के नाम से उपलब्ध।", top nav "स्टूडियो (अंग्रेज़ी)"; O "बिक्री चैनल", "ग्रैंड क्रू तेल" in Devanagari, Duo FAQ "दो-पैनल लेआउट"; V hero "अनंत", "हिन्दी", "अंदर की डिस्प्ले", FAQ heading "सवाल", "कोलोफ़ोन", "ईमेल दिखाने के लिए", aria "फुटर".
+
 ## Inconsistent, to settle
 
-- **Nukta spelling:** "ख़रीदार" / "ख़रीद" against "खरीदार" / "खरीद", mixed inside pages (V tag "ख़रीदार", body "खरीदारों"; badge "इन-ऐप ख़रीद", FAQ "इन-ऐप खरीद"). Olive mostly "ख़…", Coffee mostly "ख…"; the apps write "खरीदार" but "एस्टेट ख़रीद".
-- **Reputation:** "प्रतिष्ठा" (V, O; all three apps) against "साख" (C Act III, FAQ).
-- **Farm (C):** page "फ़ार्म" against the app's "खेत", which the page keeps in "3 खेत स्लॉट".
-- **Legacy titles:** "विरासत उपाधि(याँ)" (V, O) against "विरासत खिताब" (C featureList; "खिताब" in the C FAQ).
-- **Coffee page against app:** "पैटियो" / "पेटियो"; "ऊँचा बेड" / "रेज़्ड बेड"; "सालाना सारांश" / "वार्षिक सारांश"; "रिटायर" / "सेवानिवृत्त".
-- **Olive:** "बिक्री चैनल" (Act III) against "ख़रीदार चैनल" (featureList); Duo FAQ "दो हिस्सों में खुलती है" against featureList "दो-पैनल लेआउट"; Latin "Grand Cru तेल" (meta, og, hero, description) against "ग्रैंड क्रू EVOO" (FAQ, featureList).
-- **Campaign names differ by game**, each matching its app: पूर्ण यात्रा (V, C) against पूर्ण चक्र (O); Vineyard hero "अंतहीन" against "अनंत" elsewhere.
-- **Smaller:** "हिंदी" (V) / "हिन्दी" (O, C); "कोलोफ़न" (V) / "कोलोफ़ोन" (O); "भीतरी डिस्प्ले" (V) / "अंदर की डिस्प्ले" (O, C); FAQ heading "सवाल-जवाब" (V) / "सवाल" (O, C); "ईमेल देखने के लिए" (V) / "ईमेल दिखाने के लिए" (O, C); aria footer "पादलेख" (V) / "फुटर" (O, C); hero "…के नाम से उपलब्ध।" (V, O) / "…नाम से।" (C); Coffee top nav "स्टूडियो" without "(अंग्रेज़ी)".
+- **Game, next version: Nukta in खरीद:** the apps write "खरीद…" about ten times to one; the strays with "ख़रीद…" are V `cellarHelpHighAgeBody`, `estateBundleSeparately`, `saleHelpBottledBody`, `annualPlanningHelpUpgradesBody`, `apEstateRules`, `apEstateRefusalBoughtThisYear`, `estateProjectGuestHouseBody`, `annualPlanningHelpEstateBody`, `annualPlanningHelpEstateDeed`, `helpEstateDeedExample`; O `hdAskBuyer`, `hdAtBestBuyer`, `hdTicketAtBestBuyer`; C `newGameChooseRegionSubtitle`, `newGameChooseVarietySubtitle`, `onboardingBeatLadderBody`. Proposed: drop the nukta.
+- **Game, next version: Reputation (C):** C app "प्रतिष्ठा" (10) with four "साख" strays: `hubLadderNeedsRep`, `hubReputation`, `dryingAlsoNeedsRep`, `summaryReputationMove`. Proposed: "प्रतिष्ठा".
+- **Game, next version: Farm (C):** the C app says "खेत" for the farm in about 50 strings (slots, settings, new farm, abandon, retire button) and "फ़ार्म" in 13 (achievements, `legacyResilientFarmManager`, `bankruptcyInsolventTitle`, `achievement_endless_retired_description`); `popupCampaignComplete` also has "आपकी खेत की विरासत" (खेत is masculine). The page says "फ़ार्म" (h1 "एक कॉफ़ी फ़ार्म से फ़ील्ड नोट्स", meta) and keeps the in-game "3 खेत स्लॉट". Proposed: "फ़ार्म" in the app, as the game's name and the page.
+- **Game, next version: Retire (C):** C app "रिटायर" (5) with strays `campaignRunRetired` "सेवानिवृत्त" and `annualPlanningRetireConfirm` "सेवानिवृत्त हों"; the page says "रिटायर". Proposed: "रिटायर्ड" / "रिटायर हों". (V and O apps say "सेवानिवृत्त", each its own game.)
+- **Game, next version: Campaign names:** Full Arc is पूर्ण यात्रा (V `campaign_full_name`, C `campaignModeFullName`) but पूर्ण चक्र (O `campaignFullTitle`). Proposed: O → "पूर्ण यात्रा". O's "त्वरित फ़सल" is right (English "Quick Harvest").
