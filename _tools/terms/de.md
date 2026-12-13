@@ -64,7 +64,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | No ads / no account / playable offline | Keine Werbung / kein Konto / offline spielbar | all | Olive badge "Keine Werbung, niemals" |
 | single-player game / no timers | Einzelspieler-Spiel / keine Timer | O | |
 | two-pane layout | zweigeteilte Ansicht | all | |
-| e-mail button | Klicken, um E-Mail anzuzeigen | all | |
+| e-mail button | Klicken, um die E-Mail-Adresse anzuzeigen | all | |
 | Mendoza, Marlborough, Napa Valley, Tuscany | Mendoza · Argentinien / Marlborough · Neuseeland / Napa Valley · USA / Toskana · Italien | V | |
 | Andalusia, Kalamata, Tuscany, Tunisia | Andalusien / Kalamata / Toskana / Tunesien | O | |
 | Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands | Brasilien – Cerrado / Kolumbien – Anden / Äthiopien – Hochland / Vietnam – Zentrales Hochland | C | in-game names, decided today |
