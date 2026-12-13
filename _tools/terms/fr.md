@@ -83,6 +83,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | games without ads / farming and tycoon games | jeux sans pub / jeux de ferme et de gestion | compare | 2026-12-13; "sans pub" in title, h1, tag and first FAQ (the typed phrase), "sans publicité" in running text |
 | a supporter pack (generic) | un pack de soutien | compare | 2026-12-13 |
 | five invented estates (Vintage Report) | cinq domaines fictifs | V | 2026-12-13 |
+| Work / Purpose (masthead nav) | Nos jeux / Notre mission | compare | 2026-12-13 triage; Purpose links to the home's business-purpose section, not "Notre approche" |
 
 ## Decided today (2026-12-11)
 

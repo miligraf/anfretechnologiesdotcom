@@ -93,6 +93,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 | rewarded video | vídeos com recompensa | C + comparison page | as the C FAQ |
 | advertising SDK / advertising identifier | SDK de publicidade / identificador de publicidade do iOS | comparison page | |
 | Get it on the App Store (button) | Baixar na App Store | comparison page | as the game pages |
+| oil is only as good as how you press it | o azeite só é tão bom quanto a sua prensagem | comparison page | triage 2026-12-13; "prensagem" as the O page ("Primeira prensagem") |
 
 ## Decided today (2026-12-11)
 

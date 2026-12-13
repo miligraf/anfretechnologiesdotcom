@@ -87,6 +87,8 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 | Compare the three games (footer link, eyebrow) | Confronta i tre giochi | all + compare | |
 | farming and tycoon games | giochi di fattoria e gestionali | compare | title: "gestionali di fattoria" |
 | Age rating (compare table) | Fascia d'età | compare | short enough for the 6.5rem phone label |
+| oil is only as good as how you press it | l'olio è buono quanto la sua spremitura | compare | triage 2026-12-13; "spremitura" as the O page ("Prima spremitura") |
+| which buyer to chase | a quale acquirente puntare | compare | triage 2026-12-13; not "inseguire" |
 | five invented estates (Vintage Report) | cinque tenute inventate | V | |
 
 ## Decided today (2026-12-11)

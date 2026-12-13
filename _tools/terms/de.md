@@ -104,3 +104,5 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | Compare the three games (link, eyebrow) | Die drei Spiele im Vergleich | all + compare | footer link of the three game pages |
 | farming and tycoon games | Farm- und Aufbauspiele | compare | "Aufbauspiel" is the German genre word for tycoon/management |
 | Age rating / campaign lengths (table labels) | Altersfreigabe / Spieldauer | compare | "Spieldauer" keeps the phone-layout label short |
+| Work / Purpose (masthead nav) | Spiele / Unser Ziel | compare | 2026-12-13 triage; Purpose links to the home's business-purpose section, not "Anspruch" |
+| a quick game of five years (FAQ) | eine kurze Kampagne über fünf Jahre | compare | 2026-12-13 triage; not "ein kurzes Spiel" (Spiel = the game itself) |
