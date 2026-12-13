@@ -87,6 +87,13 @@ Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.htm
 - 実績 for achievements (C's 達成項目 replaced); 基本的なゲームプレイ in the offline answer, one sentence on all three; 基本無料（アプリ内課金あり） as the badge; 地域 in C's section tag and aria-label (産地 kept for "origins" in the JSON-LD description); 触覚フィードバック for haptics (O's 振動 replaced); 手で枝を摘む for Pick by Feel (app name); 称号 for C's Legacy tag.
 - Page chrome: dash ——; no Latin–kana space; store aria-label App Storeでダウンロード; 無断転載を禁じます; （英語） on every link to an English-only page; 年齢制限は…です.
 
+## Added 2026-12-13 (copy batch and the comparison page)
+
+- **Offline, one wording everywhere (replaces the 12-11 answer above):** "core gameplay works offline, with no internet connection" = 基本的なゲームプレイはオフラインで動作し、インターネット接続は不要です (FAQ answers insert 、iPhoneでもiPadでも after は). "Buying or restoring an in-app purchase needs a connection." = アプリ内課金の購入や復元には、インターネット接続が必要です。 完全に dropped with the English "fully". The FAQ answer now opens はい。, not はい——.
+- **Badges:** Free to download = ダウンロード無料; One-time purchases = 買い切り購入 (V, C; 基本無料（アプリ内課金あり） retired with "Free w/ IAP"). Olive grove eyebrows: 無料 / アプリ内課金.
+- **Supporter packs:** Vintner's Patron = 「ワイナリーのパトロン」パック (V, as before); Estate Patron (O) and Roaster's Patron (C) stay English, 「Estate Patron」パック / 「Roaster's Patron」パック (planner 2026-12-13; the apps say エステートパトロン and 焙煎所のパトロン). Generic "supporter pack" = サポーターパック. **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive 「エステートパトロン」パック, Coffee 「焙煎所のパトロン」パック.**
+- **Comparison page:** "Compare the three games" = 3つのゲームを比較 (footer link, eyebrow); farming and tycoon games = 農園・経営ゲーム; commodity market (C) = コモディティ市場; advertising SDK = 広告SDK; rewarded video = リワード動画; Vintage Report = ヴィンテージ・レポート (app `vintageReportTitle`).
+
 ## Inconsistent, to settle
 
 - **Game, next version: buyer ladder.** Coffee app: 買い手のはしご (`hubLadderTitle`) vs 買い手の階段 (`newGameChooseVarietySubtitle`, `onboardingBeatLadderTitle`); pages use はしご. Proposed: はしご in both keys.

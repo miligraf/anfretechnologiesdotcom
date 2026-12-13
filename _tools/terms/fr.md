@@ -74,6 +74,15 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | Mendoza, Marlborough, Napa Valley, Tuscany | Mendoza · Argentine / Marlborough · Nouvelle-Zélande / Napa Valley · États-Unis / Toscane · Italie | V | |
 | Andalusia, Kalamata, Tuscany, Tunisia | Andalousie / Kalamata / Toscane / Tunisie | O | |
 | Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands | Brésil – Cerrado / Colombie – Andes / Éthiopie – Hauts Plateaux / Vietnam – Hauts Plateaux du Centre | C | decided today |
+| Free to download / One-time purchases (hero badges) | Téléchargement gratuit / Achats uniques | V, O, C | 2026-12-13; replace the badge "Gratuit avec achats intégrés" (V, C); O has only the first |
+| core gameplay works offline, with no internet connection | le jeu principal fonctionne hors ligne, sans connexion internet | all + compare | 2026-12-13, one wording on every page (planner); FAQ: "Le jeu principal de X fonctionne hors ligne sur iPhone et iPad, sans connexion internet" |
+| Buying or restoring an in-app purchase needs a connection. | Acheter ou restaurer un achat intégré nécessite une connexion. | all + compare | 2026-12-13, one wording |
+| Free / In-app purchase (grove eyebrow) | Gratuit / Achat intégré | O | 2026-12-13 |
+| Estate Patron / Roaster's Patron (supporter packs) | le pack Estate Patron / le pack Roaster's Patron | O, C | 2026-12-13, English names kept (planner); in-game `settingsPatronTitle` "Mécène du Domaine" (O), "Mécène du Torréfacteur" (C) **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive pack Mécène du Domaine, Coffee pack Mécène du Torréfacteur.** |
+| Compare the three games (footer link, eyebrow) | Comparer les trois jeux | all + compare | 2026-12-13 |
+| games without ads / farming and tycoon games | jeux sans pub / jeux de ferme et de gestion | compare | 2026-12-13; "sans pub" in title, h1, tag and first FAQ (the typed phrase), "sans publicité" in running text |
+| a supporter pack (generic) | un pack de soutien | compare | 2026-12-13 |
+| five invented estates (Vintage Report) | cinq domaines fictifs | V | 2026-12-13 |
 
 ## Decided today (2026-12-11)
 

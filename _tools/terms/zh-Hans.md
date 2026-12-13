@@ -73,6 +73,17 @@ Pages: `apps/vineyard-sim/index.zh-Hans.html` (V), `apps/olive-grove-sim/index.z
 | no account | 无需账号 | V O C | |
 | Free with IAP (badge) | 免费（含内购） | V C | |
 | single-player, no timers | 单人游戏 / 没有计时器 | O C | C: 也没有计时器可以跳过 |
+| Free to download / One-time purchases (badges, 2026-12-13) | 免费下载 / 一次性购买 | V O C | replace the 免费（含内购） badge on V and C; O has 免费下载 only |
+| core gameplay works offline, with no internet connection (2026-12-13) | 核心玩法可离线游玩，无需联网 | V O C + compare | replaces 核心玩法完全离线，无需联网 (English dropped "fully"); FAQ answers start 可以。 |
+| Buying or restoring an in-app purchase needs a connection. | 购买或恢复应用内购买项目需要联网。 | V O C + compare | |
+| Estate Patron (O) / Roaster's Patron (C) pack | Estate Patron 礼包 / Roaster's Patron 礼包 | O C | names kept in English (planner, 2026-12-13); apps say 庄园赞助 / 烘焙坊赞助人 (`settingsPatronTitle`) **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive 庄园赞助礼包, Coffee 烘焙坊赞助人礼包.** |
+| supporter pack (generic) | 赞助人礼包 | compare | |
+| Compare the three games (footer link) | 比较三款游戏 | V O C + compare | |
+| farming and tycoon games | 农场模拟经营游戏 | compare | 模拟经营 is the usual Chinese genre word for tycoon/management |
+| rewarded video (ads) | 激励视频 | C + compare | 连激励视频也没有 |
+| advertising SDK / advertising identifier | 广告 SDK / 广告标识符 | compare | |
+| Free regions / Paid regions, one-time | 免费产区 / 付费产区（一次性购买） | compare | table heads; 高级 stays the per-region tier label |
+| In-app purchase (Olive grove label) | 应用内购买 | O | 庄园 III · 意大利 · 应用内购买 |
 
 ## Decided today (triage 2026-12-11)
 

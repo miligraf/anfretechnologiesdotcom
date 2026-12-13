@@ -88,3 +88,19 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 - **Game, next version: Lot (C):** pages say "Partie" (= V and O apps); the Coffee app mixes "Partie" (11), "Charge" (24) and "Los" (5), e.g. `buyer_local_description`, `cuppingYearOneHint`, `worldPriceLotFeels`. Proposed: "Partie". Vineyard's page "eigene Charge" means a batch in the cellar, not a lot; kept.
 - **Game, next version: Retire (C):** page "zur Ruhe setzen" / "Ruhestand" (as the V app and C's `campaignModeEndlessSubtitle`); C buttons `annualPlanningRetireButton` "Von dieser Farm zurücktreten", `annualPlanningRetireTitle` "Nach {years} Jahren zurücktreten?", `annualPlanningRetireConfirm` "Zurücktreten". Proposed: "Auf dieser Farm in den Ruhestand gehen", "Nach {years} Jahren in den Ruhestand gehen?", "In den Ruhestand gehen".
 - **Game, next version: Campaign names differ by game:** Full Arc is Voller Bogen (V `campaign_full_name`), Der große Bogen (O `campaignFullTitle`), Volle Laufbahn (C `campaignModeFullName`, `achievement_full_arc_complete_title`). Proposed: "Voller Bogen" in all three. Quick "Kurz" (V, C) against "Schnelle Ernte" (O) is right: O's English is "Quick Harvest".
+
+## Added 2026-12-13 (copy batch and `games-without-ads/index.de.html`)
+
+| English | Deutsch | Game | Note |
+|---|---|---|---|
+| core gameplay works offline, with no internet connection | das eigentliche Spiel läuft offline, ganz ohne Internetverbindung | all + compare | one wording everywhere; FAQ: "Bei <Spiel> läuft das eigentliche Spiel offline auf iPhone und iPad, ganz ohne Internetverbindung: …"; replaces "das Kernspiel läuft vollständig offline" |
+| Buying or restoring an in-app purchase needs a connection. | Zum Kaufen oder Wiederherstellen eines In-App-Kaufs brauchst du eine Internetverbindung. | all + compare | one wording everywhere |
+| Free to download / One-time purchases (badges) | Kostenloser Download / Einmalkäufe | all | replace the badge "Kostenlos mit In-App-Käufen" (V, C) and "Eine Mühle" (O) |
+| In-app purchase (grove label) | In-App-Kauf | O | "Gut III · Italien · In-App-Kauf"; free groves "· Kostenlos" |
+| rewarded video | Belohnungsvideos | C + compare | "nicht einmal Belohnungsvideos" |
+| Estate Patron / Roaster's Patron | Estate Patron-Paket / Roaster's Patron-Paket | O, C | English names kept (planner 2026-12-13), hyphenated like the existing "Vintner's Patron-Paket"; the apps say "Gutspatron", "Patron der Rösterei" **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive Paket „Gutspatron“, Coffee Paket „Patron der Rösterei“.** |
+| supporter pack | Unterstützerpaket | compare | |
+| invented estates of the region | erfundene Weingüter der Region | V | Vintage Report sentence |
+| Compare the three games (link, eyebrow) | Die drei Spiele im Vergleich | all + compare | footer link of the three game pages |
+| farming and tycoon games | Farm- und Aufbauspiele | compare | "Aufbauspiel" is the German genre word for tycoon/management |
+| Age rating / campaign lengths (table labels) | Altersfreigabe / Spieldauer | compare | "Spieldauer" keeps the phone-layout label short |

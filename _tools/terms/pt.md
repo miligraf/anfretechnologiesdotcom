@@ -80,6 +80,19 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 | Is … free? (FAQ) | Vineyard Sim é gratuito? | all | no article before a game name |
 | single-player / no timers | para um jogador / sem temporizadores | O, C | C: "Sem temporizadores para pular" |
 | no login, registration | login, cadastro | all | |
+| Free to download (badge, chip) / One-time purchases (badge, chip) | Download gratuito / Compras únicas | V, O, C | 2026-12-13; as the offers JSON-LD "Download gratuito, com compras únicas opcionais"; replaces "Grátis + compras" (V) and "Grátis com compras dentro do app" (C) |
+| core gameplay works offline, with no internet connection | a jogabilidade principal funciona offline, sem conexão com a internet | all + comparison page | 2026-12-13; one wording on every pt page |
+| Buying or restoring an in-app purchase needs a connection. | Fazer ou restaurar uma compra dentro do app exige conexão com a internet. | all + comparison page | 2026-12-13 |
+| Free / In-app purchase (O grove eyebrows) | Gratuita / Compra dentro do app | O | agrees with "Propriedade"; FAQ word "gratuito" |
+| Vintage Report | Relatório da safra | V | as the app (`vintageReportTitle`) |
+| Estate Patron / Roaster's Patron pack | pacote Estate Patron / pacote Roaster's Patron | O / C | kept in English on the planner's 2026-12-13 rule; the apps say "Patrono da Propriedade" / "Patrono da Torrefação" (`settingsPatronTitle`) **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive pacote Patrono da Propriedade, Coffee pacote Patrono da Torrefação.** |
+| supporter pack (generic) | pacote de apoiador | comparison page | |
+| invented estates (Vintage Report rivals) | vinícolas fictícias | V | |
+| Compare the three games (footer link, eyebrow) | Compare os três jogos | all + comparison page | |
+| farming and tycoon games | jogos de fazenda e gestão | comparison page | "simuladores de fazenda e gestão" in the title |
+| rewarded video | vídeos com recompensa | C + comparison page | as the C FAQ |
+| advertising SDK / advertising identifier | SDK de publicidade / identificador de publicidade do iOS | comparison page | |
+| Get it on the App Store (button) | Baixar na App Store | comparison page | as the game pages |
 
 ## Decided today (2026-12-11)
 

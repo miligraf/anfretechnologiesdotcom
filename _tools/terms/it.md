@@ -76,6 +76,18 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 | Is … free? (FAQ) / motto / noscript | … è gratuito? / La chiarezza batte il realismo / JavaScript disabilitato | all | |
 | single-player / no timers | per singolo giocatore / senza timer | O | C: "Nessun timer da saltare" |
 | iPhone Duo inner display, two panes | schermo interno / due pannelli | all | |
+| Free to download / One-time purchases (badges, chips) | Download gratuito / Acquisti una tantum | all | 2026-12-13; replaces "Gratis + acquisti" (V) and "Gratis con acquisti in-app" (C) on the pages; O badge "Download gratuito" too |
+| core gameplay works offline, with no internet connection | il cuore del gioco funziona offline, senza connessione a internet | all + compare | 2026-12-13, one wording everywhere; FAQ form "In <game> il cuore del gioco funziona offline su iPhone e iPad, senza connessione a internet: …" |
+| Buying or restoring an in-app purchase needs a connection. | Per comprare o ripristinare un acquisto in-app serve una connessione. | all + compare | 2026-12-13, one wording everywhere |
+| Free / In-app purchase (O grove eyebrows) | Gratis / Acquisto in-app | O | 2026-12-13; "Gratis" (invariable), as the V and C tier labels |
+| rewarded video | video con ricompensa | C, compare | "nemmeno video con ricompensa" |
+| Estate Patron pack (O) / Roaster's Patron pack (C) | pacchetto Estate Patron / pacchetto Roaster's Patron | O, C | 2026-12-13 planner: English names on the pages; the games say "Mecenate della Tenuta" / "Mecenate della Torrefazione" (`settingsPatronTitle`) **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive pacchetto Mecenate della Tenuta, Coffee pacchetto Mecenate della Torrefazione.** |
+| supporter pack (generic) | pacchetto sostenitore | compare | |
+| bundles (generic) | bundle | compare | invariable; the named ones keep their page names (Estate Bundle, Pacchetto tutte le regioni) |
+| Compare the three games (footer link, eyebrow) | Confronta i tre giochi | all + compare | |
+| farming and tycoon games | giochi di fattoria e gestionali | compare | title: "gestionali di fattoria" |
+| Age rating (compare table) | Fascia d'età | compare | short enough for the 6.5rem phone label |
+| five invented estates (Vintage Report) | cinque tenute inventate | V | |
 
 ## Decided today (2026-12-11)
 
@@ -88,3 +100,4 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 - Owner: Coffee `<title>` and H1 keep "piantagione di caffè" (chosen in triage so the title does not read as a café game); the body now says "fattoria" as the game. Keep, or move the title and H1 to "fattoria di caffè" too?
 - Game, next version: Full Arc "Arco Completo" (C, as its game) vs "Arco completo" (V, O). Proposed: Coffee `campaignModeFullName` → "Arco completo"; then the Coffee page follows.
 - Game, next version: Read the rim (V): page and store say «Leggi l'unghia» (feature) and "bordo" (the rim itself); the game button says "Leggi il bordo" (`rimReadAction`, `rimReadActionFinest`). Proposed: the button takes «Leggi l'unghia».
+- Planner, 2026-12-13: Estate Patron (O) and Roaster's Patron (C) stand in English on the pages, while the Italian games say "Mecenate della Tenuta" (`olive_grove_sim/lib/l10n/app_it.arb:742`) and "Mecenate della Torrefazione" (`coffee_grower_sim/lib/l10n/app_it.arb:253`). Vineyard's game keeps "Vintner's Patron" in Italian, so V is consistent. Keep English, or follow the games? **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive pacchetto Mecenate della Tenuta, Coffee pacchetto Mecenate della Torrefazione.**

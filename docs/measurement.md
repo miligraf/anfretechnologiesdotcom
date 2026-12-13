@@ -62,8 +62,9 @@ them:
 
 - `data-app="<app-slug>"` — which app.
 - `data-placement="<placement-slug>"` — which spot on the page. Current
-  values in use: `home-card`, `app-hero`, and `press-card`. The three App Store
-  CTAs on `/press/` use `press-card`.
+  values in use: `home-card`, `app-hero`, `press-card` and `compare-table`. The three App Store
+  CTAs on `/press/` use `press-card`; the three on `/games-without-ads/` (ten languages, since
+  2026-12-13) use `compare-table`, with `ct=compare-<game>` and `ct=compare-<game>-<loc>`.
 
 ## Google Analytics (GA4) forwarding
 

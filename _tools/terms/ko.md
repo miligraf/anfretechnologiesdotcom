@@ -1,6 +1,6 @@
 # Term list: Korean (`ko`)
 
-Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.html` (O), `apps/coffee-grower-sim/index.ko.html` (C), as of 2026-12-11 after the second-model review. The pages are the reference; in-app names come from each game's `lib/l10n/app_ko.arb`.
+Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.html` (O), `apps/coffee-grower-sim/index.ko.html` (C), `games-without-ads/index.ko.html` (G, from 2026-12-13), as of 2026-12-11 after the second-model review. The pages are the reference; in-app names come from each game's `lib/l10n/app_ko.arb`.
 
 - **Language:** Korean (South Korea), standard written. FAQ answers and support text in 합니다체 (-ㅂ니다, questions -나요?); a few instructions in -세요. Literary blocks (overture, acts/phases, region notes) in 해라체 (-다, -라: 수확 시기를 정하라). Pull quote in 한다체 on all three (시뮬레이션한다). One register per block.
 - **Punctuation and spacing:** half-width , . : ? ( ) with normal word spacing; no space before a parenthesis in running text (무료(인앱 구매 포함), 양(kg)), but nav labels write 스튜디오 (영문); every link to an English-only page ends in (영문). Particles attach directly to Latin names (Vineyard Sim은, App Store에서는). Middle dot · in iPhone·iPad (C chip: iPhone · iPad). Dash " — ".
@@ -72,10 +72,22 @@ Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.htm
 | cozy | 아늑한 | V O C | titles and descriptions |
 | no ads | 광고 없음 | V O C | O badge: 광고 절대 없음 |
 | playable offline | 오프라인 플레이 | V O C | |
-| core gameplay (offline FAQ, C loop FAQ) | 핵심 게임플레이 | V O C | 네 — 핵심 게임플레이는 완전히 오프라인으로 진행되며 인터넷 연결이 필요하지 않습니다. on all three |
+| core gameplay (offline FAQ, C loop FAQ) | 핵심 게임플레이 | V O C | offline sentence: see the 2026-12-13 rows below (the 12-11 sentence 완전히 오프라인으로 진행되며 is retired) |
 | no account | 계정 없음 | V O C | 계정 불필요 retired |
 | Free with IAP (badge) | 무료(인앱 구매 포함) | V C | |
 | single-player, no timers | 싱글 플레이어 게임 / 타이머 없음 / 건너뛸 수 있는 타이머 | O C | C: 건너뛸 수 있는 타이머도 없다 |
+| core gameplay works offline, with no internet connection | 핵심 게임플레이는 인터넷 연결 없이 오프라인으로 작동합니다 | V O C G | 2026-12-13; one wording everywhere (FAQ: 네. *game*의 핵심 게임플레이는 iPhone과 iPad에서 인터넷 연결 없이 …) |
+| Buying or restoring an in-app purchase needs a connection. | 인앱 구매를 하거나 복원할 때는 인터넷 연결이 필요합니다. | V O C G | 2026-12-13 |
+| Free to download / One-time purchases (badges) | 무료 다운로드 / 1회 구매 | V O C | 2026-12-13; replace 무료(인앱 구매 포함) |
+| Roaster's Patron pack / Estate Patron pack | Roaster's Patron 팩 / Estate Patron 팩 | C O | 2026-12-13, English names per the planner; app: 로스터리 후원자 / 에스테이트 후원 (`settingsPatronTitle`) **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive 에스테이트 후원 팩, Coffee 로스터리 후원자 팩.** |
+| supporter pack (generic) | 후원자 팩 | G | |
+| Compare the three games | 세 게임 비교 | V O C G | footer link and eyebrow |
+| farming and tycoon games | 농장·경영 게임 | G | 경영 for tycoon in running text; 타이쿤 stays in the game pages' JSON-LD |
+| rewarded video (ads) | 보상형 광고 | C G | |
+| advertising SDK / advertising identifier | 광고 SDK / 광고 식별자 | G | |
+| invented estates (Vintage Report) | 가상 와이너리 | V | |
+| storage cost (cellar) | 보관 비용 | V | app `cellarHelpStorageTitle` |
+| By the game's own rules, not a real certification | 게임 자체의 규칙에 따른 등급이며, 실제 인증이 아닙니다 | O | |
 
 ## Decided today (triage 2026-12-11)
 

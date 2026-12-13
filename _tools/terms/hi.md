@@ -72,6 +72,16 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | Andalusia, Kalamata, Tuscany, Tunisia | अंडालूसिया / कलामाता / टस्कनी / ट्यूनीशिया | O | |
 | Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands | ब्राज़ील – सेराडो / कोलंबिया – एंडीज़ / इथियोपिया – हाइलैंड्स / वियतनाम – मध्य हाइलैंड्स | C | app names, decided today |
 | Studio / About / Terms (footer) | स्टूडियो (अंग्रेज़ी) / परिचय (अंग्रेज़ी) / नियम एवं शर्तें (अंग्रेज़ी) | all | decided today |
+| Free to download / One-time purchases (badges) | मुफ़्त डाउनलोड / एकमुश्त खरीद | all, compare | 2026-12-13; "एकमुश्त खरीद" was already the Olive FAQ's word |
+| core gameplay works offline, with no internet connection | मुख्य गेमप्ले बिना इंटरनेट कनेक्शन के ऑफ़लाइन चलता है | all, compare | 2026-12-13, one wording everywhere (replaces "मुख्य खेल/गेम … पूरी तरह ऑफ़लाइन") |
+| Buying or restoring an in-app purchase needs a connection | इन-ऐप खरीद करने या उसे बहाल करने के लिए कनेक्शन ज़रूरी है | all, compare | 2026-12-13; "बहाल" as the apps' "खरीदारी बहाल करें" |
+| Compare the three games (footer, eyebrow) | तीनों गेम की तुलना | all, compare | 2026-12-13 |
+| In-app purchase (grove label) | इन-ऐप खरीद | O | 2026-12-13 |
+| Estate Patron / Roaster's Patron pack; a supporter pack | Estate Patron पैक / Roaster's Patron पैक; संरक्षक पैक | O, C, compare | 2026-12-13, English names kept on the planner's rule (apps: एस्टेट संरक्षक, रोस्टर का संरक्षक); V keeps वाइनरी संरक्षक **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive एस्टेट संरक्षक पैक, Coffee रोस्टर का संरक्षक पैक.** |
+| farming game / tycoon / rewarded video | फ़ार्मिंग गेम / टाइकून / रिवॉर्ड वीडियो | C, compare | 2026-12-13 |
+| the cellar charges storage | सेलर भंडारण का ख़र्च लेता है | V | app "भंडारण लागत", "सेलर भंडारण" |
+| invented estates (Vintage Report) | काल्पनिक एस्टेट्स | V | 2026-12-13 |
+| free regions / one-time paid regions / age rating (compare table) | मुफ़्त क्षेत्र / एकमुश्त खरीद वाले क्षेत्र / आयु रेटिंग | compare | 2026-12-13 |
 
 ## Decided today (2026-12-11)
 

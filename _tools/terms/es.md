@@ -74,6 +74,15 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | Free w/ IAP (V hero row) / Free with IAP (C chip) | Gratis + compras / Gratis con compras en la app | V / C | the V hero row is short and letter-spaced, as the English short form; kept |
 | JavaScript disabled (noscript) | JavaScript desactivado | all | |
 | single-player / no timers | para un jugador / sin temporizadores | O | C: "Sin temporizadores que saltarte" |
+| Free to download / One-time purchases (badges) | Descarga gratuita / Compras únicas | all | 2026-12-13; replace "Gratis + compras" (V), "Gratis con compras en la app" (C) and the O badge "Una almazara" |
+| core gameplay works offline, with no internet connection | el juego principal funciona sin conexión a internet | all + compare page | 2026-12-13; one wording on every page; FAQ form "El juego principal de <game> funciona sin conexión a internet en iPhone y iPad: …" |
+| Buying or restoring an in-app purchase needs a connection. | Para comprar o restaurar una compra dentro de la app hace falta conexión. | all + compare page | 2026-12-13 |
+| In-app purchase (O grove eyebrow) | Compra dentro de la app | O | 2026-12-13; "Free" there = "Gratis" |
+| Estate Patron pack / Roaster's Patron pack | pack Estate Patron / pack Roaster's Patron | O / C | 2026-12-13, names kept in English (planner); the games say "Mecenas de la Finca" / "Mecenas de la Tostaduría" (ARB settingsPatronTitle) **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive pack Mecenas de la Finca, Coffee pack Mecenas de la Tostaduría.** |
+| supporter pack (generic) | pack de apoyo | compare page | |
+| farming and tycoon games | juegos de granja y de gestión | compare page, C hero | genre words; "finca" stays the in-game farm |
+| Compare the three games (footer link, eyebrow) | Comparar los tres juegos | all + compare page | |
+| commodity market | mercado de commodities | compare page | the Coffee game says "commodity" (achievement "Más que un commodity") |
 
 ## Decided today (2026-12-11)
 
