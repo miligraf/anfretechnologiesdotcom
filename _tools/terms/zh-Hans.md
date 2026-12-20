@@ -45,7 +45,7 @@ Pages: `apps/vineyard-sim/index.zh-Hans.html` (V), `apps/olive-grove-sim/index.z
 | the cooper's lot | 制桶匠的存货 | V | app |
 | canopy / ripening (grapes) | 冠层管理 / 成熟 | V | |
 | mill (place) | 榨油坊 | O | |
-| stone mill, centrifuge, hydraulic press | 石磨 / 离心分离 / 液压压榨 | O | app (`millingName*`, without the （传统）/（现代） glosses) |
+| stone mill, centrifuge, hydraulic press | 石磨 / 离心分离 / 液压榨油机 | O | app (`millingName*`, without the （传统）/（现代） glosses) |
 | Olio Nuovo (unfiltered), paper filtering, natural settling | 不过滤的新油 / 纸质过滤 / 自然澄清 | O | app 不过滤（新油）, 纸质过滤, 自然澄清（倒罐）; not in Latin |
 | Protected Origin seal | 原产地保护印章 | O | short form 产区印章 |
 | on years / off years; fruit thinning | 大年 / 小年 / 疏果 | O | app |

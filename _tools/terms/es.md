@@ -43,7 +43,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | estate slots (V) / farm slots (C) | ranuras de finca / espacios de finca | V, C | each its game's term |
 | grove / olive tree | olivar / olivo | O | |
 | olive fly | mosca del olivo | O | |
-| mill (the place) | almazara | O | also badge "Una almazara", meta, og and hero; game upgrade "Instalación de almazara", seal rules, store; "molino" only for the milling method ("Molino de piedra", "elige molino") |
+| mill (the place) | almazara | O | also badge "Una almazara", meta, og and hero; game upgrade "Almazara" (since 1.4.4; was "Instalación de almazara"), seal rules, store; "molino" only for the milling method ("Molino de piedra", "elige molino") |
 | stone mill / centrifuge / hydraulic press | Molino de piedra / centrífuga / prensa hidráulica | O | |
 | Olio Nuovo / paper / natural settling | Olio Nuovo / filtro de papel / decantación natural | O | |
 | on years / off years | años de carga / de descarga | O | game since 1.4.4: "Año de carga", "Año de descarga" (was "de descanso") |

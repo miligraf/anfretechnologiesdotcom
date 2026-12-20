@@ -25,7 +25,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | A grower's lot / its own batch | Die Partie eines Winzers / eigene Charge | V | in-game title; "zugekaufter Wein" |
 | the vertical / three vintages running | Vertikale / drei aufeinanderfolgende Jahrgänge | V | |
 | Drip Irrigation / Weather Station / Barrel Program / Tasting Room | Tröpfchenbewässerung / Wetterstation / Fassprogramm / Vinothek | V | in-game upgrade names |
-| upgrades | Upgrades (V, C) / Verbesserungen (O) | all | each as its game: V `upgradesTitle`, O `planUpgrades`, C; not "Ausbau" (in the V app that is the cellar ageing) |
+| upgrades | Upgrades (V, C, and O since 1.4.4; O was Verbesserungen) | all | each as its game: V `upgradesTitle`, O `planUpgrades`, C; not "Ausbau" (in the V app that is the cellar ageing) |
 | The Competition / Medal Case | Wettbewerb / Medaillenvitrine | V | in-game |
 | Local Wine Shop / International Distributor | Lokalen Weingeschäft / Internationalen Distributor | V | dative on the page; in-game "Lokales Weingeschäft", "Internationaler Distributor" |
 | Table Wine / Reserve / Grand Cru; Unknown / Prestigious | Tafelwein / Reserve / Grand Cru / Unbekannt / Renommiert | V | quality, then reputation tiers |
