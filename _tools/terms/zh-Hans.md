@@ -13,7 +13,7 @@ Pages: `apps/vineyard-sim/index.zh-Hans.html` (V), `apps/olive-grove-sim/index.z
 | Full Arc | 完整历程 | V O C | 20 个年份 (V), 20 年 (O), 15 年 (C) |
 | Endless | 无尽 / 无尽模式 | V O C | app: 无尽 (V, C), 无尽模式 (O); pages use both |
 | Quick / Quick Harvest | 快速 / 速成采收 | V O C | 速成采收 is Olive's own name (app) |
-| campaign | 战役 | V O C | app; 一局 for one game |
+| campaign | 战役 (V, C); O: 经营 / 经营年限 (campaign length) | V O C | app; 一局 for one game; Olive's app dropped 战役 in 1.4.4 |
 | vintage | 年份 | V | |
 | estate (Vineyard) | 酒庄 | V | 庄园 only in the nav name 庄园纪事 (Folio) |
 | grove (Olive) / farm (Coffee) | 橄榄园 / 农场 | O C | Olive estate labels: 庄园 I · 西班牙 |

@@ -36,7 +36,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | blocks | Blöcke | V | in-game "Block"; not "Parzellen" |
 | grove / mill / Estate I–IV | Hain / Mühle / Gut I | O | grove labels "Gut I" to "Gut IV" |
 | Protected Origin seal | Siegel Geschützte Herkunft | O | in-game, no quotes |
-| on years / off years | Tragjahre / Ruhejahr | O | in-game |
+| on years / off years | On-Jahre / Off-Jahr ("On- und Off-Jahre") | O | in-game since 1.4.4 (was Tragjahre / Ruhejahr) |
 | thinning the fruit smooths the swing | Fruchtausdünnung glättet den Zyklus | O | in-game sentence |
 | Lampante / Virgin / Extra Virgin / Premium EVOO / Grand Cru EVOO | Lampante / Nativ / Nativ extra / Premium EVOO / Grand Cru EVOO | O | "Güteklassen"; in-game |
 | stone mill / centrifuge / hydraulic press / paper / natural settling | Steinmühle / Zentrifuge / hydraulische Presse / Papier / natürliches Absetzen | O | app: "Hydraulikpresse", "Papiergefiltert", "Natürliche Klärung" |

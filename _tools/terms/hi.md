@@ -37,7 +37,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | harvest / pick / six grape varieties | कटाई / तुड़ाई / अंगूर की छह किस्में | V | |
 | grove / mill / lot | बाग़ / मिल / खेप | O | "खेप" is the Olive app's lot |
 | Protected Origin seal | संरक्षित उत्पत्ति मुहर | O | in-game |
-| on years / off years / fruit thinning | भरपूर वर्ष / हल्का वर्ष / फल विरलन | O | in-game |
+| on years / off years / fruit thinning | भरपूर उपज / कम उपज ("भरपूर और कम उपज वाले साल") / फल विरलन | O | in-game since 1.4.4 (was भरपूर वर्ष / हल्का वर्ष) |
 | Lampante / Virgin / Extra Virgin / Premium EVOO / Grand Cru EVOO | लैंपांते / वर्जिन / एक्स्ट्रा वर्जिन / प्रीमियम EVOO / ग्रैंड क्रू EVOO | O | grades, in-game |
 | stone mill / centrifuge / hydraulic press | पत्थर की चक्की / सेंट्रीफ़्यूज / हाइड्रॉलिक प्रेस | O | in-game |
 | Olio Nuovo / paper / settling / filtration | ओलियो नुओवो / पेपर फ़िल्टर / निथार / छनाई | O | |

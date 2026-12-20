@@ -49,7 +49,7 @@ Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.htm
 | stone mill, centrifuge, hydraulic press | 맷돌 / 원심분리 / 유압 압착 | O | app; O prose 원심분리기 |
 | Olio Nuovo, paper, natural settling | 올리오 누오보 / 종이 여과 / 자연 침전 | O | app; unfiltered = 무여과 |
 | Protected Origin seal | 원산지 보호 인장 | O | |
-| on years / off years; fruit thinning | 풍년 / 쉬는 해 / 적과 | O | app; alternate bearing = 해거리; thinning glossed 적과(열매 솎기) |
+| on years / off years; fruit thinning | 풍년 / 흉년 / 적과 | O | app since 1.4.4 (off year was 쉬는 해); alternate bearing = 해거리; thinning glossed 적과(열매 솎기) |
 | supply contracts | 공급 계약 | O | app |
 | DOP Estate | DOP 에스테이트 | O | app buyer name |
 | bulk / gourmet retailer / premium chef | 대량 구매자 / 고급 식료품점 / 프리미엄 셰프 | O | app buyer names (`buyerNameBulk`, `buyerNameChef`) |

@@ -46,7 +46,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | mill (the place) | almazara | O | also badge "Una almazara", meta, og and hero; game upgrade "Instalación de almazara", seal rules, store; "molino" only for the milling method ("Molino de piedra", "elige molino") |
 | stone mill / centrifuge / hydraulic press | Molino de piedra / centrífuga / prensa hidráulica | O | |
 | Olio Nuovo / paper / natural settling | Olio Nuovo / filtro de papel / decantación natural | O | |
-| on years / off years | años de carga / de descanso | O | game: "Año de carga", "Año de descanso" |
+| on years / off years | años de carga / de descarga | O | game since 1.4.4: "Año de carga", "Año de descarga" (was "de descanso") |
 | Extra Virgin / Premium EVOO / Grand Cru EVOO | Virgen extra / AOVE premium / Grand Cru AOVE | O | also Lampante, Virgen |
 | oil tasting / lab sheet | cata del aceite / informe de laboratorio | O | |
 | Protected Origin seal | sello de Origen Protegido | O | |

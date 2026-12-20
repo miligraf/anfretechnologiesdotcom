@@ -38,7 +38,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | cellar / vintage / blending / vessel / grape / harvest | cave / millésime / assemblage / contenant / cépage / vendanges | V | |
 | grove / mill | oliveraie / moulin | O | |
 | Protected Origin seal | sceau Origine Protégée | O | in-game, capitals kept |
-| on years / off years | années de charge / année de repos | O | in-game |
+| on years / off years | années pleines / année creuse | O | in-game since 1.4.4 (was années de charge / année de repos) |
 | thinning the fruit smooths the swing | éclaircir les fruits lisse le cycle | O | in-game sentence |
 | Lampante / Virgin / Extra Virgin / Premium EVOO / Grand Cru EVOO | Lampante / Vierge / Vierge extra / HOVE premium / Grand Cru HOVE | O | grades, in-game |
 | stone mill / centrifuge / hydraulic press / paper / natural settling | moulin à pierre / centrifugeuse / presse hydraulique / filtration sur papier / décantation naturelle | O | in-game "Moulin à pierre" (`millingNameStone`); not "meule de pierre", "moulin en pierre" |

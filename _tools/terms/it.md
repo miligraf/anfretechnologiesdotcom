@@ -47,7 +47,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 | mill (the place) / milling | frantoio / molitura | O | "olio molito" (game) |
 | stone mill / centrifuge / hydraulic press | Frantoio a pietra / centrifuga / pressa idraulica | O | |
 | Olio Nuovo / paper / natural settling | Olio Nuovo / filtro di carta / decantazione naturale | O | |
-| on years / off years | anni di carica / anni di riposo | O | game terms |
+| on years / off years | anni di carica / anni di scarica | O | game terms (owner's 2026-12-13 term; was anni di riposo) |
 | Extra Virgin / Premium EVOO / Grand Cru EVOO | Extravergine / EVOO premium / Grand Cru EVOO | O | also Lampante, Vergine |
 | oil tasting / lab sheet | assaggio dell'olio / referto del laboratorio | O | game words |
 | Protected Origin seal | sigillo Origine Protetta | O | no "di": "il sigillo Origine Protetta" |

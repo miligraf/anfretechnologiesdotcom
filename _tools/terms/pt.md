@@ -49,7 +49,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 | mill (the place) / milling | lagar / moagem | O | game words |
 | stone mill / centrifuge / hydraulic press | Moinho de pedra / centrífuga / prensa hidráulica | O | |
 | Olio Nuovo / paper / natural settling | Olio Nuovo / filtro de papel / decantação natural | O | |
-| on years / off years | anos de safra cheia / anos de descanso | O | game terms |
+| on years / off years | anos de safra cheia / anos de baixa | O | game terms since 1.4.4 (was anos de descanso) |
 | Extra Virgin / Premium EVOO / Grand Cru EVOO | Extravirgem / EVOO premium / Grand Cru EVOO | O | also Lampante, Virgem |
 | oil tasting / lab sheet | prova do azeite / laudo do laboratório | O | game words |
 | Protected Origin seal | selo de Origem Protegida | O | |
