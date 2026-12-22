@@ -3,7 +3,7 @@
 Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as of 2026-12-11, after the second-model review; they are the reference. Game: V = Vineyard Sim, O = Olive Farm Sim, C = Coffee Farm Sim.
 
 - Variant: neutral Latin American Spanish (`concreto`, `costos`, `videos`; no `vosotros`). `og:locale` still says `es_ES` (noted, not changed). Address: `tú` (elige, tu finca, escríbenos), never `usted`.
-- Headings: sentence case (owner, 2026-12-11): "Las fincas", "El año", "Cultivar y cuidar". Names owned by a game keep the game's capitals ("Ciclo Completo", "Vitrina de Medallas").
+- Headings: sentence case (owner, 2026-12-11): "Las fincas", "El año", "Cultivar y cuidar". Names owned by a game keep the game's capitals ("Vitrina de Medallas").
 - Quotes « » for in-game names in running text («Leer el ribete», «Primera cosecha»); ¿…? questions. Spaced em dash " — " for asides; spaced en dash " – " inside Coffee region names (the game writes a hyphen). Menu paths " › " (Ajustes › Logros). Percent with a space: "10 %", "0,8 %".
 - Store: "el App Store" (masculine); button "Descargar en el App Store".
 - Game names stay in Latin script exactly as on the English page: Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon. Also kept in English: Grand Cru, Estate Bundle, Vintner's Patron, Olio Nuovo, honey, Game Center, iPhone Duo, grape and olive varieties.
@@ -11,9 +11,9 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 | English | Español | Game | Note |
 |---|---|---|---|
 | Full Arc | Arco completo | V, O | 20 cosechas (V), 20 años (O) |
-| Full Arc | Ciclo Completo | C | 15 años; the Coffee game's own name and capitals |
+| Full Arc | Arco completo | C | 15 años; game since 2.6.6 (was Ciclo Completo) |
 | Endless | Sin fin | V, O | |
-| Endless | Infinita | C | Coffee game's name; "una finca sin fin" only as description |
+| Endless | Sin fin | C | game since 2.6.6 (was Infinita); in a sentence "el modo Sin fin"; "una finca sin fin" only as description |
 | Quick | Rápida | V, C | 5 cosechas (V), 5 años (C) |
 | Quick Harvest | Cosecha rápida | O | 5 años |
 | a season at a time / season by season | temporada a temporada | all | the games' word (Olive: "temporada" 54 times; its "estación" is the weather station) |
@@ -86,13 +86,13 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.es.html` as 
 
 ## Decided today (2026-12-11)
 
-- Pick by Feel (C) = "Recolección al tacto": owner approved. The game has no Spanish feature name (screen title "Recoge una rama a mano").
+- Pick by Feel (C) = "Recolección al tacto": owner approved. The game has no Spanish feature name (screen title "Cosecha la rama a mano" since 2.6.6, was "Recoge una rama a mano").
 - Headings in sentence case on all three pages: owner.
 - Triage (`site-es.md`, `site-es-round2.md`): "el App Store" on all three (Olive had "la"); Vineyard tags "Bloques" (not "Parcelas") and "Cava" (not "Bodega"), as in the game; "compras únicas" on all three; game terms kept: "Grand Cru AOVE", "escalera de compradores", "espacios de finca", "raspa la rama", "techo de calidad", "Vitrina de Medallas", "ranuras de finca".
 - Term settle (`terms-settle-es-pt-it.md`): Olive "temporada a temporada", "almazara" for the place (badge "Una almazara"), "Vender y crecer", "JavaScript desactivado"; Vineyard chip "Mezcla", "el color del borde", "Contrato de calidad de vino"; Coffee featureList "Recolección al tacto".
 
 ## Inconsistent, to settle
 
-- Game, next version: campaign names differ by game: "Arco completo"/"Sin fin" (V, O) vs "Ciclo Completo"/"Infinita" (C); each page follows its game. Proposed: Coffee `campaignModeFullName` → "Arco completo", `campaignModeEndlessName` → "Sin fin", then the Coffee page follows (report `terms-settle-es-pt-it.md`).
+- Settled with Coffee 2.6.6 (2026-12-22): campaign names are "Arco completo" / "Sin fin" in all three games and pages.
 - Game, next version: Read the rim (V): the page and the store say «Leer el ribete» (feature) and "borde" (the rim itself); the game button says "Leer el borde" (`rimReadAction`, `rimReadActionFinest`). Proposed: the button takes «Leer el ribete».
 - Game, next version: mill (O): the game says "almazara" for the facility (`upgMillName`, seal rules) but "molino" for the same place in `hdWaits`, `obPasses`, `processingMillReport`, `hubMillReserve`, `hubMillIdle`. The page now says "almazara" for the place throughout.

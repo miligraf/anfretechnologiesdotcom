@@ -3,15 +3,15 @@
 Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as of 2026-12-11, after the second-model review; they are the reference. Game: V = Vineyard Sim, O = Olive Farm Sim, C = Coffee Farm Sim.
 
 - Variant: standard Italian. Address: `tu` (scegli, la tua tenuta, scrivici); never `Lei`.
-- Headings: sentence case (owner, 2026-12-11): "Le tenute", "L'annata", "Coltivare e curare", "Prima spremitura". Names owned by a game keep the game's capitals ("Arco Completo" on C, "Bacheca delle Medaglie").
+- Headings: sentence case (owner, 2026-12-11): "Le tenute", "L'annata", "Coltivare e curare", "Prima spremitura". Names owned by a game keep the game's capitals ("Bacheca delle Medaglie").
 - Quotes « » for in-game names in running text («Leggi l'unghia», «Prima annata», «In famiglia»). Spaced em dash " — " for asides; spaced en dash " – " inside Coffee region names (the game writes a hyphen). Menu paths " › " (Impostazioni › Obiettivi). Percent without a space: "10%", "0,8%".
 - Store: no article: "su App Store", button "Scarica su App Store" (Apple's Italian badge wording).
-- Game names stay in Latin script exactly as on the English page: Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon. Also kept in English: Grand Cru, EVOO, Estate Bundle, Vintner's Patron, Olio Nuovo, honey, cupping, specialty, Direct Trade, Pick by Feel, Game Center, iPhone Duo, grape and olive varieties.
+- Game names stay in Latin script exactly as on the English page: Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon. Also kept in English: Grand Cru, EVOO, Estate Bundle, Vintner's Patron, Olio Nuovo, honey, cupping, Direct Trade, Pick by Feel, Game Center, iPhone Duo, grape and olive varieties.
 
 | English | Italiano | Game | Note |
 |---|---|---|---|
 | Full Arc | Arco completo | V, O | 20 annate (V), 20 anni (O) |
-| Full Arc | Arco Completo | C | 15 anni; the Coffee game's capitals |
+| Full Arc | Arco completo | C | 15 anni; game since 2.6.6 (was Arco Completo) |
 | Endless | Infinita | all | "la campagna Infinita" |
 | Quick | Rapida | V, C | 5 annate (V), 5 anni (C) |
 | Quick Harvest | Raccolto rapido | O | 5 anni |
@@ -53,14 +53,14 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 | Protected Origin seal | sigillo Origine Protetta | O | no "di": "il sigillo Origine Protetta" |
 | DOP Estate / Premium Chef | Tenuta DOP / chef stellati | O | game buyer "Chef stellato" |
 | buyer channels / supply contracts | canali di vendita / contratti di fornitura | O | |
-| cherries / picking passes | ciliegie / passaggi di raccolta | C | game term |
-| Pick by Feel | Pick by Feel | C | kept in English; game screen title "Raccogli un ramo a mano" |
+| cherries / picking passes | ciliegie / passate di raccolta | C | game since 2.6.6 (was passaggi); "raccogli a passate" |
+| Pick by Feel | Pick by Feel | C | kept in English; game screen title "Cogli a mano da un ramo" since 2.6.6 (was "Raccogli un ramo a mano") |
 | Picking Board | schermata di raccolta | C | |
 | processing | lavorazione | C | verb "lavorare"; "metodo lavato, naturale o honey" |
 | patio / raised bed / mechanical dryer | patio / letto rialzato / essiccatore meccanico | C | |
-| cupping table; specialty (80+) | tavolo di cupping / specialty | C | verb "valutare" |
+| cupping table; specialty (80+) | tavolo di cupping / Specialità | C | verb "valutare"; grade since 2.6.6 (was Specialty), capital as in the game: "da 80 in su è Specialità", "lotto di grado Specialità" |
 | buyer ladder | scala degli acquirenti | C | game term |
-| Local Buyer / Growers Cooperative / Specialty Exporter / Direct Trade Roaster | Acquirente locale / Cooperativa di coltivatori / Esportatore specialty / Torrefattore Direct Trade | C | game names |
+| Local Buyer / Growers Cooperative / Specialty Exporter / Direct Trade Roaster | Acquirente locale / Cooperativa di coltivatori / Esportatore di specialità / Torrefattore Direct Trade | C | game names; exporter since 2.6.6 (was Esportatore specialty) |
 | All Regions Bundle | Pacchetto tutte le regioni | C | translated, unlike Estate Bundle |
 | Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands | Brasile – Cerrado / Colombia – Ande / Etiopia – Altopiani / Vietnam – Altopiani Centrali | C | |
 | Andalusia / Tuscany / Tunisia | Andalusia / Toscana / Tunisia | O | Kalamata unchanged; Toscana also V |
@@ -100,6 +100,6 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 ## Inconsistent, to settle
 
 - Owner: Coffee `<title>` and H1 keep "piantagione di caffè" (chosen in triage so the title does not read as a café game); the body now says "fattoria" as the game. Keep, or move the title and H1 to "fattoria di caffè" too?
-- Game, next version: Full Arc "Arco Completo" (C, as its game) vs "Arco completo" (V, O). Proposed: Coffee `campaignModeFullName` → "Arco completo"; then the Coffee page follows.
+- Settled with Coffee 2.6.6 (2026-12-22): Full Arc is "Arco completo" in all three games and pages.
 - Game, next version: Read the rim (V): page and store say «Leggi l'unghia» (feature) and "bordo" (the rim itself); the game button says "Leggi il bordo" (`rimReadAction`, `rimReadActionFinest`). Proposed: the button takes «Leggi l'unghia».
 - Planner, 2026-12-13: Estate Patron (O) and Roaster's Patron (C) stand in English on the pages, while the Italian games say "Mecenate della Tenuta" (`olive_grove_sim/lib/l10n/app_it.arb:742`) and "Mecenate della Torrefazione" (`coffee_grower_sim/lib/l10n/app_it.arb:253`). Vineyard's game keeps "Vintner's Patron" in Italian, so V is consistent. Keep English, or follow the games? **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive pacchetto Mecenate della Tenuta, Coffee pacchetto Mecenate della Torrefazione.**

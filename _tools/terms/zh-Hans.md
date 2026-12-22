@@ -13,7 +13,7 @@ Pages: `apps/vineyard-sim/index.zh-Hans.html` (V), `apps/olive-grove-sim/index.z
 | Full Arc | 完整历程 | V O C | 20 个年份 (V), 20 年 (O), 15 年 (C) |
 | Endless | 无尽 / 无尽模式 | V O C | app: 无尽 (V, C), 无尽模式 (O); pages use both |
 | Quick / Quick Harvest | 快速 / 速成采收 | V O C | 速成采收 is Olive's own name (app) |
-| campaign | 战役 (V, C); O: 经营 / 经营年限 (campaign length) | V O C | app; 一局 for one game; Olive's app dropped 战役 in 1.4.4 |
+| campaign | 战役 (V); 周目 (C); O: 经营 / 经营年限 (campaign length) | V O C | app; 一局 for one game; Olive's app dropped 战役 in 1.4.4, Coffee's in 2.6.6 |
 | vintage | 年份 | V | |
 | estate (Vineyard) | 酒庄 | V | 庄园 only in the nav name 庄园纪事 (Folio) |
 | grove (Olive) / farm (Coffee) | 橄榄园 / 农场 | O C | Olive estate labels: 庄园 I · 西班牙 |
@@ -58,7 +58,8 @@ Pages: `apps/vineyard-sim/index.zh-Hans.html` (V), `apps/olive-grove-sim/index.z
 | buyer ladder | 买家阶梯 | C | app |
 | cupping table / Specialty | 杯测台 / 精品 | C | 80 分以上即为精品 |
 | washed / natural / honey | 水洗 / 日晒 / 蜜处理 | C | processing = 处理 |
-| patio / raised bed / mechanical dryer | 晒场 / 高架床 / 机械烘干机 | C | app |
+| patio / raised bed / mechanical dryer | 晒场 / 高架晒床 / 机械烘干机 | C | app; raised bed since 2.6.6 (was 高架床) |
+| retire (from a farm) | 退隐 | C | app since 2.6.6 (the button said 退休) |
 | year summary | 年度总结 | C | app |
 | lot | 批次 | V C | Olive: 每批 |
 | Mendoza, Marlborough, Napa Valley, Tuscany | 门多萨 / 马尔堡 / 纳帕谷 / 托斯卡纳 | V | Malbec country = 马尔贝克之乡 |
@@ -91,7 +92,7 @@ Pages: `apps/vineyard-sim/index.zh-Hans.html` (V), `apps/olive-grove-sim/index.z
 - 内屏采用双栏布局 and 核心玩法完全离线，无需联网 as one wording on all three pages; 免费（含内购） as the badge; 在 App Store 下载 — *game* as the CTA aria-label.
 - 高级 for Premium beside 免费 (付费 rejected twice); 宽容的 for "forgiving"; 特级园 as the one Grand Cru term (特级珍藏 retired).
 - Coffee: region names in Chinese; Pick by Feel = 亲手采摘; Picking Board = 采摘面板. Olive: 橄榄实蝇 (not 橄榄果蝇), 触感反馈 (not 震动), app buyer names.
-- Kept because they are in-app: 垂直年份, 品质合约, 产量合约, 战役, 评酒会, 常驻工班, 酒庄购置, 制桶匠的存货, 高温发酵, 混凝土蛋形罐, 速成采收, 买家阶梯, 高架床. Kept: （英文） after links to English-only pages (V).
+- Kept because they are in-app: 垂直年份, 品质合约, 产量合约, 战役, 评酒会, 常驻工班, 酒庄购置, 制桶匠的存货, 高温发酵, 混凝土蛋形罐, 速成采收, 买家阶梯, 高架床 (高架晒床 since Coffee 2.6.6). Kept: （英文） after links to English-only pages (V).
 
 ## Settled 2026-12-11 (terms-settle)
 

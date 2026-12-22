@@ -3,7 +3,7 @@
 French (France), standard. Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.fr.html`. Built 2026-12-11 from the pages as they stand after today's triage (authority), the games' `app_fr.arb` and `triage/2026-12-11/site-fr.md`. Every row below was found by grep on the current pages.
 
 - **Address:** *vous* everywhere, imperative in *-ez* ("Choisissez", "Taillez", "écrivez-nous"). The Vineyard and Coffee games say *tu* in-app: take their nouns, never their *tu*.
-- **Headings:** sentence case (owner, 2026-12-11): "Les domaines", "Le millésime", "Cultiver & soigner", "Gravir l'échelle". In-game names keep their capitals (Vitrine des Médailles, Origine Protégée, Grand Cycle). Act headings keep "&".
+- **Headings:** sentence case (owner, 2026-12-11): "Les domaines", "Le millésime", "Cultiver & soigner", "Gravir l'échelle". In-game names keep their capitals (Vitrine des Médailles, Origine Protégée). Act headings keep "&".
 - **Quotation marks:** « » around a name quoted as such (« Lire la frange », « Premier millésime »).
 - **Spacing (settled 2026-12-11):** narrow no-break space U+202F before `;` `!` `?` and inside « », no-break space U+00A0 before `:`, everywhere in the text (title, meta, visible text, JSON-LD). In the HTML they are written as entities (`&#8239;`, `&nbsp;`), in the JSON-LD as the characters themselves (JSON has no entities), so the JSON-LD FAQ stays character-for-character identical to the visible FAQ. Still an ordinary space before `%` ("10 %", "0,8 %"). Other no-break spaces: `App&nbsp;Store`, `Grand&nbsp;Cru` (Olive), around the "·" of Coffee's kicker. Em dash with spaces " — " for asides; en dash with spaces in Coffee region names ("Brésil – Cerrado"); decimal comma.
 - **Store:** "l'App Store". Button "Télécharger sur l'App Store"; hero "Sur l'App&nbsp;Store sous le nom *Vineyard Sim: Wine Tycoon*."
@@ -15,7 +15,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 |---|---|---|---|
 | Full Arc / Endless / Quick | Arc complet / Sans fin / Rapide | V | in-game campaign names; 20 / 5 *millésimes* |
 | Full Arc / Endless / Quick Harvest | Grand arc / Sans fin / Récolte éclair | O | in-game; 20 / 5 *ans* |
-| Full Arc / Endless / Quick | Grand Cycle / Infini / Rapide | C | in-game, capital C; "en mode Infini" |
+| Full Arc / Endless / Quick | Arc complet / Sans fin / Rapide | C | in-game since 2.6.6 (was Grand Cycle / Infini); "en mode Sans fin" |
 | campaign / game / played season by season | campagne / partie / saison par saison | all | "Combien de temps dure une partie ?" |
 | Read the rim | Lire le bord | V | in-game button `rimReadAction`; FAQ « Lire le bord », Act II "lire le bord" (settled 2026-12-11) |
 | the rim's color / a bright edge / finest season | la couleur du bord / un bord brillant / meilleure saison | V | game and store wording |
@@ -99,4 +99,4 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 ## Inconsistent, to settle
 
 - **Game, next version: Read the rim (V):** the page now says "Lire le bord" like the game's button, legend and achievement title; the one stray game string is `achievement_rim_edge_description` "Lis la frange d'un vin dans sa meilleure saison." → "Lis le bord d'un vin dans sa meilleure saison."
-- **Game, next version: Campaign names differ by game:** Full Arc is Arc complet (V `campaign_full_name`), Grand arc (O `campaignFullTitle`), Grand Cycle (C `campaignModeFullName`, `achievement_full_arc_complete_title`); Endless is "Sans fin" (V, O) but "Infini" (C `campaignModeEndlessName`). Proposed: "Arc complet" and "Sans fin" in all three games (O's "Récolte éclair" is right: the English is "Quick Harvest"). Each page follows its own game until then.
+- **Game, next version: Campaign names differ by game:** Full Arc is Arc complet (V `campaign_full_name`; C `campaignModeFullName` since 2.6.6) but Grand arc (O `campaignFullTitle`); Endless is "Sans fin" in all three (C since 2.6.6). Proposed: "Arc complet" in Olive too (O's "Récolte éclair" is right: the English is "Quick Harvest"). Each page follows its own game until then.

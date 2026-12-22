@@ -51,10 +51,10 @@ Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.htm
 | supply contracts | 供給契約 | O | app |
 | DOP Estate | DOPエステート | O | app writes DOP エステート |
 | bulk / gourmet retailer / premium chef | バルク業者 / グルメ小売店 / 一流シェフ | O | app buyer names |
-| Pick by Feel | 手で枝を摘む | C | app `pickByFeelTitle`; in 「」 in running text, bare in the tag; app bonus line 手摘み |
+| Pick by Feel | 手で実を摘む | C | app `pickByFeelTitle` since 2.6.6 (was 手で枝を摘む); in 「」 in running text, bare in the tag; app bonus line 手摘み |
 | haptics | 触覚フィードバック | O C | both apps' settings; 振動 retired |
 | picking passes / Picking Board | 摘み取りの回 / 摘み取りボード | C | 摘み取りボード: no app string found |
-| buyer ladder | 買い手のはしご | C | app hub title; the app also says 階段 (see below) |
+| buyer ladder | 買い手ランク | C | app `hubLadderTitle` since 2.6.6 (was 買い手のはしご); verb ランクを上げる / 上がる |
 | cupping table / Specialty | カッピングテーブル / スペシャルティ | C | 80点以上がスペシャルティ |
 | washed / natural / honey | ウォッシュト / ナチュラル / ハニー | C | processing = 精製 |
 | patio / raised bed / mechanical dryer | パティオ / アフリカンベッド / 機械乾燥機 | C | app |
@@ -80,11 +80,11 @@ Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.htm
 - 2ペインのレイアウト for two-pane (2画面 = two screens). 失敗を取り返しやすい for "forgiving" on all three pages.
 - 称号 without レガシー (the apps have none). Olive: 農園 not 農地; one seal term, 地域の原産地保護の証.
 - より良い買い手と取引できるようになり for "reputation opens buyers" (買い手が開き retired); 最高段階 for top tier; ぶどう in hiragana; 奥付 for Colophon.
-- Kept because they are in-app: コンクリートエッグ, 最高の季節, はしご, 摘み取りの回, 機械乾燥機. Kept: 無断転載を禁じます (V, O) and （英語） after links to English-only pages (V).
+- Kept because they are in-app: コンクリートエッグ, 最高の季節, はしご (買い手ランク since Coffee 2.6.6), 摘み取りの回, 機械乾燥機. Kept: 無断転載を禁じます (V, O) and （英語） after links to English-only pages (V).
 
 ## Settled 2026-12-11 (terms-settle)
 
-- 実績 for achievements (C's 達成項目 replaced); 基本的なゲームプレイ in the offline answer, one sentence on all three; 基本無料（アプリ内課金あり） as the badge; 地域 in C's section tag and aria-label (産地 kept for "origins" in the JSON-LD description); 触覚フィードバック for haptics (O's 振動 replaced); 手で枝を摘む for Pick by Feel (app name); 称号 for C's Legacy tag.
+- 実績 for achievements (C's 達成項目 replaced); 基本的なゲームプレイ in the offline answer, one sentence on all three; 基本無料（アプリ内課金あり） as the badge; 地域 in C's section tag and aria-label (産地 kept for "origins" in the JSON-LD description); 触覚フィードバック for haptics (O's 振動 replaced); 手で枝を摘む for Pick by Feel (app name; 手で実を摘む since Coffee 2.6.6); 称号 for C's Legacy tag.
 - Page chrome: dash ——; no Latin–kana space; store aria-label App Storeでダウンロード; 無断転載を禁じます; （英語） on every link to an English-only page; 年齢制限は…です.
 
 ## Added 2026-12-13 (copy batch and the comparison page)
@@ -96,4 +96,4 @@ Pages: `apps/vineyard-sim/index.ja.html` (V), `apps/olive-grove-sim/index.ja.htm
 
 ## Inconsistent, to settle
 
-- **Game, next version: buyer ladder.** Coffee app: 買い手のはしご (`hubLadderTitle`) vs 買い手の階段 (`newGameChooseVarietySubtitle`, `onboardingBeatLadderTitle`); pages use はしご. Proposed: はしご in both keys.
+- **Settled with Coffee 2.6.6 (2026-12-22): buyer ladder.** The app says 買い手ランク (`hubLadderTitle`) and no longer はしご or 階段; the page follows.

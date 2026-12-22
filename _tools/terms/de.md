@@ -15,7 +15,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 |---|---|---|---|
 | Full Arc / Endless / Quick | Voller Bogen / Endlos / Kurz | V | in-game campaign names |
 | Full Arc / Endless / Quick Harvest | Der große Bogen / Endlos / Schnelle Ernte | O | in-game |
-| Full Arc / Endless / Quick | Volle Laufbahn / Endlos / Kurz | C | in-game |
+| Full Arc / Endless / Quick | Voller Bogen / Endlos / Kurz | C | in-game since 2.6.6 (was Volle Laufbahn) |
 | campaign / game / season by season | Kampagne / Spiel / Saison für Saison | all | "Wie lange dauert ein Spiel?" |
 | Read the rim / the rim's color / a bright edge / finest season | Den Rand lesen / Farbe des Rands / ein heller Rand / beste Saison | V | feature name in-game |
 | Estate Projects | Gutsprojekte | V | in-game; "ein Kauf pro Jahr" (decided today) |
@@ -43,7 +43,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | buyer channels / buyers | Absatzkanäle / Abnehmer | O | decided today |
 | bulk truck / gourmet retailers / premium chefs | Großhandels-Lkw / Feinkosthändlern / Spitzenköchen | O | app "Großabnehmer", "Spitzenkoch" |
 | DOP Estate / supply contracts / Taste the oil | DOP-Gut / Lieferverträge / Das Öl verkosten | O | in-game; FAQ "Verkostung des Öls" |
-| Pick by Feel / picking passes | Von Hand pflücken / Pflücken von Hand / Pflückdurchgänge | C | decided today; app "Einen Zweig von Hand pflücken"; playthroughs are "Durchläufe" |
+| Pick by Feel / picking passes | Von Hand pflücken / Pflücken von Hand / Pflückdurchgänge | C | decided today; app "Einen Zweig per Hand abernten" since 2.6.6 (was "Einen Zweig von Hand pflücken"); playthroughs are "Durchläufe" |
 | Picking Board | Ernte-Bildschirm | C | no name in the Coffee app; the Vineyard app's word for its harvest screen |
 | cupping table / to cup | Cupping-Tisch / verkosten | C | tag "Cupping"; no "cuppen" |
 | buyer ladder | Käuferleiter | C | in-game; heading "Die Leiter hinauf" |
@@ -54,9 +54,9 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | Direct Trade | Direct Trade | C | in-game; meta and description too, not "Direkthandel" |
 | Specialty / Outstanding | Spezialität / Herausragend | C | grades; "Spezialitätenkaffee" |
 | retire / retirement | zur Ruhe setzen / Ruhestand | C | decided today |
-| All Regions Bundle / farm slots | Alle-Regionen-Paket / Betriebs-Slots | C | in-game |
-| farm / reputation | Farm / Ruf | C | reputation as each game: V "Reputation", O "Ansehen", C "Ruf" (game, next version); new farm "neuer Betrieb", "Betriebs-Slots" as in-game |
-| lot | Partie | all | buyers: "Käufer" (V, C), "Abnehmer" (O) |
+| All Regions Bundle / farm slots / maturity forecast | Alle-Regionen-Paket / Farm-Slots / Reifevorhersage | C | in-game since 2.6.6 (was Betriebs-Slots; the page said Reifeprognose) |
+| farm / reputation | Farm / Ruf | C | reputation as each game: V "Reputation", O "Ansehen", C "Ruf" (game, next version); new farm "neue Farm" as in-game since 2.6.6 (was "neuer Betrieb") |
+| lot | Partie (V, O) / Charge (C) | all | C in-game since 2.6.6 (was Partie, mixed); buyers: "Käufer" (V, C), "Abnehmer" (O) |
 | achievements / legacy titles | Erfolge / Vermächtnis-Titel | all | "Einstellungen › Erfolge"; "Erfolge in Game Center" (app "In Game Center ansehen"), not "Game Center-Erfolge" |
 | in-app purchases / Family Sharing | In-App-Käufe / Familienfreigabe | all | Olive also "Einmalkäufe" |
 | cozy | gemütlich | all | |
@@ -84,10 +84,10 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 
 - **Game, next version: Upgrades (O):** V and C say "Upgrades" (app and page); the Olive app's plan heading `planUpgrades` says "Verbesserungen" (and `achievementDescFullyUpgraded` "Gut-Upgrade"), so the Olive page keeps "Verbesserungen". Proposed: `planUpgrades` → "Upgrades".
 - **Game, next version: Reputation:** V app "Reputation" (46 strings); O app mixes "Reputation" (stat labels, 7) and "Ansehen" (`saleRepUp`, `saleRepDown`, `yearSummaryCompetitionMedal`, `celebrationMedalSubtitle`, `celebrationBuyerUnlockSubtitle`); C app "Ruf" (13 strings, e.g. `farmReputationTitle`, `hubReputation`). Pages follow their apps. Proposed: "Reputation" in all three (O's five "Ansehen" strings; C's thirteen "Ruf" strings).
-- **Game, next version: Farm (C):** the Coffee app mixes "Betrieb" (41 strings: slots, settings, new farm, abandon, bankruptcy) and "Farm" (about 25, incl. the achievements and the retire button). The page says "Farm" and keeps the in-game "neuer Betrieb", "Betriebs-Slots". Proposed: "Farm" throughout the app (title word, page, achievements).
-- **Game, next version: Lot (C):** pages say "Partie" (= V and O apps); the Coffee app mixes "Partie" (11), "Charge" (24) and "Los" (5), e.g. `buyer_local_description`, `cuppingYearOneHint`, `worldPriceLotFeels`. Proposed: "Partie". Vineyard's page "eigene Charge" means a batch in the cellar, not a lot; kept.
-- **Game, next version: Retire (C):** page "zur Ruhe setzen" / "Ruhestand" (as the V app and C's `campaignModeEndlessSubtitle`); C buttons `annualPlanningRetireButton` "Von dieser Farm zurücktreten", `annualPlanningRetireTitle` "Nach {years} Jahren zurücktreten?", `annualPlanningRetireConfirm` "Zurücktreten". Proposed: "Auf dieser Farm in den Ruhestand gehen", "Nach {years} Jahren in den Ruhestand gehen?", "In den Ruhestand gehen".
-- **Game, next version: Campaign names differ by game:** Full Arc is Voller Bogen (V `campaign_full_name`), Der große Bogen (O `campaignFullTitle`), Volle Laufbahn (C `campaignModeFullName`, `achievement_full_arc_complete_title`). Proposed: "Voller Bogen" in all three. Quick "Kurz" (V, C) against "Schnelle Ernte" (O) is right: O's English is "Quick Harvest".
+- **Settled with Coffee 2.6.6 (2026-12-22): Farm (C):** the app says "Farm" throughout ("Farm-Slots", "neue Farm"); the page follows.
+- **Settled with Coffee 2.6.6 (2026-12-22): Lot (C):** the app says "Charge" and no longer "Partie"; the Coffee page follows. V and O keep "Partie". Vineyard's page "eigene Charge" means a batch in the cellar, not a lot; kept.
+- **Settled with Coffee 2.6.6 (2026-12-22): Retire (C):** the app's buttons say "in den Ruhestand gehen" (`annualPlanningRetireButton`, `annualPlanningRetireTitle`, `annualPlanningRetireConfirm`); the page's "zur Ruhe setzen" / "Ruhestand" stands.
+- **Game, next version: Campaign names differ by game:** Full Arc is Voller Bogen (V `campaign_full_name`; C `campaignModeFullName`, `achievement_full_arc_complete_title` since 2.6.6) but Der große Bogen (O `campaignFullTitle`). Proposed: "Voller Bogen" in Olive too. Quick "Kurz" (V, C) against "Schnelle Ernte" (O) is right: O's English is "Quick Harvest".
 
 ## Added 2026-12-13 (copy batch and `games-without-ads/index.de.html`)
 

@@ -17,7 +17,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | Full Arc / Endless / Quick | पूर्ण यात्रा / अनंत / त्वरित | V | in-game campaign names |
 | Full Arc / Endless / Quick Harvest | पूर्ण चक्र / अनंत / त्वरित फ़सल | O | in-game |
 | Full Arc / Endless / Quick | पूर्ण यात्रा / अनंत / त्वरित | C | in-game |
-| campaign / game / season by season | अभियान / गेम / मौसम-दर-मौसम | all | |
+| campaign / game / season by season | अभियान / गेम / मौसम-दर-मौसम (V, O), सीज़न-दर-सीज़न (C) | all | C in-game since 2.6.6 (was मौसम-दर-मौसम) |
 | Read the rim / the rim's color / finest season | किनारा पढ़ें / किनारे का रंग / सबसे अच्छा मौसम | V | in-game |
 | Estate Projects / one estate purchase a year | एस्टेट प्रोजेक्ट / साल में एक एस्टेट खरीद | V | in-game |
 | Bottling Line / Permanent Crew / Guest House | बॉटलिंग लाइन / स्थायी दल / गेस्ट हाउस | V | in-game |
@@ -43,7 +43,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | Olio Nuovo / paper / settling / filtration | ओलियो नुओवो / पेपर फ़िल्टर / निथार / छनाई | O | |
 | bulk truck / gourmet / premium chefs | थोक ट्रक / गूर्मे / प्रीमियम शेफ़ | O | in-game buyer names |
 | DOP Estate / supply contracts / taste the oil / acidity | DOP एस्टेट / आपूर्ति अनुबंध / तेल चखें / अम्लता | O | in-game |
-| Pick by Feel / picking passes | हाथ से तुड़ाई / तुड़ाई के दौर | C | decided today; app "एक डाल हाथ से तोड़ें" |
+| Pick by Feel / picking passes | हाथ से तुड़ाई / तुड़ाई के दौर | C | decided today; app "एक डाल की हाथ से तुड़ाई" since 2.6.6 (was "एक डाल हाथ से तोड़ें") |
 | Picking Board | तुड़ाई बोर्ड | C | coined today, no name in the app |
 | cupping table / cupping | कपिंग टेबल / कपिंग | C | in-game |
 | buyer ladder | खरीदार सीढ़ी | C | in-game; heading "सीढ़ी चढ़ना" |
@@ -52,10 +52,10 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | patio / raised bed / mechanical dryer | पेटियो / रेज़्ड बेड / मशीनी ड्रायर | C | in-game (`drying_patio_name`, `drying_raised_bed_name`) |
 | world price / year summary | विश्व कीमत / वार्षिक सारांश | C | in-game (V and C) |
 | Specialty / Outstanding | स्पेशलिटी / असाधारण | C | grades, in-game |
-| All Regions Bundle / farm slots | सभी क्षेत्र बंडल / 3 खेत स्लॉट | C | in-game |
-| farm / retire | फ़ार्म / रिटायर | C | the C app mixes खेत and फ़ार्म (game, next version); रिटायर is the C app's main form |
+| All Regions Bundle / farm slots / maturity forecast | सभी क्षेत्र बंडल / 3 खेत स्लॉट / पकने का अनुमान | C | in-game; the forecast since 2.6.6 (the page said पकाव अनुमान) |
+| farm / retire / disease | खेत / रिटायर / रोग | C | in-game since 2.6.6 (was खेत and फ़ार्म mixed; बीमारी); the genre word stays फ़ार्मिंग गेम |
 | lot | लॉट | V, C | |
-| reputation | प्रतिष्ठा | all | the main form in all three apps; not "साख" |
+| reputation | प्रतिष्ठा (V, O) / साख (C) | all | each as its app; C since 2.6.6 (was प्रतिष्ठा) |
 | buyer / purchase | खरीदार / खरीद | all | without nukta, as the apps write it ~10 to 1 |
 | achievements | उपलब्धियाँ | all | "सेटिंग्स › उपलब्धियाँ" |
 | legacy titles / a title | विरासत उपाधि / उपाधि | all | not "खिताब" |
@@ -92,12 +92,12 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 - Coffee: "हाथ से तुड़ाई", Devanagari region names, "तुड़ाई बोर्ड"; CTA "App Store पर / डाउनलोड करें"; the dropcap holds "कॉ" whole.
 - Footer "(अंग्रेज़ी)" labels on all three; account answer word for word as Vineyard ("रजिस्ट्रेशन").
 
-- Term settling (2026-12-11, `triage/2026-12-11/terms-settle-fr-de-hi.md`): "खरीद…" without nukta on all three pages (the apps' main form); C "प्रतिष्ठा", "पेटियो", "रेज़्ड बेड", "वार्षिक सारांश", "उपाधि" for titles, hero "…के नाम से उपलब्ध।", top nav "स्टूडियो (अंग्रेज़ी)"; O "बिक्री चैनल", "ग्रैंड क्रू तेल" in Devanagari, Duo FAQ "दो-पैनल लेआउट"; V hero "अनंत", "हिन्दी", "अंदर की डिस्प्ले", FAQ heading "सवाल", "कोलोफ़ोन", "ईमेल दिखाने के लिए", aria "फुटर".
+- Term settling (2026-12-11, `triage/2026-12-11/terms-settle-fr-de-hi.md`): "खरीद…" without nukta on all three pages (the apps' main form); C "प्रतिष्ठा" ("साख" since 2.6.6), "पेटियो", "रेज़्ड बेड", "वार्षिक सारांश", "उपाधि" for titles, hero "…के नाम से उपलब्ध।", top nav "स्टूडियो (अंग्रेज़ी)"; O "बिक्री चैनल", "ग्रैंड क्रू तेल" in Devanagari, Duo FAQ "दो-पैनल लेआउट"; V hero "अनंत", "हिन्दी", "अंदर की डिस्प्ले", FAQ heading "सवाल", "कोलोफ़ोन", "ईमेल दिखाने के लिए", aria "फुटर".
 
 ## Inconsistent, to settle
 
 - **Game, next version: Nukta in खरीद:** the apps write "खरीद…" about ten times to one; the strays with "ख़रीद…" are V `cellarHelpHighAgeBody`, `estateBundleSeparately`, `saleHelpBottledBody`, `annualPlanningHelpUpgradesBody`, `apEstateRules`, `apEstateRefusalBoughtThisYear`, `estateProjectGuestHouseBody`, `annualPlanningHelpEstateBody`, `annualPlanningHelpEstateDeed`, `helpEstateDeedExample`; O `hdAskBuyer`, `hdAtBestBuyer`, `hdTicketAtBestBuyer`; C `newGameChooseRegionSubtitle`, `newGameChooseVarietySubtitle`, `onboardingBeatLadderBody`. Proposed: drop the nukta.
-- **Game, next version: Reputation (C):** C app "प्रतिष्ठा" (10) with four "साख" strays: `hubLadderNeedsRep`, `hubReputation`, `dryingAlsoNeedsRep`, `summaryReputationMove`. Proposed: "प्रतिष्ठा".
-- **Game, next version: Farm (C):** the C app says "खेत" for the farm in about 50 strings (slots, settings, new farm, abandon, retire button) and "फ़ार्म" in 13 (achievements, `legacyResilientFarmManager`, `bankruptcyInsolventTitle`, `achievement_endless_retired_description`); `popupCampaignComplete` also has "आपकी खेत की विरासत" (खेत is masculine). The page says "फ़ार्म" (h1 "एक कॉफ़ी फ़ार्म से फ़ील्ड नोट्स", meta) and keeps the in-game "3 खेत स्लॉट". Proposed: "फ़ार्म" in the app, as the game's name and the page.
-- **Game, next version: Retire (C):** C app "रिटायर" (5) with strays `campaignRunRetired` "सेवानिवृत्त" and `annualPlanningRetireConfirm` "सेवानिवृत्त हों"; the page says "रिटायर". Proposed: "रिटायर्ड" / "रिटायर हों". (V and O apps say "सेवानिवृत्त", each its own game.)
+- **Settled with Coffee 2.6.6 (2026-12-22): Reputation (C):** the app says "साख" throughout; the page follows.
+- **Settled with Coffee 2.6.6 (2026-12-22): Farm (C):** the app says "खेत" throughout and no longer "फ़ार्म"; the page follows (hero "कॉफ़ी के एक खेत से फ़ील्ड नोट्स", meta, FAQ, privacy page).
+- **Settled with Coffee 2.6.6 (2026-12-22): Retire (C):** the app says "रिटायर्ड" / "रिटायर हों", as the page. (V and O apps say "सेवानिवृत्त", each its own game.)
 - **Game, next version: Campaign names:** Full Arc is पूर्ण यात्रा (V `campaign_full_name`, C `campaignModeFullName`) but पूर्ण चक्र (O `campaignFullTitle`). Proposed: O → "पूर्ण यात्रा". O's "त्वरित फ़सल" is right (English "Quick Harvest").

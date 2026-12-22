@@ -3,7 +3,7 @@
 Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as of 2026-12-11, after the second-model review and the sentence-case commit; they are the reference. Game: V = Vineyard Sim, O = Olive Farm Sim, C = Coffee Farm Sim.
 
 - Variant: Brazilian Portuguese (`celular`, `tela`, `baixar`, `cadastro`, `Vietnã`), not European. Address: `você` with third-person imperatives (escolha, sua fazenda, "você vê"); never `tu`.
-- Headings: sentence case (owner, 2026-12-11): "As propriedades", "A safra", "Cultivar e cuidar", "Processar, secar e provar". Names owned by a game keep the game's capitals ("Ciclo Completo", "Loja Local de Vinhos", "Primeira Safra"). Nav, taglines and footer links too: "O ano", "Primeira prensagem", "Diário de campo", "Boletim de campo", "Manual operacional do estúdio", "Política de privacidade", "Termos de uso".
+- Headings: sentence case (owner, 2026-12-11): "As propriedades", "A safra", "Cultivar e cuidar", "Processar, secar e provar". Names owned by a game keep the game's capitals ("Loja Local de Vinhos", "Primeira Safra"). Nav, taglines and footer links too: "O ano", "Primeira prensagem", "Diário de campo", "Boletim de campo", "Manual operacional do estúdio", "Política de privacidade", "Termos de uso".
 - Quotes “ ” for in-game names in running text (“Ler o halo”, “Primeira Safra”); no « ». Spaced em dash " — " for asides; spaced en dash " – " inside Coffee region names (the game writes a hyphen). Menu paths " › " (Configurações › Conquistas). Percent without a space: "10%", "0,8%".
 - Store: "a App Store" (feminine): "na App Store", button "Baixar na App Store".
 - Game names stay in Latin script exactly as on the English page: Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon. Also kept in English: Grand Cru, EVOO, Estate Bundle, Vintner's Patron, Olio Nuovo, honey, Pick by Feel, Game Center, iPhone Duo, grape and olive varieties.
@@ -11,7 +11,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 | English | Português (BR) | Game | Note |
 |---|---|---|---|
 | Full Arc | Arco completo | V, O | 20 safras (V), 20 anos (O) |
-| Full Arc | Ciclo Completo | C | 15 anos; the Coffee game's own name and capitals |
+| Full Arc | Arco completo | C | 15 anos; game since 2.6.6 (was Ciclo Completo) |
 | Endless | Infinita | V, C | game name in both |
 | Endless | Sem fim | O | Olive game's name |
 | Quick | Rápida | V, C | 5 safras (V), 5 anos (C) |
@@ -57,7 +57,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 | buyer channels / supply contracts | canais de compradores / contratos de fornecimento | O | "canais de compradores" as featureList and store |
 | cherries / picking passes | cerejas / passadas de colheita | C | "os frutos" stays where it reads as fruit in general |
 | cherry fill | formação dos frutos | C | game phase "Formação dos Frutos" |
-| 15-year campaign (C) | ciclo de quinze anos / de 15 anos | C | hero and meta, as "Ciclo Completo" |
+| 15-year campaign (C) | ciclo de quinze anos / de 15 anos | C | hero and meta; a description, not the campaign's name ("Arco completo" since 2.6.6) |
 | Pick by Feel | Pick by Feel | C | kept in English, as in the live pt store |
 | Picking Board | a colheita | C | store wording |
 | processing | processamento | C | verb "processar" (also kicker and "Fase dois · processar"); not "beneficiar"; lavado, natural, honey |
@@ -98,10 +98,10 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 ## Decided today (2026-12-11)
 
 - Headings in sentence case: owner (decided for es, fr, pt, it); applied to the pt section and act headings in commit `4a9ebd1`.
-- Triage (`site-pt.md`): "aconchegante" for cozy on all three (Olive had "acolhedor"); "guiado por decisões"; "partida" for one playthrough; "desbloqueia" for reputation opening buyers; "Estúdio"; "Baixar na App Store"; "e", not "&", in headings; "Blocos", not "Parcelas"; "Tolerante" for a forgiving region; Pick by Feel kept in English (live pt store; the game has only the screen title "Colha um galho à mão"); "a colheita" for the Picking Board (store); Coffee region cards localized ("Brasil – Cerrado"; es and it cards are now localized too).
+- Triage (`site-pt.md`): "aconchegante" for cozy on all three (Olive had "acolhedor"); "guiado por decisões"; "partida" for one playthrough; "desbloqueia" for reputation opening buyers; "Estúdio"; "Baixar na App Store"; "e", not "&", in headings; "Blocos", not "Parcelas"; "Tolerante" for a forgiving region; Pick by Feel kept in English (live pt store; the game has only the screen title, "Colha à mão no galho" since 2.6.6, was "Colha um galho à mão"); "a colheita" for the Picking Board (store); Coffee region cards localized ("Brasil – Cerrado"; es and it cards are now localized too).
 - Term settle (`terms-settle-es-pt-it.md`): sentence case on the remaining nav, tagline and footer labels (O, C); Coffee "processar" (not "beneficiar"), "temporada" for its turns, "ciclo de quinze anos", "Sem temporizadores", "formação dos frutos", "compras dentro do app"; Olive "canais de compradores", "cadastro", "a jogabilidade principal", FAQ without article; Vineyard "Vender e expandir".
 
 ## Inconsistent, to settle
 
-- Game, next version: campaign names differ by game: Full Arc "Arco completo" (V, O) vs "Ciclo Completo" (C); Endless "Infinita" (V, C) vs "Sem fim" (O); each page follows its game. Proposed: Coffee `campaignModeFullName` → "Arco completo", Olive `campaignEndlessTitle` → "Infinita"; then the pages follow (and the Coffee hero and meta "ciclo de 15 anos" become "arco").
+- Game, next version: campaign names differ by game: Endless "Infinita" (V, C) vs "Sem fim" (O); each page follows its game. Proposed: Olive `campaignEndlessTitle` → "Infinita". Full Arc is "Arco completo" in all three since Coffee 2.6.6; still open on the Coffee page: hero and meta "ciclo de 15 anos" → "arco".
 - Game, next version: Read the rim (V): page and store say “Ler o halo” (feature) and "borda" (the rim itself); the game button says "Ler a borda" (`rimReadAction`, `rimReadActionFinest`). Proposed: the button takes "Ler o halo".

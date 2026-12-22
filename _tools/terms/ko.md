@@ -55,9 +55,9 @@ Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.htm
 | bulk / gourmet retailer / premium chef | 대량 구매자 / 고급 식료품점 / 프리미엄 셰프 | O | app buyer names (`buyerNameBulk`, `buyerNameChef`) |
 | olive fly | 올리브파리 | O | app; 올리브 열매파리 retired |
 | pepper (oil) / haptics | 알싸함 / 햅틱 | O C | C featureList: iPhone 햅틱 |
-| Pick by Feel | 가지를 손으로 따기(Pick by Feel) | C | app title + Latin; tag 손으로 따기 |
+| Pick by Feel | 손으로 체리 따기(Pick by Feel) | C | app title since 2.6.6 (was 가지를 손으로 따기) + Latin; tag 손으로 따기 |
 | picking passes / Picking Board | 수확 회차 / 수확 보드 | C | app 수확 회차 |
-| buyer ladder | 구매자 사다리 | C | app |
+| buyer ladder | 구매자 단계 | C | app since 2.6.6 (was 구매자 사다리) |
 | cupping table / Specialty | 커핑 테이블 / 스페셜티 | C | 80점 이상이면 스페셜티 |
 | washed / natural / honey | 워시드 / 내추럴 / 허니 | C | processing = 가공 |
 | patio / raised bed / mechanical dryer | 파티오 / 건조대 / 기계식 건조기 | C | app (`drying_raised_bed_name` 건조대) |
@@ -95,7 +95,7 @@ Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.htm
 - 2분할 레이아웃 for two-pane (두 화면 / 두 칸 retired). 실수에 너그러운 for "forgiving" (V, O). 유산 칭호 for legacy title.
 - 와이너리 for the Vineyard estates (에스테이트 only in 에스테이트 번들); 구매자 not 구매처; 농원 not 농지 (O); 세하두 not 세하도 (C).
 - Grape ripening 포도 성숙 and canopy 잎층 관리 (여름 숙성 retired); 맷돌 for stone mill; 햅틱 not 진동; 알싸함 for pepper; 선택형 1회 for one-time purchases; 수확 보드 for the Picking Board.
-- Kept because they are in-app: 리제르바, 콘크리트 에그, 품질 계약, 재배자의 로트, 통 장인의 재고, 구매자 사다리, 수확 회차. Kept: 콜로폰 (V, O), (영문) after links to English-only pages (V).
+- Kept because they are in-app: 리제르바, 콘크리트 에그, 품질 계약, 재배자의 로트, 통 장인의 재고, 구매자 단계 (was 구매자 사다리 before Coffee 2.6.6), 수확 회차. Kept: 콜로폰 (V, O), (영문) after links to English-only pages (V).
 
 ## Settled 2026-12-11 (terms-settle)
 
