@@ -4,9 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>プライバシーポリシー — Vineyard Sim | Anfre Technologies LLC</title>
-  <meta name="description" content="Anfre Technologies LLC のゲーム、Vineyard Simのプライバシーポリシー。">
+  <meta name="description" content="Anfre Technologies LLCのiPhone・iPad向けゲーム、Vineyard Simのプライバシーポリシー。ゲームがデバイスに保存する情報と、利用しているサービスについて説明します。">
   <meta name="theme-color" content="#F2EADB">
   <link rel="canonical" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.ja.html">
+  <link rel="alternate" hreflang="en" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.html">
+  <link rel="alternate" hreflang="de" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.de.html">
+  <link rel="alternate" hreflang="es" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.es.html">
+  <link rel="alternate" hreflang="fr" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.fr.html">
+  <link rel="alternate" hreflang="it" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.it.html">
+  <link rel="alternate" hreflang="pt" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.pt.html">
+  <link rel="alternate" hreflang="ja" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.ja.html">
+  <link rel="alternate" hreflang="ko" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.zh-Hans.html">
+  <link rel="alternate" hreflang="hi" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.hi.html">
+  <link rel="alternate" hreflang="x-default" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -66,6 +77,24 @@
 
     .wrap { width: min(680px, calc(100% - 2rem)); margin: 0 auto; }
     .wrap-wide { width: min(1180px, calc(100% - 2rem)); margin: 0 auto; }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: 0;
+      z-index: 10;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.4rem 1.1rem;
+      background: var(--burgundy);
+      color: var(--parchment-hi);
+      font-weight: 600;
+      transform: translateY(-120%);
+    }
+
+    .skip-link:focus { transform: translateY(0.5rem); }
+    main:focus { outline: none; }
 
     .mast {
       display: flex;
@@ -404,6 +433,14 @@
         scroll-behavior: auto !important;
       }
     }
+
+    /* Japanese: no capitals, small caps, italics or wide letter-spacing on translated text. */
+    .nav, .doc-eyebrow, h1.doc-title, .doc-sub, .doc-meta, .doc-body h2, .doc-body li strong, a.email-reveal,
+    .footer-links { letter-spacing: 0; text-transform: none; font-style: normal; font-variant: normal; }
+    .nav, .doc-eyebrow, .doc-meta, .footer-links { letter-spacing: 0.05em; }
+    body, .doc-sub, .doc-body p, .doc-body li { line-height: 1.7; }
+    h1.doc-title, .doc-body h2 { line-height: 1.35; }
+    .nav, .doc-eyebrow, .doc-meta, .footer-links { font-size: 0.75rem; }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -416,6 +453,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
   <div class="wrap-wide">
     <header class="mast" aria-label="ヘッダー">
       <div class="brand">
@@ -424,13 +463,13 @@
       </div>
       <nav class="nav" aria-label="メインナビゲーション">
         <a href="../../index.html">スタジオ</a>
-        <a href="index.ja.html">フォリオ</a>
+        <a href="index.ja.html">Vineyard Sim</a>
         <a href="privacy.ja.html" aria-current="page">プライバシー</a>
       </nav>
     </header>
   </div>
 
-  <main class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
 
     <header class="doc-head">
       <div class="doc-eyebrow">ポリシー・フォリオ II</div>
@@ -438,7 +477,7 @@
       <div class="doc-title-rule" aria-hidden="true"></div>
       <p class="doc-sub">Vineyard Simがお客様の情報をどのように扱うか。</p>
       <div class="doc-meta">
-        <span>更新日・2026年12月2日</span>
+        <span>更新日・2026年12月26日</span>
         <span>平易な言葉で</span>
       </div>
 
@@ -472,7 +511,7 @@
           <p>本アプリのプレイにアカウント、ログイン、登録は必要ありません。お客様の氏名、メールアドレス、その他の個人を特定できる情報は収集しません。</p>
           <p>アプリに組み込まれたサードパーティサービスが、以下に説明する限られたデータを収集する場合があります。</p>
           <ul>
-            <li><strong>アプリ内購入(RevenueCat)—</strong> 本アプリは、任意のアプリ内購入を管理するためにRevenueCatを使用しています。RevenueCatは購入を処理・検証するために匿名のデバイス識別子と取引データを収集することがあります。個人情報は共有されません。<a href="https://www.revenuecat.com/privacy/">RevenueCatプライバシーポリシー</a>をご覧ください。</li>
+            <li><strong>アプリ内購入(RevenueCat)—</strong> 本アプリは、任意のアプリ内購入を管理するためにRevenueCatを使用しています。支払いはAppleが処理します。RevenueCatは購入を処理・検証するために匿名のデバイス識別子と取引データを収集することがあります。個人情報は共有されません。<a href="https://www.revenuecat.com/privacy/">RevenueCatプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>解析(Firebase / Google Analytics)—</strong> 本アプリは、ゲームのプレイ状況を把握するため、匿名かつアプリインスタンス単位の利用イベント(ゲーム開始やシーズン完了など)と集計プロパティを記録します。このデータは仮名化されており、ログインや実際の身元とは結びついていません。また、GoogleはIPアドレスからおおよその位置情報を推定する場合があります。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>および<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>クラッシュおよびパフォーマンス診断(Firebase Crashlytics & Performance Monitoring)—</strong> アプリがクラッシュした場合、または安定性を監視するために、クラッシュログ、デバイスおよび診断情報、インストール識別子がGoogleに送信されます。これはバグ修正とパフォーマンス改善に役立てられ、お客様を特定するためには使用されません。本アプリは設定をリモートで調整するためFirebase Remote Config(インストール識別子のみ)も使用します。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>をご覧ください。</li>
           </ul>
@@ -517,8 +556,9 @@
           <h2>サードパーティサービス</h2>
           <p>Vineyard Simは以下のサードパーティサービスを組み込んでいます:</p>
           <ul>
+            <li><strong>Apple —</strong> アプリ内購入の処理。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
             <li><strong>RevenueCat —</strong> アプリ内購入管理。<a href="https://www.revenuecat.com/privacy/">プライバシーポリシー</a>。</li>
-            <li><strong>Firebase Analytics（Google）—</strong> 匿名の利用解析。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
+            <li><strong>Firebase / Google Analytics —</strong> 匿名の利用解析。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
             <li><strong>Firebase Crashlytics & Performance（Google）—</strong> クラッシュレポートおよびパフォーマンス診断。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
             <li><strong>Game Center（Apple）—</strong> 実績（サインインしている場合）。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
             <li><strong>Firebase Remote Config（Google）—</strong> ゲーム設定。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
@@ -542,7 +582,7 @@
           <p>本プライバシーポリシーに関するご質問は以下までお送りください:</p>
           <div class="contact-block">
             <a class="email-reveal" id="privacy-email-link" href="#" aria-label="プライバシーについて Anfre Technologies LLC にメールで問い合わせる">
-              クリックしてメールアドレスを表示
+              メールアドレス（JavaScriptが有効な場合に表示）
             </a>
             <noscript>
               <p style="font-size:0.9rem; color:var(--muted); margin-top:0.75rem;">
@@ -563,11 +603,11 @@
       <div class="footer-left">
         <strong>Anfre Technologies LLC</strong> · © 2026 · 無断複写・転載を禁じます
       </div>
-      <div class="footer-links" aria-label="フッターナビゲーション">
+      <nav class="footer-links" aria-label="フッター">
         <a href="../../index.html">スタジオ</a>
-        <a href="index.ja.html">フォリオ</a>
+        <a href="index.ja.html">Vineyard Sim</a>
         <a href="../../terms.html">利用規約</a>
-      </div>
+      </nav>
     </footer>
   </div>
 

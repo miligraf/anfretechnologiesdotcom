@@ -4,9 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité — Vineyard Sim | Anfre Technologies LLC</title>
-  <meta name="description" content="Politique de confidentialité de Vineyard Sim, un jeu d'Anfre Technologies LLC.">
+  <meta name="description" content="Politique de confidentialité de Vineyard Sim, un jeu pour iPhone et iPad d'Anfre Technologies LLC&nbsp;: ce que le jeu enregistre sur votre appareil et les services qu'il utilise.">
   <meta name="theme-color" content="#F2EADB">
   <link rel="canonical" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.fr.html">
+  <link rel="alternate" hreflang="en" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.html">
+  <link rel="alternate" hreflang="de" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.de.html">
+  <link rel="alternate" hreflang="es" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.es.html">
+  <link rel="alternate" hreflang="fr" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.fr.html">
+  <link rel="alternate" hreflang="it" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.it.html">
+  <link rel="alternate" hreflang="pt" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.pt.html">
+  <link rel="alternate" hreflang="ja" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.ja.html">
+  <link rel="alternate" hreflang="ko" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.zh-Hans.html">
+  <link rel="alternate" hreflang="hi" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.hi.html">
+  <link rel="alternate" hreflang="x-default" href="https://anfretechnologies.com/apps/vineyard-sim/privacy.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -66,6 +77,24 @@
 
     .wrap { width: min(680px, calc(100% - 2rem)); margin: 0 auto; }
     .wrap-wide { width: min(1180px, calc(100% - 2rem)); margin: 0 auto; }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: 0;
+      z-index: 10;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.4rem 1.1rem;
+      background: var(--burgundy);
+      color: var(--parchment-hi);
+      font-weight: 600;
+      transform: translateY(-120%);
+    }
+
+    .skip-link:focus { transform: translateY(0.5rem); }
+    main:focus { outline: none; }
 
     .mast {
       display: flex;
@@ -416,6 +445,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
   <div class="wrap-wide">
     <header class="mast" aria-label="En-tête">
       <div class="brand">
@@ -424,13 +455,13 @@
       </div>
       <nav class="nav" aria-label="Navigation principale">
         <a href="../../index.html">Studio</a>
-        <a href="./">Folio</a>
+        <a href="index.fr.html">Vineyard Sim</a>
         <a href="privacy.fr.html" aria-current="page">Confidentialité</a>
       </nav>
     </header>
   </div>
 
-  <main class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
 
     <header class="doc-head">
       <div class="doc-eyebrow">Politique · Folio II</div>
@@ -438,7 +469,7 @@
       <div class="doc-title-rule" aria-hidden="true"></div>
       <p class="doc-sub">Comment Vineyard Sim traite vos informations.</p>
       <div class="doc-meta">
-        <span>Mis à jour · 2 décembre 2026</span>
+        <span>Mis à jour · 26 décembre 2026</span>
         <span>Langage clair</span>
       </div>
 
@@ -472,7 +503,7 @@
           <p>L'application ne nécessite ni compte, ni identifiant, ni inscription pour jouer. Elle ne collecte pas votre nom, votre adresse e-mail ni d'autres informations personnelles identifiables.</p>
           <p>Les services tiers intégrés à l'application peuvent collecter des données limitées, comme décrit ci-dessous.</p>
           <ul>
-            <li><strong>Achats intégrés (RevenueCat) —</strong> l'application utilise RevenueCat pour gérer les achats intégrés facultatifs. RevenueCat peut collecter des identifiants d'appareil anonymes et des données de transaction afin de traiter et de vérifier les achats. Aucune information personnelle n'est partagée. Consultez la <a href="https://www.revenuecat.com/privacy/">politique de confidentialité de RevenueCat</a>.</li>
+            <li><strong>Achats intégrés (RevenueCat) —</strong> l'application utilise RevenueCat pour gérer les achats intégrés facultatifs. Apple traite le paiement. RevenueCat peut collecter des identifiants d'appareil anonymes et des données de transaction afin de traiter et de vérifier les achats. Aucune information personnelle n'est partagée. Consultez la <a href="https://www.revenuecat.com/privacy/">politique de confidentialité de RevenueCat</a>.</li>
             <li><strong>Analyse (Firebase / Google Analytics) —</strong> l'application enregistre des événements d'utilisation anonymes, limités à l'instance de l'application (comme le démarrage d'une partie ou la fin d'une saison) ainsi que des propriétés agrégées afin de comprendre comment le jeu est joué. Ces données sont pseudonymes — elles ne sont liées ni à un compte ni à votre véritable identité — et Google peut déduire une localisation approximative à partir de votre adresse IP. Consultez <a href="https://firebase.google.com/support/privacy">Firebase Confidentialité &amp; Sécurité</a> et la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</li>
             <li><strong>Diagnostics de plantage et de performance (Firebase Crashlytics &amp; Performance Monitoring) —</strong> en cas de plantage ou pour surveiller la stabilité, l'application envoie à Google des journaux de plantage, des informations sur l'appareil et des données de diagnostic, ainsi qu'un identifiant d'installation. Cela nous aide à corriger les bugs et à améliorer les performances et ne sert pas à vous identifier. L'application utilise également Firebase Remote Config (identifiant d'installation uniquement) pour ajuster les paramètres à distance. Consultez <a href="https://firebase.google.com/support/privacy">Firebase Confidentialité &amp; Sécurité</a>.</li>
           </ul>
@@ -517,8 +548,9 @@
           <h2>Services tiers</h2>
           <p>Vineyard Sim intègre les services tiers suivants :</p>
           <ul>
+            <li><strong>Apple —</strong> traite les achats intégrés. <a href="https://www.apple.com/legal/privacy/">Politique de confidentialité</a>.</li>
             <li><strong>RevenueCat —</strong> gestion des achats intégrés. <a href="https://www.revenuecat.com/privacy/">Politique de confidentialité</a>.</li>
-            <li><strong>Firebase Analytics (Google) —</strong> analyse d'utilisation anonyme. <a href="https://firebase.google.com/support/privacy">Confidentialité &amp; Sécurité</a>.</li>
+            <li><strong>Firebase / Google Analytics —</strong> analyse anonyme de l'utilisation. <a href="https://firebase.google.com/support/privacy">Confidentialité &amp; Sécurité</a>.</li>
             <li><strong>Firebase Crashlytics &amp; Performance (Google) —</strong> rapports de plantage et diagnostics de performance. <a href="https://firebase.google.com/support/privacy">Confidentialité &amp; Sécurité</a>.</li>
             <li><strong>Game Center (Apple) —</strong> succès, si vous êtes connecté. <a href="https://www.apple.com/legal/privacy/">Politique de confidentialité</a>.</li>
             <li><strong>Firebase Remote Config (Google) —</strong> réglages du jeu. <a href="https://firebase.google.com/support/privacy">Confidentialité &amp; Sécurité</a>.</li>
@@ -542,7 +574,7 @@
           <p>Les questions concernant cette politique de confidentialité peuvent être envoyées à :</p>
           <div class="contact-block">
             <a class="email-reveal" id="privacy-email-link" href="#" aria-label="Écrire à Anfre Technologies LLC au sujet de la confidentialité">
-              Cliquez pour afficher l'adresse e-mail
+              Adresse e-mail (visible quand JavaScript est activé)
             </a>
             <noscript>
               <p style="font-size:0.9rem; color:var(--muted); margin-top:0.75rem;">
@@ -563,11 +595,11 @@
       <div class="footer-left">
         <strong>Anfre Technologies LLC</strong> · © 2026 · tous droits réservés
       </div>
-      <div class="footer-links" aria-label="Navigation du pied de page">
+      <nav class="footer-links" aria-label="Pied de page">
         <a href="../../index.html">Studio</a>
-        <a href="./">Folio</a>
+        <a href="index.fr.html">Vineyard Sim</a>
         <a href="../../terms.html">Conditions</a>
-      </div>
+      </nav>
     </footer>
   </div>
 
