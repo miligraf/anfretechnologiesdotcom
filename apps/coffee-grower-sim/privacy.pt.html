@@ -4,9 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Política de privacidade — Coffee Farm Sim | Anfre Technologies LLC</title>
-  <meta name="description" content="Política de privacidade do Coffee Farm Sim, um jogo da Anfre Technologies LLC.">
+  <meta name="description" content="Política de privacidade do Coffee Farm Sim, um jogo para iPhone e iPad da Anfre Technologies LLC: o que o jogo guarda no seu dispositivo e quais serviços ele usa.">
   <meta name="theme-color" content="#F6EFE2">
   <link rel="canonical" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.pt.html">
+  <link rel="alternate" hreflang="en" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.html">
+  <link rel="alternate" hreflang="de" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.de.html">
+  <link rel="alternate" hreflang="es" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.es.html">
+  <link rel="alternate" hreflang="fr" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.fr.html">
+  <link rel="alternate" hreflang="it" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.it.html">
+  <link rel="alternate" hreflang="pt" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.pt.html">
+  <link rel="alternate" hreflang="hi" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.hi.html">
+  <link rel="alternate" hreflang="ja" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.ja.html">
+  <link rel="alternate" hreflang="ko" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.zh-Hans.html">
+  <link rel="alternate" hreflang="x-default" href="https://anfretechnologies.com/apps/coffee-grower-sim/privacy.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -70,6 +81,24 @@
       width: min(1180px, calc(100% - 2rem));
       margin: 0 auto;
     }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: 0;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 1.1rem;
+      background: var(--espresso);
+      color: var(--paper-hi);
+      font-weight: 600;
+      transform: translateY(-120%);
+    }
+
+    .skip-link:focus { transform: translateY(0.5rem); }
+    main:focus { outline: none; }
 
     .mast {
       display: flex;
@@ -400,6 +429,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
   <div class="wrap-wide">
     <header class="mast" aria-label="Cabeçalho">
       <div class="brand">
@@ -408,20 +439,20 @@
       </div>
       <nav class="nav" aria-label="Navegação principal">
         <a href="../../index.html">Estúdio</a>
-        <a href="./">Diário de campo</a>
+        <a href="index.pt.html">Coffee Farm Sim</a>
         <a href="privacy.pt.html" aria-current="page">Privacidade</a>
       </nav>
     </header>
   </div>
 
-  <main class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
 
     <header class="doc-head">
       <span class="doc-eyebrow">Política · Documento 01</span>
       <h1 class="doc-title">Política de privacidade</h1>
       <p class="doc-sub">Como o Coffee Farm Sim trata as suas informações.</p>
       <div class="doc-meta">
-        <span>Atualizado · 2 de dezembro de 2026</span>
+        <span>Atualizado · 26 de dezembro de 2026</span>
         <span>Linguagem clara</span>
       </div>
       <nav class="lang-row" aria-label="Esta política em outros idiomas">
@@ -454,7 +485,7 @@
           <p>O app não exige conta, login ou cadastro para jogar. Ele não coleta o seu nome, endereço de e-mail ou outras informações de identificação pessoal.</p>
           <p>Os serviços de terceiros integrados ao app podem coletar dados limitados, conforme descrito abaixo.</p>
           <ul>
-            <li><strong>Compras no app (RevenueCat) —</strong> o app usa o RevenueCat para gerenciar compras opcionais no app. O RevenueCat pode coletar identificadores anônimos do dispositivo e dados de transações para processar e verificar as compras. Nenhuma informação pessoal é compartilhada. Consulte a <a href="https://www.revenuecat.com/privacy/">Política de Privacidade do RevenueCat</a>.</li>
+            <li><strong>Compras no app (RevenueCat) —</strong> o app usa o RevenueCat para gerenciar compras opcionais no app. A Apple processa o pagamento. O RevenueCat pode coletar identificadores anônimos do dispositivo e dados de transações para processar e verificar as compras. Nenhuma informação pessoal é compartilhada. Consulte a <a href="https://www.revenuecat.com/privacy/">Política de Privacidade do RevenueCat</a>.</li>
             <li><strong>Análise (Firebase / Google Analytics) —</strong> o app registra eventos de uso anônimos e restritos à instância do app (como iniciar uma partida ou concluir uma temporada) e propriedades agregadas para entender como o jogo é jogado. Esses dados são pseudônimos — não estão vinculados a um login nem à sua identidade real — e o Google pode derivar uma localização aproximada do seu endereço IP. Consulte <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança do Firebase</a> e a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
             <li><strong>Diagnóstico de falhas (Firebase Crashlytics) —</strong> quando o app fecha inesperadamente, ele envia ao Google registros de falhas, informações do dispositivo e de diagnóstico e um identificador de instalação. Isso nos ajuda a corrigir bugs e não é usado para identificá-lo. O app também usa o Firebase Remote Config (apenas o identificador de instalação) para ajustar configurações remotamente. Consulte <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança do Firebase</a>.</li>
           </ul>
@@ -489,7 +520,7 @@
         <span class="doc-num">vi.</span>
         <div>
           <h2>Privacidade das crianças</h2>
-          <p>O app não coleta conscientemente informações de identificação pessoal — como nome ou endereço de e-mail — de ninguém, inclusive de crianças menores de 13 anos. Os identificadores de análise descritos acima são pseudônimos e não são usados para identificar pessoas. O app é adequado para todas as idades.</p>
+          <p>O app não coleta conscientemente informações de identificação pessoal — como nome ou endereço de e-mail — de ninguém, inclusive de crianças menores de 13 anos. Os identificadores de análise descritos acima são pseudônimos e não são usados para identificar pessoas. O app tem classificação 4+ na App Store.</p>
         </div>
       </section>
 
@@ -499,8 +530,9 @@
           <h2>Serviços de terceiros</h2>
           <p>O Coffee Farm Sim integra os seguintes serviços de terceiros:</p>
           <ul>
+            <li><strong>Apple —</strong> processamento de compras no app. <a href="https://www.apple.com/legal/privacy/">Política de privacidade</a>.</li>
             <li><strong>RevenueCat —</strong> gerenciamento de compras no app. <a href="https://www.revenuecat.com/privacy/">Política de privacidade</a>.</li>
-            <li><strong>Firebase Analytics (Google) —</strong> análise de uso anônima. <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança</a>.</li>
+            <li><strong>Firebase / Google Analytics —</strong> análise de uso anônima. <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> relatórios de falhas. <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança</a>.</li>
             <li><strong>Game Center (Apple) —</strong> conquistas, se você estiver conectado. <a href="https://www.apple.com/legal/privacy/">Política de privacidade</a>.</li>
             <li><strong>Firebase Remote Config (Google) —</strong> configurações do jogo. <a href="https://firebase.google.com/support/privacy">Privacidade e Segurança</a>.</li>
@@ -524,7 +556,7 @@
           <p>Dúvidas sobre esta Política de Privacidade podem ser enviadas para:</p>
           <div class="contact-block">
             <a class="email-reveal" id="privacy-email-link" href="#" aria-label="Enviar e-mail à Anfre Technologies LLC sobre privacidade">
-              Clique para revelar o e-mail
+              Endereço de e-mail (visível com JavaScript ativado)
             </a>
             <noscript>
               <p style="font-size:0.9rem; color:var(--muted); margin-top:0.6rem;">
@@ -545,11 +577,11 @@
       <div class="footer-left">
         <strong>Anfre Technologies LLC</strong> · © 2026 · todos os direitos reservados
       </div>
-      <div class="footer-links" aria-label="Navegação do rodapé">
+      <nav class="footer-links" aria-label="Navegação do rodapé">
         <a href="../../index.html">Estúdio</a>
-        <a href="./">Diário de campo</a>
+        <a href="index.pt.html">Coffee Farm Sim</a>
         <a href="../../terms.html">Termos</a>
-      </div>
+      </nav>
     </footer>
   </div>
 
