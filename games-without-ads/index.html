@@ -754,7 +754,7 @@
 
     @media (min-width: 600px) and (max-width: 899px) {
       .compare td { grid-template-columns: 200px minmax(0, 1fr); gap: 2rem; }
-      .compare td .work-cta { max-width: 24rem; margin-left: calc(200px + 2rem); }
+      .compare td .work-cta { max-width: min(24rem, calc(100% - 200px - 2rem)); margin-left: calc(200px + 2rem); }
     }
 
     @media (max-width: 580px) {
