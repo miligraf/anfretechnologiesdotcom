@@ -4,18 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About Anfre Technologies — Independent Farming Sim Game Studio</title>
-  <meta name="description" content="Anfre Technologies LLC is an independent studio, founded in 2026, that makes long-form farming sim games for iPhone and iPad: Coffee Farm Sim, Vineyard Sim and Olive Farm Sim. Free, no ads.">
+  <meta name="description" content="Anfre Technologies LLC makes three farming games for iPhone and iPad: Coffee Farm Sim, Vineyard Sim and Olive Farm Sim. Free to download, with no ads.">
   <meta name="theme-color" content="#F3EDE0">
   <link rel="canonical" href="https://anfretechnologies.com/about/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" href="/favicon.svg">
   <meta property="og:site_name" content="Anfre Technologies LLC">
   <meta property="og:title" content="About Anfre Technologies — Independent Farming Sim Game Studio">
-  <meta property="og:description" content="Anfre Technologies LLC is an independent studio, founded in 2026, that makes long-form farming sim games for iPhone and iPad: Coffee Farm Sim, Vineyard Sim and Olive Farm Sim. Free, no ads.">
+  <meta property="og:description" content="The independent studio behind Coffee Farm Sim, Vineyard Sim and Olive Farm Sim. All three are free to download, have no ads and can be played offline.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://anfretechnologies.com/about/">
   <meta property="og:image" content="https://anfretechnologies.com/apps/vineyard-sim/region_napa.webp">
+  <meta property="og:image:width" content="1344">
+  <meta property="og:image:height" content="896">
+  <meta property="og:image:alt" content="Golden-hour vineyard with cypress-lined estate — Napa Valley, from Vineyard Sim.">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Anfre Technologies — Independent Farming Sim Game Studio">
+  <meta name="twitter:description" content="The independent studio behind Coffee Farm Sim, Vineyard Sim and Olive Farm Sim. All three are free to download, have no ads and can be played offline.">
+  <meta name="twitter:image" content="https://anfretechnologies.com/apps/vineyard-sim/region_napa.webp">
+  <meta name="twitter:image:alt" content="Golden-hour vineyard with cypress-lined estate — Napa Valley, from Vineyard Sim.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,18 +33,21 @@
   {
     "@context": "https://schema.org",
     "@type": "AboutPage",
+    "@id": "https://anfretechnologies.com/about/#page",
     "name": "About Anfre Technologies",
     "url": "https://anfretechnologies.com/about/",
     "inLanguage": "en",
+    "mentions": { "@id": "https://anfretechnologies.com/about/#games" },
     "mainEntity": {
       "@type": "Organization",
       "@id": "https://anfretechnologies.com/#organization",
       "name": "Anfre Technologies LLC",
+      "legalName": "Anfre Technologies LLC",
       "alternateName": "Anfre Technologies",
       "url": "https://anfretechnologies.com/",
       "logo": "https://anfretechnologies.com/favicon.svg",
       "foundingDate": "2026",
-      "description": "Anfre Technologies LLC is an independent game studio that makes long-form farming simulation games for iPhone and iPad: Coffee Farm Sim, Vineyard Sim and Olive Farm Sim.",
+      "description": "Anfre Technologies LLC is an independent game studio that makes three long-form farming simulation games for iPhone and iPad: Coffee Farm Sim, Vineyard Sim and Olive Farm Sim.",
       "knowsAbout": [
         "Farming simulation games",
         "Tycoon games",
@@ -53,7 +64,9 @@
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
+    "@id": "https://anfretechnologies.com/about/#games",
     "name": "Games by Anfre Technologies LLC",
+    "numberOfItems": 3,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -67,6 +80,9 @@
             "iPhone",
             "iPad"
           ],
+          "creator": {
+            "@id": "https://anfretechnologies.com/#organization"
+          },
           "publisher": {
             "@id": "https://anfretechnologies.com/#organization"
           }
@@ -84,6 +100,9 @@
             "iPhone",
             "iPad"
           ],
+          "creator": {
+            "@id": "https://anfretechnologies.com/#organization"
+          },
           "publisher": {
             "@id": "https://anfretechnologies.com/#organization"
           }
@@ -101,6 +120,9 @@
             "iPhone",
             "iPad"
           ],
+          "creator": {
+            "@id": "https://anfretechnologies.com/#organization"
+          },
           "publisher": {
             "@id": "https://anfretechnologies.com/#organization"
           }
@@ -117,12 +139,11 @@
       --paper-lo: #E5DCC4;
       --ink: #1A1812;
       --graphite: #3A332A;
-      --muted: #6C6358;
-      --soft: #938A7E;
+      --muted: #594F44;
       --ink-blue: #2C4055;
       --ink-blue-hi: #3C5872;
       --ochre: #AE7D3A;
-      --ochre-text: #8A5C1F;
+      --ochre-text: #7A4F17;
       --rule: rgba(26, 24, 18, 0.16);
       --rule-soft: rgba(26, 24, 18, 0.08);
       --display: "Instrument Serif", "Hoefler Text", "Palatino", serif;
@@ -157,6 +178,8 @@
       border-radius: 4px;
     }
 
+    main:focus { outline: none; }
+
     ::selection { background: var(--ink-blue); color: var(--paper-hi); }
 
     .wrap {
@@ -164,14 +187,31 @@
       margin: 0 auto;
     }
 
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -6rem;
+      z-index: 10;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 1rem;
+      background: var(--ink);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .skip:focus { top: 0.5rem; }
+
     /* ─── Masthead ─────────────────────────────── */
 
     .mast {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 1.5rem;
-      padding: 1.75rem 0 1.25rem;
+      align-items: center;
+      gap: 0.25rem 1.5rem;
+      padding: 1.1rem 0 0.75rem;
       border-bottom: 1px solid var(--rule);
     }
 
@@ -179,6 +219,7 @@
       display: inline-flex;
       align-items: baseline;
       gap: 0.75rem;
+      padding: 0.5rem 0;
       color: var(--ink);
     }
 
@@ -199,53 +240,58 @@
     }
 
     .brand-chip {
-      font-family: var(--body);
-      font-size: 0.66rem;
-      letter-spacing: 0.25em;
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 600;
       border: 1px solid var(--rule);
-      padding: 0.25rem 0.55rem 0.22rem;
+      padding: 0.2rem 0.5rem 0.18rem;
       border-radius: 1px;
-      vertical-align: 2px;
       margin-left: 0.4rem;
     }
 
     .nav {
-      display: inline-flex;
-      gap: 0.1rem;
-      font-size: 0.76rem;
-      letter-spacing: 0.22em;
+      display: flex;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 600;
+      margin: 0 -0.8rem;
     }
 
     .nav a {
-      padding: 0.4rem 0.8rem;
-      border-bottom: 1px solid transparent;
-      transition: color 200ms ease, border-color 200ms ease;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 0.8rem;
+      text-decoration: underline transparent 1px;
+      text-underline-offset: 0.45em;
+      transition: color 200ms ease, text-decoration-color 200ms ease;
     }
 
-    .nav a:hover {
+    .nav a:hover,
+    .nav a[aria-current="page"] {
       color: var(--ink-blue);
-      border-bottom-color: var(--ink-blue);
+      text-decoration-color: var(--ink-blue);
     }
 
     /* ─── Hero ─────────────────────────────── */
 
     .hero {
-      padding: clamp(3rem, 9vw, 7rem) 0 clamp(2.5rem, 6vw, 5rem);
+      padding: clamp(1.75rem, 6.5vw, 5.5rem) 0 clamp(2rem, 5vw, 4.5rem);
       position: relative;
     }
 
     .hero-eyebrow {
-      display: inline-flex;
+      display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 0.8rem;
-      font-size: 0.72rem;
-      letter-spacing: 0.3em;
+      gap: 0 0.8rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.24em;
       text-transform: uppercase;
       color: var(--ink-blue);
       font-weight: 700;
@@ -258,20 +304,20 @@
       background: var(--ink-blue);
     }
 
-    .hero-eyebrow span + span::before {
+    .hero-eyebrow span:not(:last-child)::after {
       content: "·";
-      color: var(--ochre);
-      margin: 0 0.5rem;
+      color: var(--ochre-text);
+      margin-left: 0.6rem;
     }
 
     .hero-title {
       font-family: var(--display);
       font-weight: 400;
       font-size: clamp(3.25rem, 10.5vw, 8rem);
-      line-height: 0.9;
+      line-height: 0.92;
       letter-spacing: -0.025em;
       color: var(--ink);
-      margin: 1.5rem 0 0;
+      margin: 1.25rem 0 0;
       text-wrap: balance;
       max-width: 14ch;
     }
@@ -296,43 +342,39 @@
     }
 
     .hero-lead {
-      margin: 2rem 0 0;
-      max-width: 52ch;
+      margin: 1.75rem 0 0;
+      max-width: 56ch;
       font-size: clamp(1.08rem, 1.5vw, 1.18rem);
       line-height: 1.55;
       color: var(--graphite);
     }
 
-    .hero-lead em {
-      font-family: var(--display);
-      font-style: italic;
-      font-size: 1.18em;
+    .hero-lead + .hero-lead { margin-top: 0.75rem; }
+
+    .hero-lead a, .prose a, .facts a, .scope-body a {
       color: var(--ink-blue);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
     }
 
-    .hero-meta {
-      margin-top: 2.25rem;
-      display: flex;
-      gap: 0.55rem;
-      flex-wrap: wrap;
-    }
+    .hero-lead a:hover, .prose a:hover, .facts a:hover, .scope-body a:hover { color: var(--ink-blue-hi); text-decoration-thickness: 2px; }
 
-    .chip {
-      font-size: 0.7rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--graphite);
-      border: 1px solid var(--rule);
-      padding: 0.42rem 0.75rem 0.38rem;
+    .jump { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+
+    .jump a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 46px;
+      padding: 0.4rem 1.1rem;
+      border: 1px solid var(--ink-blue);
       background: var(--paper-hi);
+      color: var(--ink-blue);
       font-weight: 600;
+      transition: background 200ms ease, color 200ms ease;
     }
 
-    .chip--accent {
-      background: var(--ink-blue);
-      color: var(--paper-hi);
-      border-color: var(--ink-blue);
-    }
+    .jump a:hover { background: var(--ink-blue); color: var(--paper-hi); }
 
     /* ─── Section head ─────────────────────────────── */
 
@@ -340,8 +382,8 @@
       display: grid;
       grid-template-columns: auto 1fr auto;
       align-items: baseline;
-      gap: 1.75rem;
-      padding: clamp(3rem, 6vw, 5rem) 0 1.25rem;
+      gap: 0.4rem 1.75rem;
+      padding: clamp(2rem, 5vw, 4rem) 0 1rem;
       border-top: 1px solid var(--rule);
     }
 
@@ -349,9 +391,8 @@
       font-family: var(--display);
       font-style: italic;
       font-size: 1.55rem;
-      color: var(--ochre);
+      color: var(--ochre-text);
       line-height: 1;
-      letter-spacing: 0;
     }
 
     .section-head-title {
@@ -364,183 +405,225 @@
       letter-spacing: -0.02em;
     }
 
-    .section-head-title em {
+    .section-head-title em, .record-head h3 em {
       font-style: italic;
       color: var(--ink-blue);
     }
 
     .section-head-tag {
-      font-size: 0.72rem;
-      letter-spacing: 0.28em;
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 600;
     }
 
-    /* ─── The Work (portfolio) ─────────────────────────────── */
+    .prose { max-width: 62ch; color: var(--graphite); padding-bottom: clamp(2rem, 4vw, 3.5rem); }
+    .prose p { margin: 0 0 0.75rem; }
 
-    .work {
-      padding: 2rem 0 clamp(2rem, 5vw, 4rem);
+    /* ─── Game plates ─────────────────────────────── */
+
+    .plates {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: clamp(1.75rem, 3.5vw, 3rem);
+      gap: 2.5rem;
+      padding: 1rem 0 clamp(2rem, 4vw, 3.5rem);
     }
 
-    .work-card {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .work-cover {
-      display: block;
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .work-frame {
-      aspect-ratio: 3 / 2;
-      overflow: hidden;
-      background: var(--paper-lo);
-      box-shadow:
-        0 28px 48px -24px rgba(26, 24, 18, 0.4),
-        0 2px 6px rgba(26, 24, 18, 0.06);
-      position: relative;
-    }
-
-    .work-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      filter: saturate(1.03);
-      transition: transform 1000ms cubic-bezier(0.2, 0.6, 0.2, 1);
-    }
-
-    .work-cover:hover .work-frame img { transform: scale(1.04); }
-
-    .work-status {
-      position: absolute;
-      top: 1rem;
-      left: 1rem;
-      font-size: 0.66rem;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      font-weight: 700;
-      padding: 0.35rem 0.65rem 0.32rem;
-      background: var(--paper);
-      color: var(--ink-blue);
-      border: 1px solid var(--ink-blue);
-    }
-
-    .work-status--forthcoming {
-      color: var(--ochre-text);
-      border-color: var(--ochre);
-    }
-
-    .work-label {
+    .plate {
       display: grid;
-      grid-template-columns: auto 1fr auto;
-      align-items: baseline;
-      gap: 1rem;
-      padding-top: 1.15rem;
-      margin-top: 0;
-      border-top: 1px solid var(--rule);
+      grid-template-columns: minmax(0, 1fr);
+      align-content: start;
+      gap: 0.8rem;
+      padding-top: 1.1rem;
+      border-top: 2px solid var(--ink);
     }
 
-    .work-num {
-      font-family: var(--display);
-      font-style: italic;
-      font-size: 1.1rem;
-      color: var(--ochre-text);
-    }
-
-    .work-title {
+    .plate-title {
+      margin: 0;
       font-family: var(--display);
       font-weight: 400;
-      font-size: clamp(1.6rem, 2.8vw, 2rem);
+      font-size: clamp(1.8rem, 2.8vw, 2.1rem);
       line-height: 1.1;
-      color: var(--ink);
       letter-spacing: -0.015em;
     }
 
-    .work-arrow {
-      font-family: var(--display);
-      font-size: 1.6rem;
-      color: var(--ink-blue);
-      line-height: 1;
-      transition: transform 300ms cubic-bezier(0.2, 0.6, 0.2, 1);
+    .plate-meta {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-weight: 600;
     }
 
-    .work-cover:hover .work-arrow { transform: translateX(4px); }
+    .plate-text { margin: 0; max-width: 46ch; color: var(--graphite); line-height: 1.5; }
 
-    .work-gloss {
-      margin-top: 0.85rem;
+    .plate-shot {
+      margin: 0.2rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: 0.9rem 1.1rem;
+    }
+
+    .plate-shot img {
+      display: block;
+      width: 165px;
+      max-width: 100%;
+      height: auto;
+      border: 1px solid var(--rule);
+      background: var(--paper-lo);
+      box-shadow: 0 18px 30px -18px rgba(26, 24, 18, 0.45), 0 2px 6px rgba(26, 24, 18, 0.06);
+    }
+
+    .plate-shot figcaption {
+      flex: 1 1 7rem;
+      min-width: 0;
+      max-width: 24ch;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--rule);
       font-family: var(--display);
       font-style: italic;
-      font-size: 1.08rem;
+      font-size: 1.1rem;
+      line-height: 1.35;
       color: var(--muted);
-      line-height: 1.5;
-      max-width: 42ch;
     }
 
-    .work-actions {
+    .get {
       display: flex;
+      align-items: center;
+      justify-content: center;
       gap: 0.6rem;
-      margin-top: 1.25rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--rule-soft);
-      flex-wrap: wrap;
-    }
-
-    .work-cta {
-      font-family: var(--body);
-      font-size: 0.74rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      font-weight: 700;
-      padding: 0.6rem 0.9rem 0.56rem;
-      border: 1px solid var(--rule);
-      background: var(--paper-hi);
-      color: var(--ink);
-      text-decoration: none;
-      transition: background 200ms ease, color 200ms ease, border-color 200ms ease, transform 200ms ease;
-    }
-
-    .work-cta:hover {
-      background: var(--paper-lo);
-      border-color: rgba(26, 24, 18, 0.3);
-    }
-
-    .work-cta--primary {
+      width: 100%;
+      min-height: 50px;
+      padding: 0.65rem 1rem;
       background: var(--ink);
       color: #fff;
-      border-color: var(--ink);
+      font-weight: 600;
+      font-size: 1.08rem;
+      line-height: 1.3;
+      text-align: center;
+      transition: background 200ms ease;
     }
 
-    .work-cta--primary:hover {
-      background: var(--ink-blue);
-      color: #fff;
-      border-color: var(--ink-blue);
-      transform: translateY(-1px);
+    .get:hover { background: var(--ink-blue); }
+
+    .more {
+      display: inline-flex;
+      align-items: center;
+      justify-self: start;
+      align-self: start;
+      min-height: 44px;
+      color: var(--ink-blue);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.25em;
     }
 
-    .work-cta--disabled {
-      background: transparent;
+    .more:hover { color: var(--ink-blue-hi); text-decoration-thickness: 2px; }
+
+    @media (min-width: 600px) and (max-width: 899px) {
+      .plate { grid-template-columns: 200px minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; column-gap: 2rem; }
+      .plate > * { grid-column: 2; }
+      .plate > .plate-shot { grid-column: 1; grid-row: 1 / span 5; }
+      .plate-shot img { width: 200px; }
+      .get { max-width: 24rem; }
+    }
+
+    @media (min-width: 900px) {
+      .plates { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem clamp(1.75rem, 3.5vw, 3rem); }
+      .plate { grid-row: span 6; grid-template-rows: subgrid; }
+      .plate-shot { align-self: end; }
+      .plate-shot img { width: 200px; }
+    }
+
+    /* ─── Rules, purpose and scope ─────────────────────────────── */
+
+    .scope {
+      padding: 1.5rem 0 clamp(2rem, 4vw, 3.5rem);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    .scope--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    .scope-item {
+      padding: 1.25rem 0 0;
+      border-top: 2px solid var(--ink);
+    }
+
+    .scope-num {
+      font-family: var(--display);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--ochre-text);
+      letter-spacing: 0.08em;
+      margin-bottom: 0.5rem;
+    }
+
+    .scope-title {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: 1.85rem;
+      line-height: 1.1;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+      margin: 0 0 0.7rem;
+    }
+
+    .scope-body {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--graphite);
+      max-width: 52ch;
+    }
+
+    .scope-tags {
+      margin-top: 1rem;
+      display: flex;
+      gap: 0.2rem 0.5rem;
+      flex-wrap: wrap;
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
       color: var(--muted);
-      border-color: var(--rule);
-      cursor: default;
+      font-weight: 600;
     }
 
-    .work-cta--disabled:hover {
-      background: transparent;
-      border-color: var(--rule);
-      transform: none;
+    .scope-tags span + span::before {
+      content: "·";
+      color: var(--ink-blue);
+      margin-right: 0.5rem;
     }
 
-    /* ─── Purpose ─────────────────────────────── */
+    .facts { margin: 0.75rem 0 clamp(2rem, 4vw, 3rem); display: grid; grid-template-columns: minmax(9rem, 15rem) minmax(0, 1fr); border-top: 1px solid var(--rule); }
+    .facts dt, .facts dd { margin: 0; padding: 0.75rem 0; border-bottom: 1px solid var(--rule-soft); }
+    .facts dt { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--muted); padding-top: 0.95rem; padding-right: 1rem; }
+    .facts dd { color: var(--graphite); }
+    .facts dd a { display: inline-block; padding: 0.65rem 0; margin: -0.65rem 0; }
+
+    .record { border-top: 1px solid var(--rule); padding-top: clamp(1.5rem, 3vw, 2.5rem); }
+
+    .record-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.3rem 1.5rem;
+    }
+
+    .record-head h3 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(1.7rem, 3.2vw, 2.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      margin: 0;
+    }
 
     .purpose {
-      padding: 2rem 0 clamp(2rem, 4vw, 3rem);
+      padding: 1.5rem 0 clamp(2rem, 4vw, 3rem);
       display: grid;
       grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
       gap: clamp(1.5rem, 4vw, 3.5rem);
@@ -548,8 +631,8 @@
     }
 
     .purpose-label {
-      font-size: 0.72rem;
-      letter-spacing: 0.3em;
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 600;
@@ -566,7 +649,7 @@
       text-transform: none;
       letter-spacing: 0;
       color: var(--ink);
-      margin-top: 0.45rem;
+      margin-top: 0.3rem;
     }
 
     .purpose-body blockquote {
@@ -576,165 +659,50 @@
       font-family: var(--display);
       font-style: italic;
       font-weight: 400;
-      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-size: clamp(1.35rem, 2.4vw, 1.7rem);
       line-height: 1.35;
       color: var(--ink);
       letter-spacing: -0.005em;
-      max-width: 44ch;
+      max-width: 48ch;
     }
 
     .purpose-foot {
-      margin-top: 1.25rem;
-      font-size: 0.72rem;
-      letter-spacing: 0.28em;
+      margin-top: 1.1rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 600;
     }
 
-    /* ─── Scope ─────────────────────────────── */
-
-    .scope {
-      padding: 2rem 0 clamp(2.5rem, 5vw, 4rem);
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: clamp(1.5rem, 3vw, 2.5rem);
-    }
-
-    .scope-item {
-      padding: 1.75rem 0 0;
-      border-top: 2px solid var(--ink);
-    }
-
-    .scope-num {
-      font-family: var(--display);
-      font-style: italic;
-      font-size: 0.88rem;
-      color: var(--ochre-text);
-      letter-spacing: 0.08em;
-      font-weight: 400;
-      margin-bottom: 0.75rem;
-    }
-
-    .scope-title {
-      font-family: var(--display);
-      font-weight: 400;
-      font-size: 1.85rem;
-      line-height: 1.1;
-      color: var(--ink);
-      letter-spacing: -0.015em;
-      margin: 0 0 0.7rem;
-    }
-
-    .scope-body {
-      font-size: 1rem;
-      line-height: 1.6;
-      color: var(--graphite);
-      max-width: 34ch;
-    }
-
-    .scope-tags {
-      margin-top: 1rem;
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      font-size: 0.7rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .scope-tags span + span::before {
-      content: "·";
-      color: var(--ink-blue);
-      margin-right: 0.5rem;
-    }
-
-    /* ─── Colophon ─────────────────────────────── */
-
-    .colophon {
-      padding: clamp(2.5rem, 5vw, 4rem) 0;
-      border-top: 1px solid var(--rule);
-      display: grid;
-      grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
-      gap: clamp(1.5rem, 4vw, 3.5rem);
-      align-items: start;
-    }
-
-    .colophon-label {
-      font-size: 0.72rem;
-      letter-spacing: 0.3em;
-      text-transform: uppercase;
-      color: var(--muted);
-      font-weight: 600;
-      padding-top: 0.65rem;
-      border-top: 2px solid var(--ink);
-      line-height: 1.6;
-    }
-
-    .colophon-label span {
-      display: block;
-      font-family: var(--display);
-      font-style: italic;
-      font-size: 1.2rem;
-      text-transform: none;
-      letter-spacing: 0;
-      color: var(--ink);
-      margin-top: 0.45rem;
-    }
-
-    .colophon-body h2 {
-      font-family: var(--display);
-      font-weight: 400;
-      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
-      line-height: 1.1;
-      color: var(--ink);
-      letter-spacing: -0.015em;
-      margin: 0 0 0.75rem;
-    }
-
-    .colophon-body h2 em {
-      font-style: italic;
-      color: var(--ink-blue);
-    }
-
-    .colophon-body p {
-      max-width: 54ch;
-      margin: 0;
-      color: var(--graphite);
-    }
+    /* ─── Contact ─────────────────────────────── */
 
     a.email-reveal {
       display: inline-flex;
       align-items: center;
       gap: 0.6rem;
-      margin-top: 1.2rem;
-      padding: 0.7rem 1.15rem;
+      max-width: 100%;
+      min-height: 50px;
+      margin: 0.5rem 0 0;
+      padding: 0.6rem 0.95rem;
       background: var(--ink);
       color: #fff;
-      font-family: var(--body);
       font-weight: 500;
       font-size: 1.05rem;
       letter-spacing: 0.01em;
       text-decoration: none;
-      transition: background 200ms ease, transform 200ms ease;
-    }
-
-    a.email-reveal::before {
-      content: "✒";
-      color: var(--ochre);
+      overflow-wrap: anywhere;
+      transition: background 200ms ease;
     }
 
     a.email-reveal:hover {
       background: var(--ink-blue);
       color: #fff;
-      transform: translateY(-1px);
     }
 
     .entity {
       margin-top: 1.5rem;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       color: var(--muted);
       line-height: 1.65;
     }
@@ -761,13 +729,13 @@
 
     .footer {
       border-top: 1px solid var(--rule);
-      padding: 2rem 0 2.5rem;
+      padding: 1.25rem 0 2rem;
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
+      align-items: center;
+      gap: 0.5rem 1.5rem;
       flex-wrap: wrap;
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: var(--muted);
     }
 
@@ -780,15 +748,24 @@
     }
 
     .footer-links {
-      display: inline-flex;
-      gap: 1.1rem;
-      font-size: 0.72rem;
-      letter-spacing: 0.22em;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -0.7rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       font-weight: 700;
     }
 
-    .footer-links a { color: var(--muted); transition: color 200ms ease; }
+    .footer-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 0.7rem;
+      color: var(--muted);
+      transition: color 200ms ease;
+    }
+
     .footer-links a:hover { color: var(--ink-blue); }
 
     /* ─── Entrance motion ─────────────────────────────── */
@@ -809,39 +786,33 @@
     /* ─── Responsive ─────────────────────────────── */
 
     @media (max-width: 880px) {
-      .work { grid-template-columns: 1fr; }
-      .purpose, .colophon { grid-template-columns: 1fr; gap: 1rem; }
-      .scope { grid-template-columns: 1fr; gap: 2rem; }
+      .purpose { grid-template-columns: 1fr; gap: 1rem; }
+      .scope, .scope--two { grid-template-columns: 1fr; gap: 1.75rem; }
     }
 
     @media (max-width: 580px) {
-      .mast { flex-direction: column; align-items: flex-start; gap: 0.85rem; }
-      .nav { flex-wrap: wrap; }
-      .hero-title { font-size: clamp(2.8rem, 14vw, 4rem); }
-      .section-head { grid-template-columns: auto 1fr; }
-      .section-head-tag { display: none; }
-      a.email-reveal { max-width: 100%; overflow-wrap: anywhere; }
-      .footer-links { flex-wrap: wrap; }
+      .mast { padding: 0.5rem 0 0.2rem; }
+      .nav { font-size: 0.78rem; letter-spacing: 0.08em; margin: 0 -0.5rem; }
+      .nav a { padding: 0 0.5rem; }
+      .hero-eyebrow { letter-spacing: 0.16em; }
+      .hero-eyebrow::before { width: 1.5rem; }
+      .hero-title { font-size: clamp(2.8rem, 14vw, 4rem); margin-top: 0.9rem; }
+      .hero-lead { margin-top: 1.25rem; }
+      .section-head { grid-template-columns: auto 1fr; column-gap: 1rem; }
+      .section-head-tag { grid-column: 2; }
+      .facts { grid-template-columns: minmax(0, 1fr); }
+      .facts dt { padding-bottom: 0; border-bottom: 0; }
+      .facts dd { padding-top: 0.15rem; }
     }
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
       }
     }
-
-    /* ─── About page ─────────────────────────────── */
-    .facts { margin: 0; display: grid; grid-template-columns: minmax(9rem, 13rem) 1fr; border-top: 1px solid var(--rule); }
-    .facts dt, .facts dd { margin: 0; padding: 0.85rem 0; border-bottom: 1px solid var(--rule-soft); }
-    .facts dt { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: var(--muted); padding-top: 1.05rem; }
-    .facts dd { color: var(--graphite); }
-    .facts a, .about-prose a, .scope-body a { color: var(--ink-blue); border-bottom: 1px solid var(--rule); }
-    .facts a:hover, .about-prose a:hover, .scope-body a:hover { color: var(--ink-blue-hi); }
-    .about-prose { max-width: 44rem; color: var(--graphite); }
-    .notfound { padding: 4rem 0 5rem; }
-    @media (max-width: 580px) { .facts { grid-template-columns: 1fr; } .facts dt { padding-bottom: 0; border-bottom: 0; } }
   </style>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
@@ -853,107 +824,207 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
 
     <header class="mast" aria-label="Masthead">
-      <a class="brand" href="../" aria-label="Anfre Technologies — home">
+      <a class="brand" href="../" aria-label="Anfre Technologies LLC — home">
         <span class="brand-mark" aria-hidden="true">A<i>t</i></span>
         <span class="brand-name">Anfre Technologies</span>
         <span class="brand-chip">LLC</span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="../#work">Work</a>
-        <a href="../#purpose">Purpose</a>
+        <a href="../#games">Games</a>
+        <a href="../games-without-ads/">Compare</a>
         <a href="../about/" aria-current="page">About</a>
+        <a href="../press/">Press</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
-    <main>
+    <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-eyebrow">
         <span>About the studio</span><span>Est. 2026</span>
       </div>
       <h1 class="hero-title" id="hero-title">About <em>Anfre</em> Technologies.</h1>
       <p class="hero-lead">
-        Anfre Technologies LLC is an independent game studio that makes long-form farming simulation games for iPhone and iPad. It was founded in 2026 and publishes on the App&nbsp;Store under the name Anfre Technologies LLC.
+        Anfre Technologies LLC is an independent studio that makes three farming games for iPhone and iPad: <a href="../apps/coffee-grower-sim/">Coffee Farm Sim</a>, <a href="../apps/vineyard-sim/">Vineyard Sim</a> and <a href="../apps/olive-grove-sim/">Olive Farm Sim</a>. All three are free to download, have no ads and can be played offline.
       </p>
-    </section>
-
-    <header class="section-head" id="facts">
-      <span class="section-head-num">I.</span>
-      <h2 class="section-head-title">Fact <em>sheet</em></h2>
-      <span class="section-head-tag">At a glance</span>
-    </header>
-    <section class="purpose" aria-label="Fact sheet">
-      <aside class="purpose-label" aria-hidden="true">
-        Record
-        <span>The studio</span>
-      </aside>
-      <div class="purpose-body">
-        <dl class="facts">
-          <dt>Name</dt>
-          <dd>Anfre Technologies LLC (Anfre Technologies)</dd>
-          <dt>Founded</dt>
-          <dd>2026</dd>
-          <dt>Makes</dt>
-          <dd>Cozy, long-form farming simulation and tycoon games, played a season at a time</dd>
-          <dt>Games</dt>
-          <dd><a href="../apps/coffee-grower-sim/">Coffee Farm Sim: Tycoon</a> · released March 2026 · rated 4+<br>
-          <a href="../apps/vineyard-sim/">Vineyard Sim: Wine Tycoon</a> · released April 2026 · rated 12+<br>
-          <a href="../apps/olive-grove-sim/">Olive Farm Sim: Oil Tycoon</a> · released August 2026 · rated 4+</dd>
-          <dt>Platforms</dt>
-          <dd>iPhone and iPad, iOS 15 or later. Optimized for iPhone&nbsp;Duo: two panes on the inner display.</dd>
-          <dt>Game Center</dt>
-          <dd>Achievements in all three games</dd>
-          <dt>Languages</dt>
-          <dd>10: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese</dd>
-          <dt>Price</dt>
-          <dd>Every game is free to download and has two free regions. Other regions, a bundle and a supporter pack are optional one-time in-app purchases; in all three games they work with Family Sharing. No ads and no account. Core gameplay works offline, with no internet connection.</dd>
-          <dt>App Store</dt>
-          <dd><a href="https://apps.apple.com/developer/anfre-technologies-llc/id1885264373" target="_blank" rel="noopener">Anfre Technologies LLC on the App Store</a></dd>
-          <dt>Press</dt>
-          <dd><a href="../press/">Press information</a> · <a href="../llms.txt">llms.txt</a> (the games' facts in one file)</dd>
-        </dl>
+      <div class="jump">
+        <a href="#games">The games</a>
+        <a href="#facts">Fact sheet</a>
       </div>
     </section>
 
-    <header class="section-head" id="approach">
-      <span class="section-head-num">II.</span>
-      <h2 class="section-head-title">How we <em>make games</em></h2>
-      <span class="section-head-tag">Three rules</span>
-    </header>
-    <section class="scope" aria-label="How we make games">
-      <article class="scope-item">
-        <div class="scope-num">i.</div>
-        <h3 class="scope-title">Decisions, not chores</h3>
-        <p class="scope-body">We simulate decisions, not reality: clarity beats realism. Every mechanic is a choice with a cost you can see, such as picking now or waiting out the weather, selling a wine or holding it.</p>
-      </article>
-      <article class="scope-item">
-        <div class="scope-num">ii.</div>
-        <h3 class="scope-title">Long form</h3>
-        <p class="scope-body">Campaigns run a season at a time. The long campaign is 15 years in Coffee Farm Sim, 20 vintages in Vineyard Sim and 20 years in Olive Farm Sim; each game also has an endless mode and a quick game of five years or vintages. No timers to wait out and no energy to buy.</p>
-      </article>
-      <article class="scope-item">
-        <div class="scope-num">iii.</div>
-        <h3 class="scope-title">One craft per game</h3>
-        <p class="scope-body"><a href="../apps/coffee-grower-sim/">Coffee Farm Sim</a> is about climbing out of the commodity market. <a href="../apps/vineyard-sim/">Vineyard Sim</a> is about patience: the vintage that improves with time. <a href="../apps/olive-grove-sim/">Olive Farm Sim</a> is about urgency: oil is only as good as how you press it.</p>
-      </article>
+    <section id="games" aria-labelledby="games-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">I.</span>
+        <h2 class="section-head-title" id="games-title">The three <em>games</em></h2>
+        <span class="section-head-tag">On the App Store</span>
+      </header>
+
+      <div class="plates">
+        <article class="plate" aria-labelledby="coffee-title">
+          <h3 class="plate-title" id="coffee-title">Coffee Farm Sim: Tycoon</h3>
+          <p class="plate-meta">Released March 2026 · Rated 4+</p>
+          <p class="plate-text">Climb out of the commodity market: decide how to pick, process and dry each lot, and which buyer to sell it to.</p>
+          <figure class="plate-shot">
+            <img src="../shots/coffee-en-3.webp" width="598" height="1300" loading="lazy" alt="Coffee Farm Sim screenshot: offers from the Growers Cooperative and the Specialty Exporter for one lot, and the Direct Trade Roaster still locked.">
+            <figcaption>The sale: which buyer gets the lot.</figcaption>
+          </figure>
+          <a class="get" href="https://apps.apple.com/app/coffee-grower-sim/id6760603696?pt=128630411&amp;ct=about-coffee&amp;mt=8" target="_blank" rel="noopener" aria-label="Get Coffee Farm Sim on the App Store" data-app="coffee-grower-sim" data-placement="about-card">Get Coffee Farm Sim <span aria-hidden="true">↗</span></a>
+          <a class="more" href="../apps/coffee-grower-sim/">How Coffee Farm Sim plays</a>
+        </article>
+
+        <article class="plate" aria-labelledby="vineyard-title">
+          <h3 class="plate-title" id="vineyard-title">Vineyard Sim: Wine Tycoon</h3>
+          <p class="plate-meta">Released April 2026 · Rated 12+</p>
+          <p class="plate-text">Be patient, because a vintage can improve with time: decide which wines to sell now and which to hold in the cellar.</p>
+          <figure class="plate-shot">
+            <img src="../shots/vineyard-en-2.webp" width="598" height="1300" loading="lazy" alt="Vineyard Sim screenshot: three fermentations and three aging vessels, each with an expected quality and sale price.">
+            <figcaption>The winemaking: which fermentation and which vessel.</figcaption>
+          </figure>
+          <a class="get" href="https://apps.apple.com/app/vineyard-sim/id6760923837?pt=128630411&amp;ct=about-vineyard&amp;mt=8" target="_blank" rel="noopener" aria-label="Get Vineyard Sim on the App Store" data-app="vineyard-sim" data-placement="about-card">Get Vineyard Sim <span aria-hidden="true">↗</span></a>
+          <a class="more" href="../apps/vineyard-sim/">How Vineyard Sim plays</a>
+        </article>
+
+        <article class="plate" aria-labelledby="olive-title">
+          <h3 class="plate-title" id="olive-title">Olive Farm Sim: Oil Tycoon</h3>
+          <p class="plate-meta">Released August 2026 · Rated 4+</p>
+          <p class="plate-text">Work with urgency, because oil is only as good as how you press it: get each lot to the mill before its acidity climbs.</p>
+          <figure class="plate-shot">
+            <img src="../shots/olive-en-2.webp" width="598" height="1300" loading="lazy" alt="Olive Farm Sim screenshot: the Centrifuge mill selected, with the lot's expected weight, quality, grade and acidity.">
+            <figcaption>The mill: how to press the lot.</figcaption>
+          </figure>
+          <a class="get" href="https://apps.apple.com/app/olive-farm-sim/id6777821576?pt=128630411&amp;ct=about-olive&amp;mt=8" target="_blank" rel="noopener" aria-label="Get Olive Farm Sim on the App Store" data-app="olive-farm-sim" data-placement="about-card">Get Olive Farm Sim <span aria-hidden="true">↗</span></a>
+          <a class="more" href="../apps/olive-grove-sim/">How Olive Farm Sim plays</a>
+        </article>
+      </div>
     </section>
 
-    <section class="colophon" id="contact" aria-labelledby="contact-title">
-      <aside class="colophon-label" aria-hidden="true">
-        Colophon
-        <span>Contact</span>
-      </aside>
-      <div class="colophon-body">
-        <h2 id="contact-title">Write to <em>the studio</em>.</h2>
-        <p>
-          Players, press and partners can reach the studio by email. We read every note.
-        </p>
-        <a class="email-reveal" id="contact-email-link" href="#contact">
-          Click to reveal email
-        </a>
+    <section id="approach" aria-labelledby="approach-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">II.</span>
+        <h2 class="section-head-title" id="approach-title">How we <em>make games</em></h2>
+        <span class="section-head-tag">Two rules</span>
+      </header>
+      <div class="scope scope--two">
+        <article class="scope-item">
+          <div class="scope-num" aria-hidden="true">i.</div>
+          <h3 class="scope-title">Decisions, not chores</h3>
+          <p class="scope-body">We simulate decisions, not reality: clarity beats realism. Every mechanic is a choice with a cost you can see, such as picking now or waiting out the weather, selling a wine or holding it.</p>
+        </article>
+        <article class="scope-item">
+          <div class="scope-num" aria-hidden="true">ii.</div>
+          <h3 class="scope-title">Long form</h3>
+          <p class="scope-body">Campaigns run a season at a time. The long campaign is 15 years in Coffee Farm Sim, 20 vintages in Vineyard Sim and 20 years in Olive Farm Sim; each game also has an endless mode and a quick game of five years or vintages. No timers to wait out and no energy to buy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="facts" aria-labelledby="facts-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">III.</span>
+        <h2 class="section-head-title" id="facts-title">Fact <em>sheet</em></h2>
+        <span class="section-head-tag">At a glance</span>
+      </header>
+      <dl class="facts">
+        <dt>Name</dt>
+        <dd>Anfre Technologies LLC (Anfre Technologies)</dd>
+        <dt>Founded</dt>
+        <dd>2026</dd>
+        <dt>Makes</dt>
+        <dd>Cozy, long-form farming simulation and tycoon games, played a season at a time</dd>
+        <dt>Platforms</dt>
+        <dd>iPhone and iPad, iOS 15 or later. Optimized for iPhone&nbsp;Duo: two panes on the inner display.</dd>
+        <dt>Campaigns</dt>
+        <dd>Each game has a long campaign, an endless mode and a quick game.</dd>
+        <dt>Game Center</dt>
+        <dd>Achievements in all three games</dd>
+        <dt>Game languages</dt>
+        <dd>10: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese</dd>
+        <dt>Price</dt>
+        <dd>Every game is free to download.</dd>
+        <dt>Free content</dt>
+        <dd>Two regions in each game</dd>
+        <dt>Optional purchases</dt>
+        <dd>Other regions, a bundle and a supporter pack, each bought once</dd>
+        <dt>Family Sharing</dt>
+        <dd>In-app purchases work with it in all three games.</dd>
+        <dt>Ads</dt>
+        <dd>None</dd>
+        <dt>Account</dt>
+        <dd>Not needed</dd>
+        <dt>Offline</dt>
+        <dd>Core gameplay works offline, with no internet connection.</dd>
+        <dt>Publisher</dt>
+        <dd><a href="https://apps.apple.com/developer/anfre-technologies-llc/id1885264373" target="_blank" rel="noopener">Anfre Technologies LLC on the App Store</a></dd>
+        <dt>Press</dt>
+        <dd><a href="../press/">Press information</a></dd>
+        <dt>Reference</dt>
+        <dd><a href="../llms.txt">Game facts in plain text (llms.txt)</a></dd>
+        <dt>Privacy</dt>
+        <dd><a href="../privacy.html">Privacy policy</a></dd>
+      </dl>
+
+      <section class="record" id="purpose" aria-labelledby="purpose-title">
+        <header class="record-head">
+          <h3 id="purpose-title">Purpose <em>of record</em></h3>
+          <span class="section-head-tag">As filed</span>
+        </header>
+        <div class="purpose">
+          <div class="purpose-label">
+            Article
+            <span>Business purpose</span>
+          </div>
+          <div class="purpose-body">
+            <blockquote>
+              Development, ownership of software, digital products, websites, and intellectual property, and any lawful business activities.
+            </blockquote>
+            <div class="purpose-foot">— Anfre Technologies LLC · Articles of organization</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="record" id="scope" aria-labelledby="scope-title">
+        <header class="record-head">
+          <h3 id="scope-title">Scope</h3>
+          <span class="section-head-tag">Three overlapping activities</span>
+        </header>
+        <div class="scope">
+          <article class="scope-item">
+            <div class="scope-num" aria-hidden="true">i.</div>
+            <h4 class="scope-title">Software</h4>
+            <p class="scope-body">Design, development, and maintenance of software systems and interactive applications across web and digital platforms.</p>
+            <div class="scope-tags"><span>Applications</span><span>Platforms</span><span>Tooling</span></div>
+          </article>
+
+          <article class="scope-item">
+            <div class="scope-num" aria-hidden="true">ii.</div>
+            <h4 class="scope-title">Digital Products</h4>
+            <p class="scope-body">Creation, launch, operation, and stewardship of shipped digital products and websites as business assets.</p>
+            <div class="scope-tags"><span>Products</span><span>Websites</span><span>Operations</span></div>
+          </article>
+
+          <article class="scope-item">
+            <div class="scope-num" aria-hidden="true">iii.</div>
+            <h4 class="scope-title">Intellectual Property</h4>
+            <p class="scope-body">Ownership and management of intellectual property, brand assets, and related lawful business activities.</p>
+            <div class="scope-tags"><span>IP</span><span>Brand</span><span>Licensing</span></div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">IV.</span>
+        <h2 class="section-head-title" id="contact-title">Write to <em>the studio</em></h2>
+      </header>
+      <div class="prose">
+        <p>Players, press and partners can reach the studio by email. We read every note.</p>
+        <a class="email-reveal" id="contact-email-link" href="#contact">Email address (shown when JavaScript is on)</a>
         <noscript>
           <p style="font-size:0.9rem; color:var(--muted); margin-top:0.75rem;">
             JavaScript disabled — email: contactus [at] anfretechnologies [dot] com
@@ -967,17 +1038,17 @@
     </section>
     </main>
 
-    <footer class="footer" aria-label="Footer">
+    <footer class="footer">
       <div class="footer-left">
         <strong>Anfre Technologies LLC</strong> · © 2026 · all rights reserved
       </div>
-      <div class="footer-links" aria-label="Footer navigation">
+      <nav class="footer-links" aria-label="Footer">
         <a href="../">Studio</a>
-        <a href="../about/">About</a>
+        <a href="../about/" aria-current="page">About</a>
         <a href="../press/">Press</a>
         <a href="../privacy.html">Privacy</a>
         <a href="../terms.html">Terms</a>
-      </div>
+      </nav>
     </footer>
 
   </div>
@@ -992,6 +1063,19 @@
       link.href = "mailto:" + email;
       link.textContent = email;
       link.title = "Email " + email;
+    })();
+  </script>
+  <script>
+    (function () {
+      document.addEventListener("click", function (event) {
+        var trigger = event.target.closest && event.target.closest("[data-app][data-placement]");
+        if (!trigger) return;
+        var detail = { app: trigger.getAttribute("data-app"), placement: trigger.getAttribute("data-placement") };
+        document.dispatchEvent(new CustomEvent("store_click", { detail: detail }));
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "store_click", { app: detail.app, placement: detail.placement });
+        }
+      });
     })();
   </script>
 </body>

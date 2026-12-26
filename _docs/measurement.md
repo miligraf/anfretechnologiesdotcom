@@ -6,8 +6,9 @@ for what could be added later.
 
 ## Where it lives
 
-Each page (`index.html` at the site root, `/press/index.html`, and each
-`apps/<app>/index*.html`, including localized variants) ends with an inline
+Each page (`index.html` at the site root, `/about/index.html`, `/press/index.html`,
+`/games-without-ads/index*.html` and each `apps/<app>/index*.html`, including
+localized variants) ends with an inline
 script that adds one document-level click listener:
 
 ```js
@@ -16,8 +17,8 @@ document.addEventListener("click", function (event) {
   if (!trigger) return;
   var detail = { app: trigger.getAttribute("data-app"), placement: trigger.getAttribute("data-placement") };
   document.dispatchEvent(new CustomEvent("store_click", { detail: detail }));
-  if (window.dataLayer && typeof window.dataLayer.push === "function") {
-    window.dataLayer.push({ event: "store_click", app: detail.app, placement: detail.placement });
+  if (typeof window.gtag === "function") {
+    window.gtag("event", "store_click", { app: detail.app, placement: detail.placement });
   }
 });
 ```
@@ -65,6 +66,12 @@ them:
   values in use: `home-card`, `app-hero`, `press-card` and `compare-table`. The three App Store
   CTAs on `/press/` use `press-card`; the three on `/games-without-ads/` (ten languages, since
   2026-12-13) use `compare-table`, with `ct=compare-<game>` and `ct=compare-<game>-<loc>`.
+  Since 2026-12-26 the English `/games-without-ads/` page also has `game-choice` (the cards above
+  the table) and `closing-choice` (the last block); those six links carry the same
+  `ct=compare-<game>` as the table. `/about/` has `about-card` with its own `ct=about-<game>`.
+  The game pages have, besides `app-hero`: `app-gameplay` (after the gameplay section),
+  `app-regions` (after the regions) and `app-closing` (the block after the FAQ). All four
+  carry the page's one `ct=app-<game>-hero`, so only `placement` in GA4 tells them apart.
 
 ## Google Analytics (GA4) forwarding
 

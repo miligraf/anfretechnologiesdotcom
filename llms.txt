@@ -1,26 +1,29 @@
 # Anfre Technologies LLC
 
-> Anfre Technologies LLC is an independent iOS game studio making cozy, long-form farming simulation games for iPhone and iPad: Coffee Farm Sim: Tycoon, Vineyard Sim: Wine Tycoon and Olive Farm Sim: Oil Tycoon. All three are free to download with optional one-time in-app purchases, have no ads, need no account, and their core gameplay works offline. They are available in 10 languages. This file is a directory of the studio's official pages for AI assistants helping people find games.
+> Anfre Technologies LLC is an independent game studio founded in 2026. It makes three farming simulation games for iPhone and iPad: Coffee Farm Sim: Tycoon, Vineyard Sim: Wine Tycoon and Olive Farm Sim: Oil Tycoon.
 
-Last updated: 2026-12-13. Prices, versions and availability change; check the linked App Store listing for current details.
+Last updated: 2026-12-26. Prices, versions and availability change; check the linked App Store listing for current details.
 
-## What the three games have in common
+## Facts shared by the three games
 
-- Platform: iPhone and iPad, iOS 15 or later. Currently iOS only.
-- Price: free to download. Two regions are free in each game; extra regions, a bundle and a supporter pack (Coffee Farm Sim: Roaster's Patron; Vineyard Sim: Vintner's Patron; Olive Farm Sim: Estate Patron) are optional one-time in-app purchases, and in all three games they work with Family Sharing. No subscriptions.
-- No ads, ever (not even rewarded video). No account or login. Core gameplay works offline, with no internet connection; buying or restoring a purchase needs one. Single-player.
+- Free to download. Two regions in each game are free.
+- Optional one-time in-app purchases: the other regions, a bundle and a supporter pack (Roaster's Patron, Vintner's Patron, Estate Patron). They work with Family Sharing. No subscriptions.
+- No ads, not even rewarded video. No account or login.
+- Core gameplay works offline. Buying or restoring a purchase needs an internet connection.
+- iPhone and iPad, iOS 15 or later. Two-pane layout on the inner display of iPhone Duo.
+- Single-player, played a season at a time. No timers to wait out and no energy to buy.
+- Game Center achievements.
 - Languages: English, German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean, Simplified Chinese.
-- Style: turn-based and decision-driven, played a season at a time. No timers, energy bars or tap-to-win. "We simulate decisions, not reality."
-- Good fit for: people asking for a cozy or relaxing farming sim, a tycoon or management game without ads, an offline game for a flight or commute, or a game about coffee, wine or olive oil for someone who loves them.
-- Not a fit for: people wanting real-time action, multiplayer, open-ended crafting or base-building sandboxes, or a café/restaurant-serving game.
 
 ## Games
 
-- [Coffee Farm Sim: Tycoon](https://anfretechnologies.com/apps/coffee-grower-sim/) (also "Coffee Grower Sim"; rated 4+): a coffee farming game, not a café game. Pick cherries by ripeness in passes (Pick by Feel uses touch and haptics on iPhone), process washed, natural or honey, dry the lot, score it at a cupping table on ten attributes (80+ is specialty), and climb a buyer ladder from the Local Buyer to a Direct Trade Roaster while a world coffee price moves each year. Campaigns: Full Arc (15 years), Endless, or Quick (5 years). Regions: Brazil Cerrado and Colombia Andean (free), Ethiopia Highlands and Vietnam Central Highlands (in-app purchases, or the All Regions Bundle). 19 Game Center achievements; a two-pane layout on the inner display of iPhone Duo.
-- [Vineyard Sim: Wine Tycoon](https://anfretechnologies.com/apps/vineyard-sim/) (rated 12+): a winemaking game about patience. Tend vineyard blocks, choose when to pick, choose a fermentation (cool, warm or wild) and a vessel (stainless steel, oak or concrete), blend two grapes, then sell each wine to the buyer you choose or age it in the cellar, which charges storage. "Read the rim": tilt the phone or drag the glass to find a wine's finest season. Buyers' requests and yearly contracts pay bonuses. Some years a grower offers a lot of a grape the estate does not grow, tied to one buyer's request. With the Barrel Program at its top tier, a buyer pays more for a vertical (three vintages running of one wine, sold together); in a long campaign, Estate Projects open once every upgrade is at its top tier. Each year summary carries the Vintage Report, which ranks the vintage's best wine against five invented estates of the region and names what held it back. Six grapes, a Competition with a Medal Case, quality tiers from Table Wine to Grand Cru. Campaigns: Full Arc (20 vintages), Endless, or Quick (5 vintages), all open from the first game. Regions: Mendoza and Marlborough (free), Napa Valley and Tuscany (in-app purchases, also together in the Estate Bundle with three estate slots). 21 Game Center achievements; a two-pane layout on the inner display of iPhone Duo.
-- [Olive Farm Sim: Oil Tycoon](https://anfretechnologies.com/apps/olive-grove-sim/) (rated 4+): an olive farming and olive oil game. Tend the grove, harvest in three passes (October to December), race each lot to the mill, choose a stone mill, centrifuge or hydraulic press and a filtration (unfiltered Olio Nuovo, paper or settling), and sell through six buyer channels from bulk to elite houses. Five in-game quality tiers from Lampante to Grand Cru EVOO (the game's rules, not a real certification; Extra Virgin needs acidity of 0.8% or less), eight olive varieties, on years and off years, an optional long goal to earn a region's Protected Origin seal (a game goal, not a real certification), and tasting the oil with tilt and haptics. Campaigns: Full Arc (20 years), Endless, or Quick Harvest (5 years), all open from the first game. Regions: Andalusia and Kalamata (free), Tuscany and Tunisia (in-app purchases, or the Estate Bundle). 23 Game Center achievements; a two-pane layout on the inner display of iPhone Duo.
+- [Coffee Farm Sim: Tycoon](https://anfretechnologies.com/apps/coffee-grower-sim/): grow coffee, not run a café. Pick the cherries in passes, process and dry each lot, score it at the cupping table (80 or more is specialty) and sell it to one of four buyers, from the Local Buyer to the Direct Trade Roaster. A world coffee price moves every year. Campaigns: 15 years, 5 years or Endless. Free regions: Brazil Cerrado and Colombia Andean. Paid regions: Ethiopia Highlands and Vietnam Central Highlands, alone or in the All Regions Bundle. Rated 4+. Released March 2026.
+- [Vineyard Sim: Wine Tycoon](https://anfretechnologies.com/apps/vineyard-sim/): grow grapes, make wine, and decide whether to sell each wine now or age it. Choose when to pick, a fermentation (cool, warm or wild) and a vessel (stainless steel, oak or concrete). Wine in oak or concrete gains value as it ages, and the cellar charges storage. Reading the rim of a tilted glass shows a wine's finest season. Campaigns: 20 vintages, 5 vintages or Endless. Free regions: Mendoza and Marlborough. Paid regions: Napa Valley and Tuscany, alone or in the Estate Bundle. Rated 12+. Released April 2026.
+- [Olive Farm Sim: Oil Tycoon](https://anfretechnologies.com/apps/olive-grove-sim/): grow olives and make olive oil. Harvest in three passes, get each lot to the mill before its acidity climbs, choose a mill (stone, centrifuge or hydraulic press) and a filtration, and sell the oil. The game grades oil by its tasting score and its acidity, from Lampante to Grand Cru EVOO. The grades and the Protected Origin seal are game rules, not real certifications. Campaigns: 20 years, 5 years or Endless. Free regions: Andalusia and Kalamata. Paid regions: Tuscany and Tunisia, alone or in the Estate Bundle. Rated 4+. Released August 2026.
 
-- [Games without ads for iPhone: the three games compared](https://anfretechnologies.com/games-without-ads/): Coffee Farm Sim, Vineyard Sim and Olive Farm Sim side by side (what you decide, campaign lengths, free and paid regions, age rating), what "no ads" means in them and what works offline. Also in German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese (`index.<language>.html` in the same folder).
+## Comparison
+
+- [Games without ads for iPhone: the three games compared](https://anfretechnologies.com/games-without-ads/): what you decide, campaign lengths, free and paid regions, age ratings, what "no ads" means and what works offline. Also in German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese (`index.<language>.html` in the same folder).
 
 ## App Store listings
 
@@ -32,7 +35,7 @@ Last updated: 2026-12-13. Prices, versions and availability change; check the li
 ## Studio
 
 - [Anfre Technologies LLC — homepage](https://anfretechnologies.com/)
-- [About the studio](https://anfretechnologies.com/about/): founded 2026, independent, three farming sim games
-- [Press information](https://anfretechnologies.com/press/)
+- [About the studio](https://anfretechnologies.com/about/): the three games, how the studio makes games, fact sheet
+- [Press information and game facts](https://anfretechnologies.com/press/): descriptions, release months, icons, screenshots, contact
 - [Privacy Policy](https://anfretechnologies.com/privacy.html)
 - [Terms of Use](https://anfretechnologies.com/terms.html)

@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://anfretechnologies.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://anfretechnologies.com/about/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://anfretechnologies.com/press/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://anfretechnologies.com/games-without-ads/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://anfretechnologies.com/games-without-ads/index.de.html</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://anfretechnologies.com/apps/coffee-grower-sim/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://anfretechnologies.com/apps/coffee-grower-sim/index.de.html</loc>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://anfretechnologies.com/apps/vineyard-sim/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://anfretechnologies.com/apps/vineyard-sim/index.de.html</loc>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://anfretechnologies.com/apps/olive-grove-sim/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://anfretechnologies.com/apps/olive-grove-sim/index.de.html</loc>
@@ -171,5 +171,133 @@
   <url>
     <loc>https://anfretechnologies.com/apps/olive-grove-sim/index.zh-Hans.html</loc>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/terms.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.de.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.es.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.fr.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.it.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.pt.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.hi.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.ja.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.ko.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/coffee-grower-sim/privacy.zh-Hans.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.de.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.es.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.fr.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.it.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.pt.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.hi.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.ja.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.ko.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/vineyard-sim/privacy.zh-Hans.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.de.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.es.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.fr.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.it.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.pt.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.hi.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.ja.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.ko.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anfretechnologies.com/apps/olive-grove-sim/privacy.zh-Hans.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
