@@ -4,9 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Olive Farm Sim | Anfre Technologies LLC</title>
-  <meta name="description" content="Privacy policy for Olive Farm Sim: Oil Tycoon by Anfre Technologies LLC.">
+  <meta name="description" content="Privacy policy for Olive Farm Sim, a game for iPhone and iPad by Anfre Technologies LLC: what the game stores on your device and which services it uses.">
   <meta name="theme-color" content="#EDE7D6">
   <link rel="canonical" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.html">
+  <link rel="alternate" hreflang="de" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.de.html">
+  <link rel="alternate" hreflang="es" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.es.html">
+  <link rel="alternate" hreflang="fr" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.fr.html">
+  <link rel="alternate" hreflang="it" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.it.html">
+  <link rel="alternate" hreflang="pt" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.pt.html">
+  <link rel="alternate" hreflang="hi" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.hi.html">
+  <link rel="alternate" hreflang="ja" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.ja.html">
+  <link rel="alternate" hreflang="ko" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.zh-Hans.html">
+  <link rel="alternate" hreflang="x-default" href="https://anfretechnologies.com/apps/olive-grove-sim/privacy.html">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="robots" content="index,follow">
@@ -49,6 +60,25 @@
     a:hover { border-bottom-color: var(--terracotta); }
 
     .wrap { width: min(var(--max), calc(100% - 2rem)); margin: 0 auto; }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: 0;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.5rem 1.1rem;
+      background: var(--grove);
+      color: var(--stone-hi);
+      border: none;
+      font-weight: 600;
+      transform: translateY(-120%);
+    }
+
+    .skip:focus { transform: translateY(0.5rem); }
+    main:focus { outline: none; }
 
     .mast {
       display: flex;
@@ -110,6 +140,8 @@
 </head>
 <body>
 
+  <a class="skip" href="#main">Skip to content</a>
+
   <div class="wrap">
 
     <header class="mast">
@@ -117,12 +149,14 @@
       <a class="back" href="./">← Olive Farm Sim</a>
     </header>
 
+    <main id="main" tabindex="-1">
+
     <header class="doc-head">
       <span class="doc-eyebrow">Policy · Document 01</span>
       <h1 class="doc-title">Privacy Policy</h1>
       <p class="doc-sub">How Olive Farm Sim handles your information.</p>
       <div class="doc-meta">
-        <span>Last updated · Dec 2, 2026</span>
+        <span>Last updated · Dec 26, 2026</span>
         <span>Plain language</span>
       </div>
       <nav class="lang-row" aria-label="This policy in other languages">
@@ -156,7 +190,7 @@
           <p>The app does not require an account, login, or registration to play. It does not collect your name, email address, or other personally identifiable information.</p>
           <p>Third-party services integrated into the app may collect limited, pseudonymous data as described below.</p>
           <ul>
-            <li><strong>In-App Purchases (RevenueCat) —</strong> the app uses RevenueCat to manage optional in-app purchases. RevenueCat may process anonymous device identifiers and purchase transaction data to deliver and restore purchases. No personal information is shared. See the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</li>
+            <li><strong>In-App Purchases (RevenueCat) —</strong> the app uses RevenueCat to manage optional in-app purchases. Apple processes the payment. RevenueCat may process anonymous device identifiers and purchase transaction data to deliver and restore purchases. No personal information is shared. See the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</li>
             <li><strong>Analytics (Firebase / Google Analytics) —</strong> the app records anonymous, app-instance-scoped usage events (such as starting a game or completing a harvest) and aggregate properties to understand how the game is played. This data is pseudonymous — it is not tied to a login or your real identity — and Google may derive an approximate location from your IP address. See <a href="https://firebase.google.com/support/privacy">Firebase Privacy &amp; Security</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
             <li><strong>Crash diagnostics (Firebase Crashlytics) —</strong> when the app crashes, it sends crash logs, device and diagnostic information, and an install identifier to Google. This helps us fix bugs and is not used to identify you. See <a href="https://firebase.google.com/support/privacy">Firebase Privacy &amp; Security</a>.</li>
           </ul>
@@ -200,7 +234,7 @@
         <span class="doc-num">vii.</span>
         <div>
           <h2>Children's privacy</h2>
-          <p>The app does not knowingly collect personally identifiable information — such as a name or email address — from anyone, including children under 13. The analytics identifiers described above are pseudonymous and are not used to identify individuals. The app contains no ads and is suitable for all ages.</p>
+          <p>The app does not knowingly collect personally identifiable information — such as a name or email address — from anyone, including children under 13. The analytics identifiers described above are pseudonymous and are not used to identify individuals. The app contains no ads and is rated 4+ on the App Store.</p>
         </div>
       </section>
 
@@ -210,8 +244,9 @@
           <h2>Third-party services</h2>
           <p>Olive Farm Sim integrates the following third-party services:</p>
           <ul>
+            <li><strong>Apple —</strong> processes in-app purchases. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a>.</li>
             <li><strong>RevenueCat —</strong> in-app purchase management. <a href="https://www.revenuecat.com/privacy/">Privacy policy</a>.</li>
-            <li><strong>Firebase Analytics (Google) —</strong> anonymous usage analytics. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
+            <li><strong>Firebase / Google Analytics —</strong> anonymous usage analytics. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> crash reporting. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Game Center (Apple) —</strong> achievements, if you are signed in. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a>.</li>
             <li><strong>Firebase Remote Config (Google) —</strong> game settings. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
@@ -234,7 +269,7 @@
           <h2>Contact</h2>
           <p>Questions about this Privacy Policy can be sent to:</p>
           <div class="contact-block">
-            <a class="email-reveal" id="privacy-email-link" href="#" aria-label="Email Anfre Technologies LLC about privacy">Click to reveal email</a>
+            <a class="email-reveal" id="privacy-email-link" href="#" aria-label="Email Anfre Technologies LLC about privacy">Email address (shown when JavaScript is on)</a>
             <noscript>
               <p style="font-size:0.9rem; color:var(--muted); margin-top:0.6rem;">JavaScript disabled — email: contactus [at] anfretechnologies [dot] com</p>
             </noscript>
@@ -245,13 +280,15 @@
 
     <div class="ornament" aria-hidden="true">· · ·</div>
 
+    </main>
+
     <footer class="footer" aria-label="Footer">
       <div><strong>Anfre Technologies LLC</strong> · © 2026 · all rights reserved</div>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="Footer">
         <a href="../../index.html">Studio</a>
         <a href="./">Olive Farm Sim</a>
         <a href="../../terms.html">Terms</a>
-      </div>
+      </nav>
     </footer>
 
   </div>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy | Anfre Technologies LLC</title>
-  <meta name="description" content="Privacy Policy for Anfre Technologies LLC and anfretechnologies.com.">
+  <meta name="description" content="Privacy policy for anfretechnologies.com, the website of Anfre Technologies LLC: what information the site may collect and how it is used.">
   <meta name="theme-color" content="#F3EDE0">
   <link rel="canonical" href="https://anfretechnologies.com/privacy.html">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -63,6 +63,23 @@
 
     .wrap { width: min(680px, calc(100% - 2rem)); margin: 0 auto; }
     .wrap-wide { width: min(1200px, calc(100% - 2rem)); margin: 0 auto; }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -6rem;
+      z-index: 10;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 1rem;
+      background: var(--ink);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .skip:focus { top: 0.5rem; }
+    main:focus { outline: none; }
 
     /* ─── Masthead ─────────────────────────────── */
 
@@ -395,6 +412,8 @@
 </head>
 <body>
 
+  <a class="skip" href="#main">Skip to content</a>
+
   <div class="wrap-wide">
     <header class="mast" aria-label="Masthead">
       <a class="brand" href="index.html" aria-label="Anfre Technologies LLC home">
@@ -410,7 +429,7 @@
     </header>
   </div>
 
-  <main class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
 
     <header class="doc-head">
       <div class="doc-eyebrow">Policy · Document 01</div>
@@ -419,7 +438,7 @@
         How Anfre Technologies LLC may collect, use, and protect information when you visit <strong>anfretechnologies.com</strong> and related pages.
       </p>
       <div class="doc-meta">
-        <span>Last Updated · Dec 2, 2026</span>
+        <span>Last Updated · Dec 26, 2026</span>
         <span>Website Policy</span>
       </div>
     </header>
@@ -429,7 +448,12 @@
         <span class="doc-num">i.</span>
         <div>
           <h2>Scope</h2>
-          <p>This policy applies to the public website for Anfre Technologies LLC, including the homepage and related informational pages hosted at anfretechnologies.com.</p>
+          <p>This policy applies to the public website for Anfre Technologies LLC, including the homepage and related informational pages hosted at anfretechnologies.com. Each game has its own privacy policy:</p>
+          <ul>
+            <li><a href="apps/vineyard-sim/privacy.html">Vineyard Sim privacy policy</a></li>
+            <li><a href="apps/olive-grove-sim/privacy.html">Olive Farm Sim privacy policy</a></li>
+            <li><a href="apps/coffee-grower-sim/privacy.html">Coffee Farm Sim privacy policy</a></li>
+          </ul>
         </div>
       </section>
 
@@ -442,6 +466,7 @@
             <li>Information you provide directly if you contact us by email.</li>
             <li>Basic technical or usage information automatically logged by hosting providers (such as IP address, browser type, or request details).</li>
             <li>Any information contained in messages you send to us.</li>
+            <li>Website activity measured by Google Analytics, including page views and clicks on App Store links.</li>
           </ul>
         </div>
       </section>
@@ -522,7 +547,7 @@
           <h2>Contact</h2>
           <p>Questions about this Privacy Policy can be sent to our contact email:</p>
           <a class="email-reveal" id="privacy-email-link" href="#" aria-label="Email Anfre Technologies LLC about privacy">
-            Click to reveal email
+            Email address (shown when JavaScript is on)
           </a>
           <noscript>
             <p style="font-size:0.9rem; color:var(--muted); margin-top:0.75rem;">
@@ -542,10 +567,10 @@
       <div class="footer-left">
         <strong>Anfre Technologies LLC</strong> · © 2026 · all rights reserved
       </div>
-      <div class="footer-links" aria-label="Footer navigation">
+      <nav class="footer-links" aria-label="Footer">
         <a href="index.html">Studio</a>
         <a href="terms.html">Terms</a>
-      </div>
+      </nav>
     </footer>
   </div>
 

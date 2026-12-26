@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terms of Use | Anfre Technologies LLC</title>
-  <meta name="description" content="Terms of Use for anfretechnologies.com operated by Anfre Technologies LLC.">
+  <meta name="description" content="Terms of use for anfretechnologies.com, the website of Anfre Technologies LLC: permitted use, intellectual property, warranties and liability.">
   <meta name="theme-color" content="#F3EDE0">
   <link rel="canonical" href="https://anfretechnologies.com/terms.html">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -63,6 +63,23 @@
 
     .wrap { width: min(680px, calc(100% - 2rem)); margin: 0 auto; }
     .wrap-wide { width: min(1200px, calc(100% - 2rem)); margin: 0 auto; }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -6rem;
+      z-index: 10;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 1rem;
+      background: var(--ink);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .skip:focus { top: 0.5rem; }
+    main:focus { outline: none; }
 
     .mast {
       display: flex;
@@ -391,6 +408,8 @@
 </head>
 <body>
 
+  <a class="skip" href="#main">Skip to content</a>
+
   <div class="wrap-wide">
     <header class="mast" aria-label="Masthead">
       <a class="brand" href="index.html" aria-label="Anfre Technologies LLC home">
@@ -406,7 +425,7 @@
     </header>
   </div>
 
-  <main class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
 
     <header class="doc-head">
       <div class="doc-eyebrow">Policy · Document 02</div>
@@ -513,7 +532,7 @@
           <h2>Contact</h2>
           <p>Questions regarding these Terms of Use may be sent to:</p>
           <a class="email-reveal" id="terms-email-link" href="#" aria-label="Email Anfre Technologies LLC about terms">
-            Click to reveal email
+            Email address (shown when JavaScript is on)
           </a>
           <noscript>
             <p style="font-size:0.9rem; color:var(--muted); margin-top:0.75rem;">
@@ -533,10 +552,10 @@
       <div class="footer-left">
         <strong>Anfre Technologies LLC</strong> · © 2026 · all rights reserved
       </div>
-      <div class="footer-links" aria-label="Footer navigation">
+      <nav class="footer-links" aria-label="Footer">
         <a href="index.html">Studio</a>
         <a href="privacy.html">Privacy</a>
-      </div>
+      </nav>
     </footer>
   </div>
 
