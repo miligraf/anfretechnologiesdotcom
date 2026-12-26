@@ -7,7 +7,10 @@ and the localized pages had four FAQ entries against the English seven.
 Checks per page: JSON-LD parses; FAQPage JSON-LD (if present) says exactly what the visible FAQ says; FAQ count;
 sideways scroll at 320 and 390 px with every <details> open (prints the elements that stick out); on a game page, the Smart App
 Banner tag carries the app id of the page's store links. Once per run: llms.txt's «Last updated» is not older than the newest
-English game page (its last commit, or today if uncommitted), the rule the portfolio's studio_site_health.py applies after the push.
+English game page (its last commit, or today if uncommitted), the rule the portfolio's studio_site_health.py applies after the push;
+and each game's llms.txt entry names the same «N Game Center achievements» as that game's English page (added 2026-12-26: a rewrite
+of llms.txt dropped the three counts and only the health check, which reads the live site, could see it; the count against the app's
+own catalogue stays in the health check).
 Translation sync (added 2026-12-11, translation_sync.py, state in _tools/translation_sync.json): for each game's index and privacy
 page, every translation is stamped against the English page's text; when the English text changes, each stamped translation FAILs
 («English changed since <loc> was synced on <date>», with the English segments that are new or changed) until it is stamped again.
@@ -92,9 +95,20 @@ print('translation sync')
 for level, line in translation_sync.check(ROOT, translation_sync.apps(ROOT) if sys.argv[1] == '--all' else [sys.argv[1]]):
     if level == 'FAIL': fail(line)
     else: print('  ' + (level + ' ' if level else '') + line)
-upd = re.search(r'Last updated: (\d{4}-\d{2}-\d{2})', (ROOT/'llms.txt').read_text())
+llms = (ROOT/'llms.txt').read_text()
+upd = re.search(r'Last updated: (\d{4}-\d{2}-\d{2})', llms)
 new, page = max((last_date(f), str(f.relative_to(ROOT))) for f in ROOT.glob('apps/*/index.html'))
 print('llms.txt')
 if not upd: fail('no «Last updated: YYYY-MM-DD» line')
 elif upd.group(1) < new: fail(f'«Last updated» {upd.group(1)} is older than {page} ({new}): re-check its facts and set the date in the same commit')
+ACH = r'(\d+) Game Center achievements'
+for f in sorted(ROOT.glob('apps/*/index.html')):   # every game, whatever the argument: llms.txt is one file for the whole site
+    slug = f.parent.name
+    on_page = sorted({int(n) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', f.read_text(), re.S) for n in re.findall(ACH, m)})
+    entry = re.search(r'^- \[[^\]]+\]\(https://anfretechnologies\.com/apps/' + re.escape(slug) + r'/\).*$', llms, re.M)
+    in_llms = sorted({int(n) for n in re.findall(ACH, entry.group(0))}) if entry else []
+    if not entry: fail(f'{slug}: no entry in llms.txt')
+    elif len(on_page) != 1: fail(f'{slug}: the English page\'s JSON-LD names {on_page or "no"} «N Game Center achievements»; it must name one count')
+    elif in_llms != on_page: fail(f'{slug}: llms.txt entry says {in_llms or "no"} «N Game Center achievements», the English page says {on_page[0]}')
+    else: print(f'  {slug}: {on_page[0]} Game Center achievements on the page and in llms.txt')
 print('FAILS:', fails); sys.exit(1 if fails else 0)
