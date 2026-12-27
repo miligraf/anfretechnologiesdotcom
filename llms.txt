@@ -2,7 +2,7 @@
 
 > Anfre Technologies LLC is an independent game studio founded in 2026. It makes three farming simulation games for iPhone and iPad: Coffee Farm Sim: Tycoon, Vineyard Sim: Wine Tycoon and Olive Farm Sim: Oil Tycoon.
 
-Last updated: 2026-12-26. Prices, versions and availability change; check the linked App Store listing for current details.
+Last updated: 2026-12-27. Prices, versions and availability change; check the linked App Store listing for current details.
 
 ## Facts shared by the three games
 
@@ -20,6 +20,20 @@ Last updated: 2026-12-26. Prices, versions and availability change; check the li
 - [Coffee Farm Sim: Tycoon](https://anfretechnologies.com/apps/coffee-grower-sim/): grow coffee, not run a café. Pick the cherries in passes, process and dry each lot, score it at the cupping table (80 or more is specialty) and sell it to one of four buyers, from the Local Buyer to the Direct Trade Roaster. A world coffee price moves every year. Campaigns: 15 years, 5 years or Endless. Free regions: Brazil Cerrado and Colombia Andean. Paid regions: Ethiopia Highlands and Vietnam Central Highlands, alone or in the All Regions Bundle. 19 Game Center achievements. Rated 4+. Released March 2026.
 - [Vineyard Sim: Wine Tycoon](https://anfretechnologies.com/apps/vineyard-sim/): grow grapes, make wine, and decide whether to sell each wine now or age it. Choose when to pick, a fermentation (cool, warm or wild) and a vessel (stainless steel, oak or concrete). Wine in oak or concrete gains value as it ages, and the cellar charges storage. Reading the rim of a tilted glass shows a wine's finest season. Campaigns: 20 vintages, 5 vintages or Endless. Free regions: Mendoza and Marlborough. Paid regions: Napa Valley and Tuscany, alone or in the Estate Bundle. 21 Game Center achievements. Rated 12+. Released April 2026.
 - [Olive Farm Sim: Oil Tycoon](https://anfretechnologies.com/apps/olive-grove-sim/): grow olives and make olive oil. Harvest in three passes, get each lot to the mill before its acidity climbs, choose a mill (stone, centrifuge or hydraulic press) and a filtration, and sell the oil. The game grades oil by its tasting score and its acidity, from Lampante to Grand Cru EVOO. The grades and the Protected Origin seal are game rules, not real certifications. Campaigns: 20 years, 5 years or Endless. Free regions: Andalusia and Kalamata. Paid regions: Tuscany and Tunisia, alone or in the Estate Bundle. 23 Game Center achievements. Rated 4+. Released August 2026.
+
+## Guides
+
+Each guide is also in German, Spanish, French, Italian, Portuguese, Hindi, Japanese, Korean and Simplified Chinese (`<page>.<language>.html` in the same folder).
+
+- [How to play Coffee Farm Sim](https://anfretechnologies.com/apps/coffee-grower-sim/guide.html): the first harvest, the growing year, the yearly plan, and common questions.
+- [Coffee Farm Sim: specialty coffee and better buyers](https://anfretechnologies.com/apps/coffee-grower-sim/specialty-coffee.html): the five grades, what each buyer asks for, variety and process pairings, drying and rain risk, with a worked example.
+- [Coffee Farm Sim glossary](https://anfretechnologies.com/apps/coffee-grower-sim/glossary.html): the coffee terms used in the game.
+- [How to play Vineyard Sim](https://anfretechnologies.com/apps/vineyard-sim/guide.html): the first year turn by turn, the four regions and their dangers, when grapes are ripe, fermentations and vessels, the first sale, what changes in year two.
+- [Vineyard Sim: when to sell wine and when to age it](https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.html): peak window of each grape, value after storage, oak against concrete, what each buyer pays for age, the finest season, verticals.
+- [Vineyard Sim glossary](https://anfretechnologies.com/apps/vineyard-sim/glossary.html): the wine words in the game, in real winemaking and in play.
+- [How to play Olive Farm Sim: the first year](https://anfretechnologies.com/apps/olive-grove-sim/guide.html): the four regions, the four numbers of the grove, what to do each season, the three harvest months, the first sale and planning year two.
+- [How oil grades and acidity work in Olive Farm Sim](https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.html): the five grades with their score and acidity limits, what waiting at the mill costs, every mill and filter pair, what each of the six buyers asks for, and the Protected Origin seal's rules.
+- [Olive oil glossary](https://anfretechnologies.com/apps/olive-grove-sim/glossary.html): 42 olive oil words, in the game and in real olive growing, with the eight olive varieties.
 
 ## Comparison
 

@@ -72,6 +72,15 @@ them:
   The game pages have, besides `app-hero`: `app-gameplay` (after the gameplay section),
   `app-regions` (after the regions) and `app-closing` (the block after the FAQ). All four
   carry the page's one `ct=app-<game>-hero`, so only `placement` in GA4 tells them apart.
+  Vineyard's guide pages (since 2026-12-27) have one button each, `guide-closing`, with `ct=guide-vineyard[-<loc>]`,
+  `ct=aging-vineyard[-<loc>]` (`sell-or-age`) and `ct=glossary-vineyard[-<loc>]`.
+  The guide pages of the games (since 2026-12-27) have one store link each, at the end:
+  `guide-closing`, with a `ct` of its own per page and language, for Olive `ct=guide-olive`,
+  `ct=oil-grades-olive` and `ct=glossary-olive`, then `-<loc>`. They carry the Smart App Banner too.
+
+- Guide pages of Coffee Farm Sim (2026-12-27, `guide*.html`, `specialty-coffee*.html`, `glossary*.html` in
+  `apps/coffee-grower-sim/`): one App Store button each, placements `guide-closing`, `specialty-coffee-closing` and
+  `glossary-closing`, with `ct=guide-coffee` (English) and `ct=guide-coffee-<loc>`. They carry the Smart App Banner tag too.
 
 ## Google Analytics (GA4) forwarding
 
