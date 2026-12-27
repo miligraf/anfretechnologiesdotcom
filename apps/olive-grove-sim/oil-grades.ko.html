@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olive Farm Sim: 오일 등급과 산도의 원리</title>
+  <meta name="description" content="Olive Farm Sim의 다섯 가지 오일 등급과 등급을 정하는 두 가지 검사, 착유와 여과 방식에 따른 차이, 원산지 보호 인장의 규칙을 설명합니다.">
+  <meta name="theme-color" content="#EDE7D6">
+  <meta name="apple-itunes-app" content="app-id=6777821576">
+  <link rel="canonical" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.ko.html">
+  <link rel="alternate" hreflang="en" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.html">
+  <link rel="alternate" hreflang="de" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.de.html">
+  <link rel="alternate" hreflang="es" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.es.html">
+  <link rel="alternate" hreflang="fr" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.fr.html">
+  <link rel="alternate" hreflang="it" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.it.html">
+  <link rel="alternate" hreflang="pt" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.pt.html">
+  <link rel="alternate" hreflang="hi" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.hi.html">
+  <link rel="alternate" hreflang="ja" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.ja.html">
+  <link rel="alternate" hreflang="ko" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.zh-Hans.html">
+  <link rel="alternate" hreflang="x-default" href="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.html">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:site_name" content="Anfre Technologies LLC">
+  <meta property="og:title" content="Olive Farm Sim: 오일 등급과 산도의 원리">
+  <meta property="og:description" content="Olive Farm Sim의 다섯 가지 오일 등급과 등급을 정하는 두 가지 검사, 착유와 여과 방식에 따른 차이, 원산지 보호 인장의 규칙을 설명합니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.ko.html">
+  <meta property="og:image" content="https://anfretechnologies.com/apps/olive-grove-sim/region_tuscany.webp">
+  <meta property="og:image:width" content="1344">
+  <meta property="og:image:height" content="896">
+  <meta property="og:image:alt" content="토스카나의 완만한 언덕에 자리한 석조 농가와 사이프러스나무, 그 주위를 둘러싼 은녹색 올리브밭.">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Olive Farm Sim: 오일 등급과 산도의 원리">
+  <meta name="twitter:description" content="Olive Farm Sim의 다섯 가지 오일 등급과 등급을 정하는 두 가지 검사, 착유와 여과 방식에 따른 차이, 원산지 보호 인장의 규칙을 설명합니다.">
+  <meta name="twitter:image" content="https://anfretechnologies.com/apps/olive-grove-sim/region_tuscany.webp">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "오일 등급과 산도의 원리",
+    "description": "Olive Farm Sim의 다섯 가지 오일 등급과 등급을 정하는 두 가지 검사, 착유와 여과 방식에 따른 차이, 원산지 보호 인장의 규칙을 설명합니다.",
+    "url": "https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.ko.html",
+    "mainEntityOfPage": "https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.ko.html",
+    "image": "https://anfretechnologies.com/apps/olive-grove-sim/region_tuscany.webp",
+    "inLanguage": "ko",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
+    "about": {
+      "@type": "VideoGame",
+      "name": "Olive Farm Sim: Oil Tycoon",
+      "url": "https://anfretechnologies.com/apps/olive-grove-sim/index.ko.html",
+      "sameAs": "https://apps.apple.com/app/olive-farm-sim/id6777821576"
+    },
+    "author": {
+      "@type": "Organization",
+      "@id": "https://anfretechnologies.com/#organization",
+      "name": "Anfre Technologies LLC",
+      "url": "https://anfretechnologies.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://anfretechnologies.com/#organization",
+      "name": "Anfre Technologies LLC",
+      "url": "https://anfretechnologies.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Anfre Technologies",
+        "item": "https://anfretechnologies.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Olive Farm Sim",
+        "item": "https://anfretechnologies.com/apps/olive-grove-sim/index.ko.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "오일 등급과 산도의 원리",
+        "item": "https://anfretechnologies.com/apps/olive-grove-sim/oil-grades.ko.html"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "오일이 90점인데 왜 버진밖에 안 되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "산도가 0.8%를 넘었기 때문입니다. 등급은 두 결과 중 낮은 쪽으로 정해지므로 점수가 높아도 만회할 수 없습니다. 다음에는 병해충을 줄이거나, 더 일찍 따거나, 더 작은 로트를 더 빠른 방식으로 착유해 보세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "여과하면 산도가 낮아지나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아니요. 여과는 품질 점수와 양을 바꿉니다. 산도는 착유가 끝났을 때 그대로입니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "어떤 착유 방식이 가장 좋나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "로트에 따라 다릅니다. 맷돌은 점수를 가장 많이 더해 주므로 작은 로트에 어울립니다. 큰 로트는 맷돌에서 너무 오래 기다려 그 점수를 잃고 산도까지 오를 수 있습니다. 큰 로트에는 원심분리가 더 안전합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "게임의 엑스트라 버진은 현실과 같은가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "산도 한도는 0.8% 이하로 같습니다. 실제 오일은 다른 실험실 검사와 전문 시음단의 평가도 통과해야 합니다. 게임에서는 품질 점수 80 이상이 그 모두를 대신합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "그랑 크뤼 EVOO는 실제로 있는 등급인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아니요. 게임의 최고 등급으로, 점수가 94 이상이고 산도가 0.8% 이하인 오일에 붙습니다. ‘그랑 크뤼’는 와인에서 온 말입니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "원산지 보호 인장을 잃을 수도 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 기준에 못 미친 해가 있으면 인장은 만료되지만 기록에는 남습니다. 2년 연속 통과하면 되찾습니다."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --stone: #EDE7D6;
+      --stone-hi: #F6F1E3;
+      --stone-lo: #E0D7BE;
+      --ink: #20261A;
+      --grove: #3E4B27;
+      --grove-hi: #55632F;
+      --grove-lo: #2C3619;
+      --leaf: #93A37B;
+      --terracotta: #94401F;
+      --oil: #B5952E;
+      --oil-lo: #66531C;
+      --muted: #535742;
+      --rule: rgba(62, 75, 39, 0.25);
+      --rule-soft: rgba(62, 75, 39, 0.10);
+      --rule-oil: rgba(181, 149, 46, 0.45);
+      --display: "Marcellus", "Palatino", "Book Antiqua", serif;
+      --body: "Source Sans 3", -apple-system, system-ui, sans-serif;
+      --max: 1180px;
+      color-scheme: light;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+    body {
+      min-height: 100vh;
+      font-family: var(--body);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 1.04rem;
+      background-color: var(--stone);
+      background-image:
+        radial-gradient(at 50% 0%, rgba(181, 149, 46, 0.10), transparent 55%),
+        radial-gradient(at 85% 90%, rgba(62, 75, 39, 0.10), transparent 55%),
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.24 0 0 0 0 0.29 0 0 0 0 0.15 0 0 0 0.05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+      background-attachment: fixed, fixed, fixed;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    a:focus-visible,
+    summary:focus-visible,
+    .plates:focus-visible {
+      outline: 2px solid var(--grove);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    ::selection { background: var(--grove); color: var(--stone-hi); }
+
+    .wrap { width: min(var(--max), calc(100% - 2rem)); margin: 0 auto; }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: 0;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.5rem 1.1rem;
+      background: var(--grove);
+      color: var(--stone-hi);
+      font-weight: 600;
+      transform: translateY(-110%);
+    }
+
+    .skip:focus { transform: none; }
+
+    /* ─── Masthead ─────────────────────────────── */
+
+    .mast {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0 1.5rem;
+      padding: 0.9rem 0 0.5rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brand {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0 0.65rem;
+      min-height: 44px;
+      color: var(--grove);
+    }
+
+    .brand-seal {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+    }
+
+    .brand-name {
+      font-family: var(--display);
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+    }
+
+    .mast-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 1.4rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .mast-nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 44px;
+    }
+
+    .mast-nav a:hover { color: var(--terracotta); }
+
+    @media (max-width: 760px) {
+      .mast-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0 0.4rem;
+        font-size: 0.92rem;
+        letter-spacing: 0.01em;
+        text-transform: none;
+      }
+    }
+
+    /* ─── Section heads ────────────────────────── */
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.1rem 1rem;
+      margin: clamp(2.6rem, 7vw, 4.2rem) 0 1.4rem;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 0.6rem;
+    }
+
+    .section-head-num {
+      font-family: var(--display);
+      color: var(--oil-lo);
+      font-size: 1rem;
+    }
+
+    .section-head-title {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(1.6rem, 3.4vw, 2.1rem);
+      line-height: 1.25;
+      margin: 0;
+      color: var(--grove-lo);
+    }
+
+    .section-head-tag {
+      margin-left: auto;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    @media (max-width: 620px) {
+      .section-head-tag { width: 100%; margin-left: 0; }
+    }
+
+    /* ─── Guides ───────────────────────────────── */
+
+    .guides { margin: clamp(2rem, 5vw, 3rem) 0 0; }
+    .guides h3 { font-family: var(--display); font-weight: 400; font-size: 1.4rem; line-height: 1.3; margin: 0 0 0.9rem; color: var(--grove-lo); }
+    .guides ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+    .guides a { display: block; height: 100%; border: 1px solid var(--rule); background: var(--stone-hi); padding: 1rem 1.2rem 1.1rem; transition: border-color 0.25s ease; }
+    .guides a:hover { border-color: var(--terracotta); }
+    .guides strong { display: block; font-family: var(--display); font-weight: 400; font-size: 1.2rem; line-height: 1.35; color: var(--grove); text-decoration: underline; text-decoration-color: var(--oil); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+    .guides span { display: block; margin-top: 0.3rem; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
+    /* ─── FAQ ──────────────────────────────────── */
+
+    .faq {
+      padding: 0;
+      display: grid;
+      max-width: 66ch;
+    }
+
+    .faq details { border-top: 1px solid var(--rule); }
+    .faq details:first-child { border-top: 0; margin-top: -1.1rem; }
+
+    .faq summary {
+      display: grid;
+      grid-template-columns: 1.4rem minmax(0, 1fr);
+      padding: 0.8rem 0;
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: 1.15rem;
+      line-height: 1.45;
+      color: var(--grove-lo);
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::before { content: "+"; color: var(--oil-lo); font-weight: 700; }
+    .faq details[open] summary::before { content: "–"; }
+
+    .faq p { margin: 0; padding: 0 0 1.1rem 1.4rem; color: var(--ink); font-size: 1.02rem; line-height: 1.6; }
+
+    .faq-sub {
+      margin: 1.8rem 0 0.7rem;
+      font-family: var(--body);
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: var(--terracotta);
+    }
+
+    /* ─── Closing ──────────────────────────────── */
+
+    .closing {
+      margin: clamp(2.8rem, 7vw, 4.4rem) 0 0;
+      padding: clamp(1.8rem, 5vw, 2.8rem) 1rem;
+      border-top: 1px solid var(--rule-oil);
+      border-bottom: 1px solid var(--rule-oil);
+      text-align: center;
+    }
+
+    .closing-quote { margin: 0 0 1.2rem; font-family: var(--display); font-size: 1rem; color: var(--terracotta); }
+
+    .closing h2 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(1.8rem, 4.4vw, 2.5rem);
+      line-height: 1.2;
+      margin: 0;
+      color: var(--grove-lo);
+    }
+
+    .closing p { margin: 0.6rem 0 1.4rem; font-size: 1.1rem; }
+    .closing p.closing-quote { margin: 0 0 1rem; font-size: 1rem; }
+
+    /* ─── Footer ───────────────────────────────── */
+
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.2rem 1.5rem;
+      padding: 1rem 0 2.2rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .footer-links { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+    .footer-langs { width: 100%; border-top: 1px solid var(--rule-soft); padding-top: 0.3rem; }
+
+    .footer-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 44px;
+    }
+
+    .footer-links a:hover { color: var(--terracotta); }
+    .footer-links a[aria-current] { color: var(--ink); font-weight: 600; }
+
+    /* ─── Store button ─────────────────────────── */
+
+    .hero-cta {
+      display: inline-block;
+      min-height: 48px;
+      background: var(--grove);
+      color: var(--stone-hi);
+      font-weight: 600;
+      font-size: 0.98rem;
+      letter-spacing: 0.03em;
+      line-height: 1.35;
+      padding: 0.8rem 1.4rem;
+      text-align: center;
+      border: 1px solid var(--grove-lo);
+      transition: background 0.25s ease, transform 0.25s ease;
+    }
+
+    .hero-cta:hover { background: var(--grove-hi); transform: translateY(-1px); }
+    .hero-cta span { color: #E4CC78; margin-left: 0.2rem; }
+
+    @media (max-width: 480px) { .hero-cta { display: block; padding-inline: 0.6rem; letter-spacing: 0.01em; } }
+
+    /* ─── Guide ────────────────────────────────── */
+
+    .mast-nav a[aria-current] { color: var(--ink); border-bottom: 2px solid var(--oil); }
+
+    .guide-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.4rem 3rem;
+      align-items: center;
+      margin-top: clamp(1.4rem, 4vw, 2.6rem);
+    }
+
+    .guide-kicker {
+      margin: 0;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+    }
+
+    .guide-title {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(2rem, 5.2vw, 3.1rem);
+      line-height: 1.12;
+      margin: 0.5rem 0 0.9rem;
+      color: var(--grove-lo);
+      overflow-wrap: break-word;
+      text-wrap: balance;
+    }
+
+    .guide-lead { margin: 0; max-width: 38rem; font-size: clamp(1.08rem, 2vw, 1.2rem); line-height: 1.6; }
+
+    .guide-pic {
+      background: var(--stone-hi);
+      border: 1px solid var(--rule);
+      outline: 1px solid var(--rule-oil);
+      outline-offset: 4px;
+      padding: clamp(0.4rem, 1vw, 0.7rem);
+    }
+
+    .guide-pic img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+
+    @media (min-width: 860px) {
+      .guide-head { grid-template-columns: minmax(0, 1fr) 460px; }
+      .guide-pic img { aspect-ratio: 3 / 2; }
+      .toc { grid-column: 1 / -1; }
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 1.5rem;
+      align-items: center;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 0.35rem 0;
+    }
+
+    .toc-label { width: 100%; padding-top: 0.45rem; font-family: var(--display); color: var(--oil-lo); }
+
+    .toc a {
+      display: inline-flex;
+      align-items: center;
+      min-width: 44px;
+      min-height: 44px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: var(--grove);
+    }
+
+    .toc a, .prose a, .terms a { text-decoration: underline; text-decoration-color: var(--oil); text-underline-offset: 0.2em; }
+    .toc a:hover, .prose a:hover, .terms a:hover { color: var(--terracotta); }
+
+    main section { scroll-margin-top: 1rem; }
+    .section-head { flex-wrap: nowrap; }
+    .section-head-title { min-width: 0; overflow-wrap: break-word; }
+
+    .prose { font-size: 1.08rem; line-height: 1.65; }
+    .prose p, .prose ul, .prose h3 { max-width: 44rem; }
+    .prose p { margin: 0 0 1.1rem; }
+    .prose ul { margin: 0 0 1.3rem; padding-left: 1.2rem; }
+    .prose li { margin-bottom: 0.5rem; }
+    .prose li::marker { color: var(--oil-lo); }
+    .prose strong { font-weight: 600; color: var(--grove-lo); }
+
+    .prose h3 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: 1.3rem;
+      line-height: 1.3;
+      margin: 1.6rem 0 0.6rem;
+      color: var(--grove-lo);
+    }
+
+    .shot { margin: 0 auto 1.6rem; width: min(100%, 250px); }
+
+    .shot-mount {
+      background: var(--stone-hi);
+      border: 1px solid var(--rule);
+      outline: 1px solid var(--rule-oil);
+      outline-offset: 4px;
+      padding: 0.55rem;
+      box-shadow: 0 24px 50px -28px rgba(32, 38, 26, 0.55);
+    }
+
+    .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+    .shot figcaption { margin-top: 0.8rem; text-align: center; font-size: 0.98rem; line-height: 1.45; }
+
+    @media (min-width: 860px) {
+      .has-shot { display: grid; grid-template-columns: minmax(0, 1fr) 250px; column-gap: 3.4rem; align-content: start; }
+      .has-shot > * { grid-column: 1; }
+      .has-shot > .shot { grid-column: 2; grid-row: 1 / span 30; margin: 0.3rem 0 0; }
+    }
+
+    /* ─── Tables ───────────────────────────────── */
+
+    .data { width: 100%; max-width: 62rem; border-collapse: collapse; margin: 0.4rem 0 1.6rem; font-size: 1.02rem; line-height: 1.5; background: var(--stone-hi); border: 1px solid var(--rule); border-top: 3px solid var(--oil); }
+    .data caption { text-align: left; padding: 0 0 0.6rem; font-weight: 600; font-size: 0.98rem; color: var(--terracotta); }
+    .data th, .data td { text-align: left; vertical-align: top; padding: 0.65rem 0.9rem; border-bottom: 1px solid var(--rule-soft); overflow-wrap: break-word; }
+    .data thead th { font-size: 0.92rem; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--rule); vertical-align: bottom; }
+    .data tbody th { font-weight: 600; color: var(--grove-lo); }
+    .data tbody tr:last-child > * { border-bottom: 0; }
+    .data td { text-wrap: pretty; }
+
+    @media (max-width: 480px) { .data.is-small { font-size: 0.98rem; } .data.is-small th, .data.is-small td { padding-inline: 0.45rem; } }
+
+    /* A wide table turns into one labelled card per row, so it never scrolls sideways. */
+    @media (max-width: 760px) {
+      .data:not(.is-small), .data:not(.is-small) caption, .data:not(.is-small) tbody, .data:not(.is-small) tr, .data:not(.is-small) tbody th, .data:not(.is-small) td { display: block; }
+      .data:not(.is-small) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+      .data:not(.is-small) { background: none; border: 0; }
+      .data:not(.is-small) tbody tr { background: var(--stone-hi); border: 1px solid var(--rule); border-top: 3px solid var(--oil); margin-bottom: 0.9rem; padding: 0.5rem 0.9rem; }
+      .data:not(.is-small) tbody th { padding: 0.35rem 0; border-bottom: 1px solid var(--rule); font-family: var(--display); font-weight: 400; font-size: 1.2rem; }
+      .data:not(.is-small) td { display: grid; grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr); gap: 0.8rem; padding: 0.45rem 0; }
+      .data:not(.is-small) td::before { content: attr(data-label); font-size: 0.92rem; font-weight: 600; color: var(--muted); }
+    }
+
+    /* ─── Glossary ─────────────────────────────── */
+
+    .terms { margin: 0; }
+    .terms > div { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
+    .section-head + .terms > div:first-child { padding-top: 0; }
+    .terms > div:target { background: var(--stone-hi); box-shadow: -0.8rem 0 0 var(--stone-hi), 0.8rem 0 0 var(--stone-hi); }
+    .terms dt { font-family: var(--display); font-size: 1.2rem; line-height: 1.35; color: var(--grove-lo); }
+    .terms dd { margin: 0.25rem 0 0; max-width: 44rem; font-size: 1.06rem; line-height: 1.6; }
+
+    @media (min-width: 760px) {
+      .terms > div { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 0 2rem; }
+      .terms dd { margin: 0; }
+    }
+
+    /* ─── More guides ──────────────────────────── */
+
+    .checked { max-width: 44rem; margin: 2.2rem 0 0; font-size: 0.98rem; color: var(--muted); }
+
+    .more { margin: clamp(2.2rem, 6vw, 3.4rem) 0; }
+    .more-title { font-family: var(--display); font-weight: 400; font-size: 1.5rem; margin: 0 0 1rem; color: var(--grove-lo); }
+    .more-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
+    .more-list a { display: block; height: 100%; border: 1px solid var(--rule); border-top: 3px solid var(--oil); background: var(--stone-hi); padding: 1.1rem 1.3rem 1.2rem; }
+    .more-list a:hover { border-color: var(--terracotta); }
+    .more-list strong { display: block; font-family: var(--display); font-weight: 400; font-size: 1.25rem; line-height: 1.35; color: var(--grove-lo); }
+    .more-list span { display: block; margin-top: 0.3rem; color: var(--muted); }
+
+    /* ─── Typography by script (Korean) ─────── */
+    body { word-break: keep-all; overflow-wrap: break-word; }
+    /* No wide tracking, uppercase or italics; roomier lines; nothing under 12px. */
+    body, .guide-lead, .prose, .terms dd, .faq p { line-height: 1.7; font-style: normal; font-variant: normal; }
+    .section-head-title, .prose h3, .guide-title, .closing h2 { line-height: 1.35; }
+    .faq summary, .hero-cta { line-height: 1.5; }
+    .guide-kicker { letter-spacing: 0.05em; text-transform: none; }
+    .mast-nav { letter-spacing: 0.02em; text-transform: none; }
+    h1, h2, h3, summary, q, [class^="closing"] p, p[class^="closing"] { text-wrap: balance; } p, dd, li { text-wrap: pretty; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-cta { transition: none; }
+    }
+  </style>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-J2K53RGQPB");
+  </script>
+</head>
+<body>
+
+  <a class="skip" href="#content">본문으로 건너뛰기</a>
+
+  <div class="wrap">
+
+    <header class="mast">
+      <a class="brand" href="../../">
+        <span class="brand-seal">Anfre</span>
+        <span class="brand-name">Technologies LLC</span>
+      </a>
+      <nav class="mast-nav" aria-label="게임 소개와 가이드">
+        <a href="index.ko.html">게임 소개</a>
+        <a href="guide.ko.html">첫해</a>
+        <a href="oil-grades.ko.html" aria-current="page">오일 등급</a>
+        <a href="glossary.ko.html">용어집</a>
+      </nav>
+    </header>
+
+    <main id="content">
+    <header class="guide-head">
+      <div class="guide-intro">
+        <p class="guide-kicker">Olive Farm Sim 가이드</p>
+        <h1 class="guide-title">오일 등급과 산도의 원리</h1>
+        <p class="guide-lead">Olive Farm Sim에서는 올리브 오일 로트마다 두 가지 검사를 받습니다. 품질 점수와 산도 측정입니다. 둘 중 낮은 결과가 등급을 정하고, 등급이 가격을 정합니다. 게임 자체의 규칙이며, 실제 인증이 아닙니다.</p>
+      </div>
+      <div class="guide-pic"><img src="region_tuscany.webp" srcset="region_tuscany-640.webp 640w, region_tuscany-1024.webp 1024w, region_tuscany.webp 1344w" sizes="(max-width: 859px) calc(100vw - 2rem), 440px" alt="토스카나의 완만한 언덕에 자리한 석조 농가와 사이프러스나무, 그 주위를 둘러싼 은녹색 올리브밭." width="1344" height="896" fetchpriority="high"></div>
+      <nav class="toc" aria-label="이 페이지의 내용">
+        <span class="toc-label" aria-hidden="true">이 페이지의 내용</span>
+        <a href="#grades">다섯 가지 등급</a>
+        <a href="#acidity">산도가 오르는 이유</a>
+        <a href="#wait">착유소에서 기다리는 시간</a>
+        <a href="#mill">착유 방식과 여과 방식의 궁합</a>
+        <a href="#score">점수에 영향을 주는 다른 요소</a>
+        <a href="#buyers">구매자마다 요구하는 조건</a>
+        <a href="#seal">원산지 보호 인장</a>
+        <a href="#questions">자주 묻는 질문</a>
+      </nav>
+    </header>
+
+    <section id="grades" aria-labelledby="grades-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">I.</span>
+        <h2 class="section-head-title" id="grades-title">다섯 가지 등급</h2>
+      </header>
+
+      <div class="prose">
+        <table class="data is-small">
+          <caption>등급별 기준</caption>
+          <thead><tr><th scope="col">등급</th><th scope="col">품질 점수</th><th scope="col">산도</th><th scope="col">가격</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">그랑 크뤼 EVOO</th><td data-label="품질 점수">94 이상</td><td data-label="산도">0.8% 이하</td><td data-label="가격">2.6배</td></tr>
+            <tr><th scope="row">프리미엄 EVOO</th><td data-label="품질 점수">87 이상</td><td data-label="산도">0.8% 이하</td><td data-label="가격">1.9배</td></tr>
+            <tr><th scope="row">엑스트라 버진</th><td data-label="품질 점수">80 이상</td><td data-label="산도">0.8% 이하</td><td data-label="가격">1.4배</td></tr>
+            <tr><th scope="row">버진</th><td data-label="품질 점수">72 이상</td><td data-label="산도">2% 이하</td><td data-label="가격">1배</td></tr>
+            <tr><th scope="row">람판테</th><td data-label="품질 점수">72 미만</td><td data-label="산도">또는 점수와 상관없이 2% 초과</td><td data-label="가격">0.85배</td></tr>
+          </tbody>
+        </table>
+        <p>EVOO는 엑스트라 버진 올리브 오일(extra virgin olive oil)의 약자입니다. 가격 배수는 지역의 기본 가격에 곱하는 값이며, 구매자별 조건은 그다음에 적용됩니다.</p>
+        <p>예를 들어 어떤 로트가 90점을 받았다고 합시다. 산도가 0.6%면 프리미엄 EVOO입니다. 산도가 0.9%면 같은 오일이라도 버진에 그치고, 가격 배수는 1.9배에서 1배로 떨어집니다.</p>
+        <p>0.8%와 2%라는 한도는 실제 엑스트라 버진과 버진 올리브 오일의 기준입니다. 점수, 그리고 프리미엄 EVOO와 그랑 크뤼 EVOO 등급은 게임에만 있습니다.</p>
+      </div>
+    </section>
+
+    <section id="acidity" aria-labelledby="acidity-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">II.</span>
+        <h2 class="section-head-title" id="acidity-title">산도가 오르는 이유</h2>
+      </header>
+
+      <div class="prose">
+        <p>산도는 오르기만 합니다. 착유나 여과로는 낮출 수 없으므로, 산도를 낮게 유지하려면 농원에서부터 신경 써야 합니다.</p>
+        <ul>
+          <li>모든 로트는 0.2%에서 시작합니다.</li>
+          <li>병해충 압력 10마다 0.04포인트가 더해집니다.</li>
+          <li>11월에 따면 0.05포인트, 12월에 따면 0.15포인트가 더해집니다. 올리브파리 트랩이 있으면 12월에도 0.10포인트만 더해집니다.</li>
+          <li>착유소에서 하루 기다릴 때마다 0.12포인트가 더해집니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="wait" aria-labelledby="wait-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">III.</span>
+        <h2 class="section-head-title" id="wait-title">착유소에서 기다리는 시간</h2>
+      </header>
+
+      <div class="prose has-shot">
+        <figure class="shot">
+          <div class="shot-mount"><img src="shot-ko-2.webp" alt="iPhone의 Olive Farm Sim 화면. 로트의 착유 방식으로 원심분리를 고르는 모습과 예상 등급, 산도, 비용." width="598" height="1300" loading="lazy" decoding="async"></div>
+          <figcaption>로트를 어느 착유기로 짤까</figcaption>
+        </figure>
+        <p>착유 방식마다 하루에 짤 수 있는 양이 정해져 있어서 큰 로트는 차례를 기다려야 합니다. 게임은 평균 대기 시간을 셉니다. 로트 전체를 짜는 데 걸리는 시간의 절반입니다. 오래 기다릴수록 산도는 오르고 품질은 떨어집니다. 다음 표는 업그레이드를 하기 전, 두 가지 크기의 로트가 기다리면서 받는 영향입니다.</p>
+        <table class="data">
+          <caption>착유 방식과 로트 크기별 대기의 영향</caption>
+          <thead><tr><th scope="col">착유 방식</th><th scope="col">하루 착유량</th><th scope="col">600 kg 로트</th><th scope="col">1,200 kg 로트</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">맷돌</th><td data-label="하루 착유량">250 kg</td><td data-label="600 kg 로트">1.2일: 산도 +0.14, 품질 −1.7</td><td data-label="1,200 kg 로트">2.4일: 산도 +0.29, 품질 −3.4</td></tr>
+            <tr><th scope="row">유압 압착</th><td data-label="하루 착유량">400 kg</td><td data-label="600 kg 로트">0.75일: 산도 +0.09, 품질 −1.1</td><td data-label="1,200 kg 로트">1.5일: 산도 +0.18, 품질 −2.1</td></tr>
+            <tr><th scope="row">원심분리</th><td data-label="하루 착유량">600 kg</td><td data-label="600 kg 로트">0.5일: 산도 +0.06, 품질 −0.7</td><td data-label="1,200 kg 로트">1일: 산도 +0.12, 품질 −1.4</td></tr>
+          </tbody>
+        </table>
+        <p>대기를 줄이는 방법은 두 가지입니다. 착유 시설은 한 단계 올릴 때마다 하루 착유량이 20% 늘어납니다. 수확을 나눠도 됩니다. 작은 로트 셋이 큰 로트 하나보다 덜 기다립니다.</p>
+      </div>
+    </section>
+
+    <section id="mill" aria-labelledby="mill-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">IV.</span>
+        <h2 class="section-head-title" id="mill-title">착유 방식과 여과 방식의 궁합</h2>
+      </header>
+
+      <div class="prose">
+        <p>착유 방식과 여과 방식은 각각 품질 점수를 더해 주고, 궁합이 맞으면 보너스도 붙습니다. 다음 표는 이 세 가지를 모두 합친 점수입니다.</p>
+        <table class="data is-small">
+          <caption>착유 방식과 여과 방식별 품질 점수</caption>
+          <thead><tr><th scope="col">착유 방식</th><th scope="col">무여과(올리오 누오보)</th><th scope="col">종이 여과</th><th scope="col">자연 침전</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">맷돌</th><td data-label="무여과(올리오 누오보)">+6</td><td data-label="종이 여과">+6</td><td data-label="자연 침전">+6.5</td></tr>
+            <tr><th scope="row">원심분리</th><td data-label="무여과(올리오 누오보)">+3</td><td data-label="종이 여과">+6</td><td data-label="자연 침전">+5</td></tr>
+            <tr><th scope="row">유압 압착</th><td data-label="무여과(올리오 누오보)">+3</td><td data-label="종이 여과">+4</td><td data-label="자연 침전">+4.5</td></tr>
+          </tbody>
+        </table>
+        <p>점수만 보고 고를 일은 아닙니다. 오일은 맷돌에서 가장 적게, 원심분리에서 가장 많이 나옵니다. 무여과 오일은 양이 그대로이고, 자연 침전은 93%, 종이 여과는 90%가 남습니다. 1 kg당 비용은 맷돌이 가장 비싸고 유압 압착이 가장 쌉니다.</p>
+        <p>품종도 중요합니다. 맷돌로 짜면 Koroneiki, Coratina, Chetoui는 3점, Picual은 2점이 오릅니다. 원심분리로 짜면 Arbequina, Leccino, Chemlali가 2점 오릅니다. Frantoio는 둘 중 어느 쪽이든 2점 오릅니다.</p>
+      </div>
+    </section>
+
+    <section id="score" aria-labelledby="score-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">V.</span>
+        <h2 class="section-head-title" id="score-title">점수에 영향을 주는 다른 요소</h2>
+      </header>
+
+      <div class="prose">
+        <ul>
+          <li><strong>토양과 나무 건강.</strong> 높을수록 오일이 좋아집니다. 나무 건강이 40보다 낮으면 점수가 더 빨리 떨어집니다.</li>
+          <li><strong>전정 강도.</strong> ‘약’은 1점, ‘중’은 3점, ‘강’은 5점을 더합니다. 대신 수확량이 ‘중’에서는 10%, ‘강’에서는 25% 줄어듭니다.</li>
+          <li><strong>솎기.</strong> 적화는 3점, 적과는 2점을 더합니다.</li>
+          <li><strong>따는 달.</strong> 10월은 3점, 11월은 1.5점, 12월은 1점을 더합니다.</li>
+          <li><strong>나무의 나이.</strong> 보너스는 25년에 0.5점에서 시작해 100년에 5점까지 커집니다.</li>
+          <li><strong>지역.</strong> 튀니지의 보너스가 가장 크고 토스카나, 칼라마타, 안달루시아 순입니다.</li>
+          <li><strong>업그레이드.</strong> 착유 시설과 테이스팅 연구소는 단계마다 점수를 더합니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="buyers" aria-labelledby="buyers-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">VI.</span>
+        <h2 class="section-head-title" id="buyers-title">구매자마다 요구하는 조건</h2>
+      </header>
+
+      <div class="prose has-shot">
+        <figure class="shot">
+          <div class="shot-mount"><img src="shot-ko-3.webp" alt="iPhone의 Olive Farm Sim 화면. 고급 식료품점과 DOP 에스테이트 중 구매자를 고르는 모습." width="598" height="1300" loading="lazy" decoding="async"></div>
+          <figcaption>오일을 누구에게 팔까</figcaption>
+        </figure>
+        <table class="data is-small">
+          <caption>여섯 구매자</caption>
+          <thead><tr><th scope="col">구매자</th><th scope="col">품질</th><th scope="col">평판</th><th scope="col">대금 지급</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">대량 구매자</th><td data-label="품질">제한 없음</td><td data-label="평판">제한 없음</td><td data-label="대금 지급">한 번에 전액</td></tr>
+            <tr><th scope="row">올리브유 협동조합</th><td data-label="품질">70</td><td data-label="평판">25</td><td data-label="대금 지급">한 번에 전액</td></tr>
+            <tr><th scope="row">고급 식료품점</th><td data-label="품질">82</td><td data-label="평판">45</td><td data-label="대금 지급">75% 즉시, 나머지는 나중에</td></tr>
+            <tr><th scope="row">프리미엄 셰프</th><td data-label="품질">90</td><td data-label="평판">62</td><td data-label="대금 지급">70% 즉시, 나머지는 나중에</td></tr>
+            <tr><th scope="row">헤리티지 수출상(튀니지 전용)</th><td data-label="품질">92</td><td data-label="평판">65</td><td data-label="대금 지급">75% 즉시, 나머지는 나중에</td></tr>
+            <tr><th scope="row">DOP 에스테이트(토스카나 전용)</th><td data-label="품질">90</td><td data-label="평판">68</td><td data-label="대금 지급">70% 즉시, 나머지는 나중에</td></tr>
+          </tbody>
+        </table>
+        <p>표의 마지막 네 구매자는 엑스트라 버진 산도인 0.8% 이하도 요구합니다. 프리미엄 셰프, 헤리티지 수출상, DOP 에스테이트는 맷돌로 짠 오일에 8%를 더 지불합니다. 대량 구매자와 협동조합은 500 kg 이상인 로트에 값을 더 쳐 줍니다.</p>
+      </div>
+    </section>
+
+    <section id="seal" aria-labelledby="seal-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">VII.</span>
+        <h2 class="section-head-title" id="seal-title">원산지 보호 인장</h2>
+      </header>
+
+      <div class="prose">
+        <p>2년 차부터 지역의 인장에 도전할 수 있습니다. 게임 속 장기 목표입니다. 도전은 무료이고, 기준에 못 미친 해가 있어도 잃는 돈은 없습니다. 로트가 아래 표의 품질에 이르고, 산도 한도를 지키고, 착유소에서 기다린 시간이 1.5일 이하면 기준을 충족합니다.</p>
+        <table class="data is-small">
+          <caption>지역별 로트 기준</caption>
+          <thead><tr><th scope="col">지역</th><th scope="col">최저 품질</th><th scope="col">최고 산도</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">안달루시아</th><td data-label="최저 품질">82</td><td data-label="최고 산도">0.70%</td></tr>
+            <tr><th scope="row">칼라마타</th><td data-label="최저 품질">86</td><td data-label="최고 산도">0.60%</td></tr>
+            <tr><th scope="row">토스카나</th><td data-label="최저 품질">88</td><td data-label="최고 산도">0.60%</td></tr>
+            <tr><th scope="row">튀니지</th><td data-label="최저 품질">92</td><td data-label="최고 산도">0.55%</td></tr>
+          </tbody>
+        </table>
+        <p>한 해를 통과하려면 판매한 오일의 60% 이상이 기준을 충족해야 합니다. 그 양이 도전을 시작할 때 정해지는 최소 물량 이상이어야 한다는 조건도 있습니다. 2년 연속 통과하면 인장을 얻습니다.</p>
+        <p>착유 시설을 업그레이드하기 전이라면, 1.5일을 기다리는 로트의 크기는 맷돌에서 약 750 kg, 유압 압착에서 1,200 kg, 원심분리에서 1,800 kg입니다.</p>
+      </div>
+    </section>
+
+    <section id="questions" aria-labelledby="questions-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">VIII.</span>
+        <h2 class="section-head-title" id="questions-title">자주 묻는 질문</h2>
+      </header>
+
+      <div class="faq">
+        <details>
+          <summary>오일이 90점인데 왜 버진밖에 안 되나요?</summary>
+          <p>산도가 0.8%를 넘었기 때문입니다. 등급은 두 결과 중 낮은 쪽으로 정해지므로 점수가 높아도 만회할 수 없습니다. 다음에는 병해충을 줄이거나, 더 일찍 따거나, 더 작은 로트를 더 빠른 방식으로 착유해 보세요.</p>
+        </details>
+        <details>
+          <summary>여과하면 산도가 낮아지나요?</summary>
+          <p>아니요. 여과는 품질 점수와 양을 바꿉니다. 산도는 착유가 끝났을 때 그대로입니다.</p>
+        </details>
+        <details>
+          <summary>어떤 착유 방식이 가장 좋나요?</summary>
+          <p>로트에 따라 다릅니다. 맷돌은 점수를 가장 많이 더해 주므로 작은 로트에 어울립니다. 큰 로트는 맷돌에서 너무 오래 기다려 그 점수를 잃고 산도까지 오를 수 있습니다. 큰 로트에는 원심분리가 더 안전합니다.</p>
+        </details>
+        <details>
+          <summary>게임의 엑스트라 버진은 현실과 같은가요?</summary>
+          <p>산도 한도는 0.8% 이하로 같습니다. 실제 오일은 다른 실험실 검사와 전문 시음단의 평가도 통과해야 합니다. 게임에서는 품질 점수 80 이상이 그 모두를 대신합니다.</p>
+        </details>
+        <details>
+          <summary>그랑 크뤼 EVOO는 실제로 있는 등급인가요?</summary>
+          <p>아니요. 게임의 최고 등급으로, 점수가 94 이상이고 산도가 0.8% 이하인 오일에 붙습니다. ‘그랑 크뤼’는 와인에서 온 말입니다.</p>
+        </details>
+        <details>
+          <summary>원산지 보호 인장을 잃을 수도 있나요?</summary>
+          <p>네. 기준에 못 미친 해가 있으면 인장은 만료되지만 기록에는 남습니다. 2년 연속 통과하면 되찾습니다.</p>
+        </details>
+      </div>
+    </section>
+
+    <p class="checked">이 페이지의 모든 수치는 2026년 12월에 게임과 대조해 확인했습니다. 이후 업데이트로 달라질 수 있습니다.</p>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <h2 id="closing-title">Olive Farm Sim 플레이</h2>
+      <p>안달루시아나 칼라마타에서 무료로 시작하세요. 광고는 없습니다.</p>
+      <a class="hero-cta" href="https://apps.apple.com/app/olive-farm-sim/id6777821576?pt=128630411&amp;ct=oil-grades-olive-ko&amp;mt=8" target="_blank" rel="noopener" aria-label="App Store에서 다운로드 — Olive Farm Sim" data-app="olive-farm-sim" data-placement="guide-closing">App Store에서 다운로드 <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <nav class="more" aria-labelledby="more-title">
+      <h2 class="more-title" id="more-title">다른 가이드</h2>
+      <ul class="more-list">
+        <li><a href="guide.ko.html"><strong>플레이 방법: 첫해</strong><span>지역, 계절, 수확, 그리고 첫 판매.</span></a></li>
+        <li><a href="glossary.ko.html"><strong>올리브 오일 용어집</strong><span>농원, 착유소, 오일에 관한 용어.</span></a></li>
+      </ul>
+    </nav>
+    </main>
+
+    <footer class="footer">
+      <div><strong>Anfre Technologies LLC</strong> · © 2026 · 모든 권리 보유</div>
+      <nav class="footer-links" aria-label="바닥글">
+        <a href="index.ko.html">Olive Farm Sim</a>
+        <a href="../../">스튜디오 (영문)</a>
+        <a href="../../about/">소개 (영문)</a>
+        <a href="../coffee-grower-sim/index.ko.html">Coffee Farm Sim</a>
+        <a href="../vineyard-sim/index.ko.html">Vineyard Sim</a>
+        <a href="/games-without-ads/index.ko.html">세 게임 비교</a>
+        <a href="privacy.ko.html">개인정보처리방침</a>
+        <a href="../../terms.html">이용약관 (영문)</a>
+      </nav>
+      <nav class="footer-links footer-langs" aria-label="언어">
+        <a href="oil-grades.html" lang="en" hreflang="en">English</a>
+        <a href="oil-grades.de.html" lang="de" hreflang="de">Deutsch</a>
+        <a href="oil-grades.es.html" lang="es" hreflang="es">Español</a>
+        <a href="oil-grades.fr.html" lang="fr" hreflang="fr">Français</a>
+        <a href="oil-grades.hi.html" lang="hi" hreflang="hi">हिन्दी</a>
+        <a href="oil-grades.it.html" lang="it" hreflang="it">Italiano</a>
+        <a href="oil-grades.ja.html" lang="ja" hreflang="ja">日本語</a>
+        <a href="oil-grades.ko.html" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+        <a href="oil-grades.pt.html" lang="pt" hreflang="pt">Português</a>
+        <a href="oil-grades.zh-Hans.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </nav>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      document.addEventListener("click", function (event) {
+        var trigger = event.target.closest && event.target.closest("[data-app][data-placement]");
+        if (!trigger) return;
+        var detail = { app: trigger.getAttribute("data-app"), placement: trigger.getAttribute("data-placement") };
+        document.dispatchEvent(new CustomEvent("store_click", { detail: detail }));
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "store_click", { app: detail.app, placement: detail.placement });
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

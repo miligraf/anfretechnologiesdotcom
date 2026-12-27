@@ -620,6 +620,16 @@
 
     .year-cta { margin: 2rem 0 0; text-align: center; }
 
+    /* ─── Guides ───────────────────────────────── */
+
+    .guides { margin: clamp(2rem, 5vw, 3rem) 0 0; }
+    .guides h3 { font-family: var(--display); font-weight: 400; font-size: 1.4rem; line-height: 1.3; margin: 0 0 0.9rem; color: var(--grove-lo); }
+    .guides ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+    .guides a { display: block; height: 100%; border: 1px solid var(--rule); background: var(--stone-hi); padding: 1rem 1.2rem 1.1rem; transition: border-color 0.25s ease; }
+    .guides a:hover { border-color: var(--terracotta); }
+    .guides strong { display: block; font-family: var(--display); font-weight: 400; font-size: 1.2rem; line-height: 1.35; color: var(--grove); text-decoration: underline; text-decoration-color: var(--oil); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+    .guides span { display: block; margin-top: 0.3rem; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
     /* ─── Groves ───────────────────────────────── */
 
     .groves {
@@ -956,6 +966,15 @@
       </div>
 
       <p class="year-cta"><a class="hero-cta" href="https://apps.apple.com/app/olive-farm-sim/id6777821576?pt=128630411&amp;ct=app-olive-hero-pt&amp;mt=8" target="_blank" rel="noopener" aria-label="Baixar na App Store — Olive Farm Sim" data-app="olive-farm-sim" data-placement="app-gameplay">Baixar na App&nbsp;Store <span aria-hidden="true">↗</span></a></p>
+
+      <nav class="guides" aria-labelledby="guides-title">
+        <h3 id="guides-title">Guias do jogo</h3>
+        <ul>
+          <li><a href="guide.pt.html"><strong>Como jogar: seu primeiro ano</strong><span>Região, estações, colheita e a primeira venda.</span></a></li>
+          <li><a href="oil-grades.pt.html"><strong>Como funcionam as categorias e a acidez do azeite</strong><span>Os dois testes, os moinhos e filtros, os compradores e o selo.</span></a></li>
+          <li><a href="glossary.pt.html"><strong>Glossário do azeite</strong><span>As palavras do olival, do lagar e do azeite.</span></a></li>
+        </ul>
+      </nav>
     </section>
 
     <section id="groves" aria-labelledby="groves-title">
