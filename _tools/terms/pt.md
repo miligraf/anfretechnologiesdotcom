@@ -6,7 +6,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 - Headings: sentence case (owner, 2026-12-11): "As propriedades", "A safra", "Cultivar e cuidar", "Processar, secar e provar". Names owned by a game keep the game's capitals ("Loja Local de Vinhos", "Primeira Safra"). Nav, taglines and footer links too: "O ano", "Primeira prensagem", "Diário de campo", "Boletim de campo", "Manual operacional do estúdio", "Política de privacidade", "Termos de uso".
 - Quotes “ ” for in-game names in running text (“Ler o halo”, “Primeira Safra”); no « ». Spaced em dash " — " for asides; spaced en dash " – " inside Coffee region names (the game writes a hyphen). Menu paths " › " (Configurações › Conquistas). Percent without a space: "10%", "0,8%".
 - Store: "a App Store" (feminine): "na App Store", button "Baixar na App Store".
-- Game names stay in Latin script exactly as on the English page: Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon. Also kept in English: Grand Cru, EVOO, Estate Bundle, Vintner's Patron, Olio Nuovo, honey, Pick by Feel, Game Center, iPhone Duo, grape and olive varieties.
+- Game names stay in Latin script exactly as on the English page: Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon. Also kept in English: Grand Cru, EVOO, Estate Bundle, Vintner's Patron, Olio Nuovo, honey, Game Center, iPhone Duo, grape and olive varieties.
 
 | English | Português (BR) | Game | Note |
 |---|---|---|---|
@@ -58,7 +58,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 | cherries / picking passes | cerejas / passadas de colheita | C | "os frutos" stays where it reads as fruit in general |
 | cherry fill | formação dos frutos | C | game phase "Formação dos Frutos" |
 | 15-year campaign (C) | ciclo de quinze anos / de 15 anos | C | hero and meta; a description, not the campaign's name ("Arco completo" since 2.6.6) |
-| Pick by Feel | Pick by Feel | C | kept in English, as in the live pt store |
+| Pick by Feel | colheita à mão | C | since 2026-12-26 (was kept in English) |
 | Picking Board | a colheita | C | store wording |
 | processing | processamento | C | verb "processar" (also kicker and "Fase dois · processar"); not "beneficiar"; lavado, natural, honey |
 | patio / raised bed / mechanical dryer | terreiro / terreiro suspenso / secador mecânico | C | |

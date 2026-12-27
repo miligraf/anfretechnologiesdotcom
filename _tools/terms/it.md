@@ -6,7 +6,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 - Headings: sentence case (owner, 2026-12-11): "Le tenute", "L'annata", "Coltivare e curare", "Prima spremitura". Names owned by a game keep the game's capitals ("Bacheca delle Medaglie").
 - Quotes « » for in-game names in running text («Leggi l'unghia», «Prima annata», «In famiglia»). Spaced em dash " — " for asides; spaced en dash " – " inside Coffee region names (the game writes a hyphen). Menu paths " › " (Impostazioni › Obiettivi). Percent without a space: "10%", "0,8%".
 - Store: no article: "su App Store", button "Scarica su App Store" (Apple's Italian badge wording).
-- Game names stay in Latin script exactly as on the English page: Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon. Also kept in English: Grand Cru, EVOO, Estate Bundle, Vintner's Patron, Olio Nuovo, honey, cupping, Direct Trade, Pick by Feel, Game Center, iPhone Duo, grape and olive varieties.
+- Game names stay in Latin script exactly as on the English page: Vineyard Sim: Wine Tycoon, Olive Farm Sim: Oil Tycoon, Coffee Farm Sim: Tycoon. Also kept in English: Grand Cru, EVOO, Estate Bundle, Vintner's Patron, Olio Nuovo, honey, cupping, Direct Trade, Game Center, iPhone Duo, grape and olive varieties.
 
 | English | Italiano | Game | Note |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 | DOP Estate / Premium Chef | Tenuta DOP / chef stellati | O | game buyer "Chef stellato" |
 | buyer channels / supply contracts | canali di vendita / contratti di fornitura | O | |
 | cherries / picking passes | ciliegie / passate di raccolta | C | game since 2.6.6 (was passaggi); "raccogli a passate" |
-| Pick by Feel | Pick by Feel | C | kept in English; game screen title "Cogli a mano da un ramo" since 2.6.6 (was "Raccogli un ramo a mano") |
+| Pick by Feel | raccolta a mano | C | since 2026-12-26 (was kept in English); game screen title "Cogli a mano da un ramo" since 2.6.6 |
 | Picking Board | schermata di raccolta | C | |
 | processing | lavorazione | C | verb "lavorare"; "metodo lavato, naturale o honey" |
 | patio / raised bed / mechanical dryer | patio / letto rialzato / essiccatore meccanico | C | |
