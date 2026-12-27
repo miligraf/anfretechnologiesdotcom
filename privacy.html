@@ -21,11 +21,12 @@
       --paper-lo: #E5DCC4;
       --ink: #1A1812;
       --graphite: #3A332A;
-      --muted: #6C6358;
+      --muted: #594F44;
       --soft: #938A7E;
       --ink-blue: #2C4055;
       --ink-blue-hi: #3C5872;
       --ochre: #AE7D3A;
+      --ochre-text: #7A4F17;
       --rule: rgba(26, 24, 18, 0.16);
       --rule-soft: rgba(26, 24, 18, 0.08);
       --display: "Instrument Serif", "Hoefler Text", "Palatino", serif;
@@ -86,10 +87,11 @@
     .mast {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 1.5rem;
-      padding: 1.75rem 0 1.25rem;
+      align-items: center;
+      gap: 0.25rem 1.5rem;
+      padding: 1.1rem 0 0.75rem;
       border-bottom: 1px solid var(--rule);
+      flex-wrap: wrap;
     }
 
     .brand {
@@ -97,6 +99,7 @@
       align-items: baseline;
       gap: 0.75rem;
       color: var(--ink);
+      padding: 0.5rem 0;
     }
 
     .brand-mark {
@@ -117,32 +120,36 @@
 
     .brand-chip {
       font-family: var(--body);
-      font-size: 0.66rem;
-      letter-spacing: 0.25em;
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 600;
       border: 1px solid var(--rule);
-      padding: 0.25rem 0.55rem 0.22rem;
+      padding: 0.2rem 0.5rem 0.18rem;
       border-radius: 1px;
       vertical-align: 2px;
       margin-left: 0.4rem;
     }
 
     .nav {
-      display: inline-flex;
-      gap: 0.1rem;
-      font-size: 0.76rem;
-      letter-spacing: 0.22em;
+      display: flex;
+      font-size: 0.8rem;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 600;
+      flex-wrap: wrap;
+      margin: 0 -0.8rem;
     }
 
     .nav a {
-      padding: 0.4rem 0.8rem;
+      padding: 0 0.8rem;
       border-bottom: 1px solid transparent;
       transition: color 200ms ease, border-color 200ms ease;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
     }
 
     .nav a:hover {
@@ -166,7 +173,7 @@
       display: inline-flex;
       align-items: center;
       gap: 1rem;
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       letter-spacing: 0.3em;
       text-transform: uppercase;
       color: var(--ink-blue);
@@ -212,8 +219,8 @@
       display: inline-flex;
       gap: 0.4rem;
       flex-wrap: wrap;
-      font-size: 0.7rem;
-      letter-spacing: 0.24em;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 700;
@@ -246,7 +253,7 @@
       font-family: var(--display);
       font-style: italic;
       font-size: 1.5rem;
-      color: var(--ochre);
+      color: var(--ochre-text);
       line-height: 1.1;
       padding-top: 0.1rem;
     }
@@ -354,13 +361,13 @@
 
     .footer {
       border-top: 1px solid var(--rule);
-      padding: 2rem 0 2.5rem;
+      padding: 1.25rem 0 2rem;
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
+      align-items: center;
+      gap: 0.5rem 1.5rem;
       flex-wrap: wrap;
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: var(--muted);
     }
 
@@ -373,25 +380,26 @@
     }
 
     .footer-links {
-      display: inline-flex;
-      gap: 1.1rem;
-      font-size: 0.72rem;
-      letter-spacing: 0.22em;
+      display: flex;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       font-weight: 700;
+      flex-wrap: wrap;
+      margin: 0 -0.7rem;
     }
 
-    .footer-links a { color: var(--muted); transition: color 200ms ease; }
+    .footer-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.7rem; color: var(--muted); transition: color 200ms ease; }
     .footer-links a:hover { color: var(--ink-blue); }
 
     /* ─── Responsive ─────────────────────────────── */
 
     @media (max-width: 580px) {
-      .mast { flex-direction: column; align-items: flex-start; gap: 0.85rem; }
-      .nav { flex-wrap: wrap; }
+      .mast { padding: 0.5rem 0 0.2rem; }
+      .nav { font-size: 0.78rem; letter-spacing: 0.08em; margin: 0 -0.5rem; }
+      .nav a { padding: 0 0.5rem; }
       .doc-body section { grid-template-columns: 1fr; gap: 0.25rem; }
       a.email-reveal { max-width: 100%; overflow-wrap: anywhere; }
-      .footer-links { flex-wrap: wrap; }
     }
 
     @media (prefers-reduced-motion: reduce) {

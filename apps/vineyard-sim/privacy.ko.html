@@ -36,9 +36,9 @@
       --burgundy-hi: #7A2331;
       --burgundy-lo: #3E0E16;
       --gold: #B58A3A;
-      --gold-lo: #8B6A2C;
+      --gold-lo: #6E541E;
       --vine: #4F5B3A;
-      --muted: #7A5A60;
+      --muted: #6B4C52;
       --rule: rgba(90, 23, 33, 0.22);
       --rule-soft: rgba(90, 23, 33, 0.1);
       --rule-gold: rgba(181, 138, 58, 0.45);
@@ -114,9 +114,9 @@
 
     .brand-seal {
       font-family: var(--body);
-      font-size: 0.68rem;
+      font-size: 0.75rem;
       font-weight: 600;
-      letter-spacing: 0.26em;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--muted);
       border: 1px solid var(--rule);
@@ -132,19 +132,25 @@
     }
 
     .nav {
-      display: inline-flex;
-      gap: 0.1rem;
-      font-size: 0.74rem;
-      letter-spacing: 0.24em;
+      display: flex;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 600;
+      flex-wrap: wrap;
+      margin: 0 -0.75rem;
     }
 
     .nav a {
-      padding: 0.35rem 0.75rem;
+      padding: 0 0.75rem;
       border-bottom: 1px solid transparent;
       transition: color 200ms ease, border-color 200ms ease;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      justify-content: center;
+      min-width: 44px;
     }
 
     .nav a:hover { color: var(--burgundy); border-bottom-color: var(--gold); }
@@ -166,7 +172,7 @@
       display: inline-flex;
       align-items: center;
       gap: 1rem;
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       letter-spacing: 0.32em;
       text-transform: uppercase;
       color: var(--burgundy);
@@ -225,8 +231,8 @@
       display: inline-flex;
       gap: 0.4rem;
       flex-wrap: wrap;
-      font-size: 0.68rem;
-      letter-spacing: 0.28em;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--muted);
       font-weight: 700;
@@ -239,7 +245,7 @@
     }
 
     .lang-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; font-size: 0.78rem; }
-    .lang-row a { border: 1px solid var(--rule); border-radius: 3px; padding: 0.25rem 0.65rem; color: var(--muted); }
+    .lang-row a { display: inline-flex; align-items: center; min-height: 44px; border: 1px solid var(--rule); border-radius: 3px; padding: 0 0.75rem; color: var(--muted); }
     .lang-row a:hover { color: var(--burgundy); border-color: var(--gold); }
     .lang-row a.active { background: var(--burgundy); color: #fff; border-color: var(--burgundy); }
 
@@ -404,27 +410,26 @@
     }
 
     .footer-links {
-      display: inline-flex;
-      gap: 1rem;
-      font-size: 0.7rem;
-      letter-spacing: 0.24em;
+      display: flex;
+      gap: 0 1.2rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       font-weight: 700;
+      flex-wrap: wrap;
     }
 
-    .footer-links a { color: var(--muted); transition: color 200ms ease; }
+    .footer-links a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--muted); transition: color 200ms ease; }
     .footer-links a:hover { color: var(--burgundy); }
 
     @media (max-width: 540px) {
-      .mast { flex-direction: column; align-items: flex-start; gap: 0.85rem; }
-      .nav { flex-wrap: wrap; }
+      .mast { flex-direction: column; align-items: flex-start; gap: 0.35rem; }
       .doc-body section { grid-template-columns: 1fr; gap: 0.25rem; }
     }
 
     @media (max-width: 359px) {
       .doc-body section > div { min-width: 0; }
       a.email-reveal { max-width: 100%; padding: 0.7rem 0.9rem; font-size: 0.95rem; overflow-wrap: anywhere; }
-      .footer-links { flex-wrap: wrap; row-gap: 0.4rem; }
     }
 
     @media (prefers-reduced-motion: reduce) {

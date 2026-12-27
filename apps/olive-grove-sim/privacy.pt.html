@@ -33,9 +33,9 @@
       --ink: #20261A;
       --grove: #3E4B27;
       --grove-lo: #2C3619;
-      --terracotta: #AE5230;
-      --oil-lo: #8D742A;
-      --muted: #6D7159;
+      --terracotta: #94401F;
+      --oil-lo: #66531C;
+      --muted: #535742;
       --rule: rgba(62, 75, 39, 0.25);
       --rule-soft: rgba(62, 75, 39, 0.10);
       --display: "Marcellus", "Palatino", "Book Antiqua", serif;
@@ -56,7 +56,7 @@
       background-image: radial-gradient(at 50% 0%, rgba(181, 149, 46, 0.08), transparent 50%);
     }
 
-    a { color: var(--terracotta); text-decoration: none; border-bottom: 1px solid rgba(174, 82, 48, 0.35); }
+    a { color: var(--terracotta); text-decoration: none; border-bottom: 1px solid rgba(148, 64, 31, 0.35); }
     a:hover { border-bottom-color: var(--terracotta); }
 
     .wrap { width: min(var(--max), calc(100% - 2rem)); margin: 0 auto; }
@@ -83,26 +83,26 @@
     .mast {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       gap: 1.5rem;
       padding: 1.5rem 0 1rem;
       border-bottom: 1px solid var(--rule);
     }
 
-    .brand { color: var(--grove); border: none; }
-    .brand-seal { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--terracotta); margin-right: 0.6rem; }
+    .brand { display: inline-flex; flex-wrap: wrap; align-items: center; min-height: 44px; color: var(--grove); border: none; }
+    .brand-seal { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--terracotta); margin-right: 0.6rem; }
     .brand-name { font-family: var(--display); font-size: 1.02rem; }
-    .mast a.back { border: none; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .mast a.back { display: inline-flex; align-items: center; min-height: 44px; border: none; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
     .mast a.back:hover { color: var(--terracotta); }
 
     .doc-head { padding: clamp(2rem, 6vw, 3.2rem) 0 1.4rem; border-bottom: 1px solid var(--rule); }
-    .doc-eyebrow { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--terracotta); }
+    .doc-eyebrow { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--terracotta); }
     .doc-title { font-family: var(--display); font-weight: 400; font-size: clamp(2rem, 6vw, 2.8rem); margin: 0.4rem 0 0.3rem; color: var(--grove-lo); }
     .doc-sub { margin: 0 0 0.8rem; color: var(--muted); }
     .doc-meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--oil-lo); }
 
-    .lang-row { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1rem; font-size: 0.8rem; }
-    .lang-row a { border: 1px solid var(--rule); border-radius: 3px; padding: 0.15rem 0.6rem; color: var(--muted); }
+    .lang-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; font-size: 0.8rem; }
+    .lang-row a { display: inline-flex; align-items: center; min-height: 44px; border: 1px solid var(--rule); border-radius: 3px; padding: 0 0.75rem; color: var(--muted); }
     .lang-row a:hover { color: var(--terracotta); border-color: var(--terracotta); }
     .lang-row .active { background: var(--grove); color: var(--stone-hi); border-color: var(--grove); }
 
@@ -120,10 +120,11 @@
 
     .ornament { text-align: center; color: var(--oil-lo); padding: 1.6rem 0; letter-spacing: 0.6em; }
 
-    .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.8rem 1.5rem; padding: 1.2rem 0 2rem; border-top: 1px solid var(--rule); font-size: 0.85rem; color: var(--muted); }
+    .footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.3rem 1.5rem; padding: 1.2rem 0 2rem; border-top: 1px solid var(--rule); font-size: 0.85rem; color: var(--muted); }
     .footer a { border: none; color: var(--muted); }
     .footer a:hover { color: var(--terracotta); }
-    .footer-links { display: flex; gap: 1.2rem; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+    .footer-links a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
     @media (max-width: 359px) {
       .doc-body section > div { min-width: 0; }
       .email-reveal { max-width: 100%; padding: 0.55rem 0.8rem; overflow-wrap: anywhere; }
