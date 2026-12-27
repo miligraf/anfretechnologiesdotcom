@@ -98,7 +98,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "스페셜티 커피와 상위 구매자에게 가는 길",
+        "name": "스페셜티 커피를 만들고 상위 구매자에게 파는 법",
         "item": "https://anfretechnologies.com/apps/coffee-grower-sim/specialty-coffee.ko.html"
       }
     ]
@@ -143,10 +143,10 @@
       },
       {
         "@type": "Question",
-        "name": "약한 로트가 농장에 해가 되나요?",
+        "name": "점수가 낮은 로트가 농장에 해가 되나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "네. 75점 미만인 로트는 시장 기준가보다 싸게 팔리고 평판이 5 깎입니다."
+          "text": "네. 75점 미만인 로트는 시장 기준가보다 싸게 팔리고 평판이 5점 깎입니다."
         }
       },
       {
@@ -154,7 +154,7 @@
         "name": "시장 정보는 무엇을 알려 주나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "올해 평소 가격보다 가장 많이 주는 구매자가 누구인지 알려 줍니다. 무료 확인은 수확마다 한 번입니다. 전 지역 번들이 있으면 네 구매자가 모두 보입니다."
+          "text": "올해 평소 가격에 가장 많이 얹어 주는 구매자가 누구인지 알려 줍니다. 무료 확인은 수확마다 한 번입니다. 전 지역 번들이 있으면 네 구매자가 모두 보입니다."
         }
       }
     ]
@@ -821,7 +821,7 @@
     <section class="hero guide-hero" aria-labelledby="hero-title">
       <div>
         <span class="hero-eyebrow">현장 가이드 · 점수와 구매자</span>
-        <h1 class="hero-title" id="hero-title">스페셜티 커피와 상위 구매자에게 가는 길</h1>
+        <h1 class="hero-title" id="hero-title">스페셜티 커피를 만들고 상위 구매자에게 파는 법</h1>
         <p class="hero-lede">Coffee Farm Sim에서는 100점 만점에 80점부터 스페셜티 커피입니다. 상위 구매자는 더 많은 것을 바랍니다. 스페셜티 수출업체는 86.5점과 평판 25, 직거래 로스터는 88점과 평판 50을 요구합니다.</p>
       </div>
       <figure class="plate">
@@ -834,10 +834,10 @@
       <ul>
           <li><a href="#grades">점수의 가치</a></li>
           <li><a href="#buyers">구매자마다 요구하는 것</a></li>
-          <li><a href="#varieties">상한은 품종이 정합니다</a></li>
-          <li><a href="#care">수확 전에 얻는 점수</a></li>
+          <li><a href="#varieties">품종마다 노릴 수 있는 점수</a></li>
+          <li><a href="#care">가공 전에 얻는 점수</a></li>
           <li><a href="#process">가공과 건조</a></li>
-          <li><a href="#rain">말리는 로트에 내리는 비</a></li>
+          <li><a href="#rain">건조 중에 내리는 비</a></li>
           <li><a href="#questions">궁금한 점</a></li>
       </ul>
     </nav>
@@ -852,13 +852,13 @@
     <div class="prose">
       <p>커핑 테이블은 향부터 단맛까지 열 가지 항목에 점수를 매겨 더합니다. 그 합계가 로트의 등급을 정합니다. 가격, 국제 시세 변동을 얼마나 받는지, 판매 뒤 평판이 어떻게 바뀌는지가 모두 등급에 달려 있습니다.</p>
       <table class="gt">
-        <thead><tr><th scope="col">등급</th><th scope="col">점수</th><th scope="col">시장 기준가 대비 가격</th><th scope="col">국제 시세 변동 반영</th><th scope="col">판매 한 번의 평판 변화</th></tr></thead>
+        <thead><tr><th scope="col">등급</th><th scope="col">점수</th><th scope="col">시장 기준가 대비 가격</th><th scope="col">국제 시세 변동 반영률</th><th scope="col">판매 1회당 평판 변화</th></tr></thead>
         <tbody>
-          <tr><th scope="row">탁월</th><td data-label="점수">90 이상</td><td data-label="시장 기준가 대비 가격">2.1배</td><td data-label="국제 시세 변동 반영">0%</td><td data-label="판매 한 번의 평판 변화">+20 이상</td></tr>
-          <tr><th scope="row">우수</th><td data-label="점수">85–89.9</td><td data-label="시장 기준가 대비 가격">1.6배</td><td data-label="국제 시세 변동 반영">30%</td><td data-label="판매 한 번의 평판 변화">+14 이상</td></tr>
-          <tr><th scope="row">스페셜티</th><td data-label="점수">80–84.9</td><td data-label="시장 기준가 대비 가격">1.25배</td><td data-label="국제 시세 변동 반영">60%</td><td data-label="판매 한 번의 평판 변화">+8 이상</td></tr>
-          <tr><th scope="row">커머셜</th><td data-label="점수">75–79.9</td><td data-label="시장 기준가 대비 가격">1배</td><td data-label="국제 시세 변동 반영">100%</td><td data-label="판매 한 번의 평판 변화">+3</td></tr>
-          <tr><th scope="row">등급 미달</th><td data-label="점수">75 미만</td><td data-label="시장 기준가 대비 가격">0.85배</td><td data-label="국제 시세 변동 반영">100%</td><td data-label="판매 한 번의 평판 변화">−5</td></tr>
+          <tr><th scope="row">탁월</th><td data-label="점수">90 이상</td><td data-label="시장 기준가 대비 가격">2.1배</td><td data-label="국제 시세 변동 반영률">0%</td><td data-label="판매 1회당 평판 변화">+20 이상</td></tr>
+          <tr><th scope="row">우수</th><td data-label="점수">85–89.9</td><td data-label="시장 기준가 대비 가격">1.6배</td><td data-label="국제 시세 변동 반영률">30%</td><td data-label="판매 1회당 평판 변화">+14 이상</td></tr>
+          <tr><th scope="row">스페셜티</th><td data-label="점수">80–84.9</td><td data-label="시장 기준가 대비 가격">1.25배</td><td data-label="국제 시세 변동 반영률">60%</td><td data-label="판매 1회당 평판 변화">+8 이상</td></tr>
+          <tr><th scope="row">커머셜</th><td data-label="점수">75–79.9</td><td data-label="시장 기준가 대비 가격">1배</td><td data-label="국제 시세 변동 반영률">100%</td><td data-label="판매 1회당 평판 변화">+3</td></tr>
+          <tr><th scope="row">등급 미달</th><td data-label="점수">75 미만</td><td data-label="시장 기준가 대비 가격">0.85배</td><td data-label="국제 시세 변동 반영률">100%</td><td data-label="판매 1회당 평판 변화">−5</td></tr>
         </tbody>
       </table>
       <p>국제 시세는 첫해에는 변동이 없고 그 뒤로는 해마다 바뀔 수 있습니다. 커머셜 로트는 오르든 내리든 변동을 그대로 받습니다. 탁월 로트는 가격이 따로 매겨집니다.</p>
@@ -877,8 +877,8 @@
       <table class="gt">
         <thead><tr><th scope="col">구매자</th><th scope="col">품질</th><th scope="col">평판</th><th scope="col">대금 지급</th><th scope="col">보너스</th></tr></thead>
         <tbody>
-          <tr><th scope="row">지역 구매자</th><td data-label="품질">무관</td><td data-label="평판">불필요</td><td data-label="대금 지급">즉시 결제</td><td data-label="보너스">–</td></tr>
-          <tr><th scope="row">재배자 협동조합</th><td data-label="품질">무관</td><td data-label="평판">불필요</td><td data-label="대금 지급">즉시 결제</td><td data-label="보너스">대량 로트</td></tr>
+          <tr><th scope="row">지역 구매자</th><td data-label="품질">무관</td><td data-label="평판">없음</td><td data-label="대금 지급">즉시 결제</td><td data-label="보너스">–</td></tr>
+          <tr><th scope="row">재배자 협동조합</th><td data-label="품질">무관</td><td data-label="평판">없음</td><td data-label="대금 지급">즉시 결제</td><td data-label="보너스">대량 로트</td></tr>
           <tr><th scope="row">스페셜티 수출업체</th><td data-label="품질">86.5</td><td data-label="평판">25</td><td data-label="대금 지급">지금 판매액의 65%, 나머지는 1개월 후</td><td data-label="보너스">–</td></tr>
           <tr><th scope="row">직거래 로스터</th><td data-label="품질">88</td><td data-label="평판">50</td><td data-label="대금 지급">지금 판매액의 50%, 나머지는 2개월 후</td><td data-label="보너스">+15% 내추럴, 허니</td></tr>
         </tbody>
@@ -896,12 +896,12 @@
     <section id="varieties" aria-labelledby="varieties-title">
     <header class="section-head">
       <span class="section-head-num" aria-hidden="true">III.</span>
-      <h2 class="section-head-title" id="varieties-title">상한은 품종이 정합니다</h2>
+      <h2 class="section-head-title" id="varieties-title">품종마다 노릴 수 있는 점수</h2>
       <span class="section-head-tag">심기 전에</span>
     </header>
 
     <div class="prose">
-      <p>품종을 고를 때 게임은 잘 가꾼 농장이 낼 수 있는 점수를 어림하고, 그 점수로 팔 수 있는 가장 높은 구매자를 알려 줍니다.</p>
+      <p>품종을 고를 때 게임은 잘 가꾼 농장이 낼 수 있는 점수를 어림하고, 그 점수로 팔 수 있는 가장 높은 단계의 구매자를 알려 줍니다.</p>
       <table class="gt">
         <thead><tr><th scope="col">품종</th><th scope="col">재배 지역</th><th scope="col">예상 점수</th><th scope="col">팔 수 있는 구매자</th></tr></thead>
         <tbody>
@@ -918,15 +918,15 @@
     <section id="care" aria-labelledby="care-title">
     <header class="section-head">
       <span class="section-head-num" aria-hidden="true">IV.</span>
-      <h2 class="section-head-title" id="care-title">수확 전에 얻는 점수</h2>
+      <h2 class="section-head-title" id="care-title">가공 전에 얻는 점수</h2>
       <span class="section-head-tag">농장 돌보기</span>
     </header>
 
     <div class="prose">
       <ul>
         <li>그늘을 ‘많음’으로 두면 2.0점이 더해지고 수확이 8% 줄어듭니다.</li>
-        <li>건강한 나무, 비옥한 토양, 낮은 병해는 점수를 올립니다. 수분은 너무 적어도, 너무 많아도 점수를 깎습니다.</li>
-        <li>선별 수확을 하면 덜 익은 체리와 너무 익은 체리가 로트에 들어가지 않습니다.</li>
+        <li>건강한 나무, 비옥한 토양, 적은 병해는 점수를 올립니다. 수분은 너무 적어도, 너무 많아도 점수를 깎습니다.</li>
+        <li>선별 수확은 익은 체리만 땁니다. 다만 나중에 훑어 따기를 하면 덜 익은 체리와 너무 익은 체리도 로트에 들어갑니다.</li>
         <li>품질 연구소 &amp; 교육은 모든 로트에 티어 I에서 0.3점, 티어 II에서 0.7점, 티어 III에서 1.0점을 더합니다.</li>
       </ul>
     </div>
@@ -946,16 +946,16 @@
         <thead><tr><td></td><th scope="col">워시드</th><th scope="col">내추럴</th><th scope="col">허니</th></tr></thead>
         <tbody>
           <tr><th scope="row">가공 자체</th><td data-label="워시드">+2.0</td><td data-label="내추럴">+1.5</td><td data-label="허니">+3.0</td></tr>
-          <tr><th scope="row">남는 양</th><td data-label="워시드">95%</td><td data-label="내추럴">105%</td><td data-label="허니">98%</td></tr>
+          <tr><th scope="row">가공 후 수확량</th><td data-label="워시드">95%</td><td data-label="내추럴">105%</td><td data-label="허니">98%</td></tr>
           <tr><th scope="row">스탠더드 아라비카</th><td data-label="워시드">+1.5</td><td data-label="내추럴">+1.0</td><td data-label="허니">+1.0</td></tr>
           <tr><th scope="row">고지대 아라비카</th><td data-label="워시드">+2.0</td><td data-label="내추럴">+0.5</td><td data-label="허니">+1.5</td></tr>
           <tr><th scope="row">로부스타</th><td data-label="워시드">0</td><td data-label="내추럴">+2.0</td><td data-label="허니">+0.5</td></tr>
           <tr><th scope="row">실험용 마이크로랏</th><td data-label="워시드">+1.0</td><td data-label="내추럴">+2.5</td><td data-label="허니">+3.0</td></tr>
         </tbody>
       </table>
-      <p>워시드와 허니는 점수를 82점에 가깝게 끌어당기기도 합니다. 약한 로트는 올리고 강한 로트는 내립니다. 내추럴은 반대입니다.</p>
-      <p class="worked"><strong>계산 예.</strong> 고지대 아라비카 로트가 나무에서 86.0점으로 나왔다고 합시다. 게임이 최적 조합으로 표시하는 워시드를 고르면 89.5점이 됩니다. 허니를 고르면 90.2점으로 탁월 등급에 들어갑니다. 조합 보너스는 더 작지만 가공 자체가 더하는 점수가 더 크기 때문입니다. 비를 맞지 않고 건조대에서 말리면 두 로트는 92.5점과 92.7점이 됩니다. 직거래 로스터는 허니 로트에 15%를 더 줍니다. 그러니 ‘최적 조합’ 표시만 보지 말고 예상 점수도 함께 보세요.</p>
-      <p>건조도 같은 방식입니다. 건조 방법 자체의 점수에 가공에 따른 보너스가 더해집니다.</p>
+      <p>워시드와 허니는 점수를 82점에 가깝게 끌어당기기도 합니다. 점수가 낮은 로트는 올리고 높은 로트는 내립니다. 내추럴은 반대입니다.</p>
+      <p class="worked"><strong>계산 예.</strong> 고지대 아라비카 로트가 나무에서 86.0점으로 나왔다고 합시다. 게임이 최적 조합으로 표시하는 워시드를 고르면 82점 쪽으로 당기는 효과까지 더해 89.5점이 됩니다. 허니를 고르면 90.2점으로 탁월 등급에 들어갑니다. 조합 보너스는 더 작지만 가공 자체가 더하는 점수가 더 크기 때문입니다. 비를 맞지 않고 건조대에서 말리면 워시드는 92.5점, 허니는 92.7점이 됩니다. 직거래 로스터는 허니 로트에 15%를 더 줍니다. 그러니 ‘최적 조합’ 표시만 보지 말고 예상 점수도 함께 보세요.</p>
+      <p>건조도 같은 방식입니다. 건조 방법 자체의 점수에 가공에 따라 점수가 더해지거나 빠집니다.</p>
       <table class="gt">
         <thead><tr><th scope="col">건조</th><th scope="col">건조 자체</th><th scope="col">워시드</th><th scope="col">내추럴</th><th scope="col">허니</th></tr></thead>
         <tbody>
@@ -975,12 +975,12 @@
     <section id="rain" aria-labelledby="rain-title">
     <header class="section-head">
       <span class="section-head-num" aria-hidden="true">VI.</span>
-      <h2 class="section-head-title" id="rain-title">말리는 로트에 내리는 비</h2>
+      <h2 class="section-head-title" id="rain-title">건조 중에 내리는 비</h2>
       <span class="section-head-tag">날씨 위험</span>
     </header>
 
     <div class="prose">
-      <p>비가 올 확률은 지역의 수확철 날씨에 따라 다릅니다.</p>
+      <p>로트가 비를 맞을 확률은 지역의 수확 달과 말리는 장소에 따라 다릅니다.</p>
       <table class="gt">
         <thead><tr><th scope="col">지역</th><th scope="col">파티오 건조</th><th scope="col">건조대</th></tr></thead>
         <tbody>
@@ -1020,12 +1020,12 @@
         <p>직거래 로스터에게 로트를 하나 이상 팔고, 주로 선별 수확으로 따세요. 마지막 칭호는 거래한 최고 단계의 구매자와 수확 방식에 따라 정해집니다.</p>
       </details>
       <details>
-        <summary>약한 로트가 농장에 해가 되나요?</summary>
-        <p>네. 75점 미만인 로트는 시장 기준가보다 싸게 팔리고 평판이 5 깎입니다.</p>
+        <summary>점수가 낮은 로트가 농장에 해가 되나요?</summary>
+        <p>네. 75점 미만인 로트는 시장 기준가보다 싸게 팔리고 평판이 5점 깎입니다.</p>
       </details>
       <details>
         <summary>시장 정보는 무엇을 알려 주나요?</summary>
-        <p>올해 평소 가격보다 가장 많이 주는 구매자가 누구인지 알려 줍니다. 무료 확인은 수확마다 한 번입니다. 전 지역 번들이 있으면 네 구매자가 모두 보입니다.</p>
+        <p>올해 평소 가격에 가장 많이 얹어 주는 구매자가 누구인지 알려 줍니다. 무료 확인은 수확마다 한 번입니다. 전 지역 번들이 있으면 네 구매자가 모두 보입니다.</p>
       </details>
     </div>
     </section>
