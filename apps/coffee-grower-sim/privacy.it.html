@@ -50,6 +50,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,0..100&family=Source+Sans+3:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
 
   <style>
+    @font-face {
+      font-family: "Fraunces Fallback";
+      font-style: normal;
+      src: local("Georgia");
+      size-adjust: 77%;
+      ascent-override: 127%;
+      descent-override: 34%;
+      line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Fraunces Fallback";
+      font-style: italic;
+      src: local("Georgia Italic"), local("Georgia-Italic");
+      size-adjust: 100%;
+      ascent-override: 98%;
+      descent-override: 26%;
+      line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Source Sans Fallback";
+      src: local("Arial"), local("ArialMT");
+      size-adjust: 93%;
+      ascent-override: 110%;
+      descent-override: 43%;
+      line-gap-override: 0%;
+    }
+
     :root {
       --paper: #F6EFE2;
       --paper-hi: #FBF6EA;
@@ -63,8 +90,8 @@
       --cherry-ink: #A64319;
       --rule: rgba(60, 36, 21, 0.18);
       --rule-soft: rgba(60, 36, 21, 0.1);
-      --display: "Fraunces", "Iowan Old Style", "Palatino", serif;
-      --body: "Source Sans 3", -apple-system, system-ui, sans-serif;
+      --display: "Fraunces", "Fraunces Fallback", "Iowan Old Style", "Palatino", serif;
+      --body: "Source Sans 3", "Source Sans Fallback", -apple-system, system-ui, sans-serif;
       color-scheme: light;
     }
 
