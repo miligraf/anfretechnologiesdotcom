@@ -27,6 +27,29 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Source+Sans+3:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
 
   <style>
+    @font-face {
+      font-family: "Cormorant Fallback";
+      src: local("Times New Roman"), local("TimesNewRomanPSMT");
+      size-adjust: 96.7%; ascent-override: 95.6%; descent-override: 29.7%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Cormorant Fallback";
+      font-style: italic;
+      src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT");
+      size-adjust: 87.8%; ascent-override: 105.2%; descent-override: 32.7%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Source Sans Fallback";
+      src: local("Arial"), local("ArialMT");
+      size-adjust: 92.7%; ascent-override: 110.5%; descent-override: 43.1%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Source Sans Fallback";
+      font-weight: 600 700;
+      src: local("Arial Bold"), local("Arial-BoldMT");
+      size-adjust: 90.5%; ascent-override: 113.1%; descent-override: 44.2%; line-gap-override: 0%;
+    }
+
     :root {
       --parchment: #F2EADB;
       --parchment-hi: #F9F3E5;
@@ -42,8 +65,8 @@
       --rule: rgba(90, 23, 33, 0.22);
       --rule-soft: rgba(90, 23, 33, 0.1);
       --rule-gold: rgba(181, 138, 58, 0.45);
-      --display: "Cormorant Garamond", "Garamond", "Hoefler Text", serif;
-      --body: "Source Sans 3", -apple-system, system-ui, sans-serif;
+      --display: "Cormorant Garamond", "Cormorant Fallback", "Garamond", "Hoefler Text", serif;
+      --body: "Source Sans 3", "Source Sans Fallback", -apple-system, system-ui, sans-serif;
       color-scheme: light;
     }
 

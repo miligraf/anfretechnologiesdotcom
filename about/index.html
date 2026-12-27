@@ -133,6 +133,29 @@
   </script>
 
   <style>
+    @font-face {
+      font-family: "Instrument Fallback";
+      src: local("Times New Roman"), local("TimesNewRomanPSMT");
+      size-adjust: 82.7%; ascent-override: 119.7%; descent-override: 37.5%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Instrument Fallback";
+      font-style: italic;
+      src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT");
+      size-adjust: 87%; ascent-override: 113.8%; descent-override: 35.6%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Source Sans Fallback";
+      src: local("Arial"), local("ArialMT");
+      size-adjust: 92.2%; ascent-override: 111.1%; descent-override: 43.3%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Source Sans Fallback";
+      font-weight: 600 700;
+      src: local("Arial Bold"), local("Arial-BoldMT");
+      size-adjust: 85%; ascent-override: 120%; descent-override: 47.1%; line-gap-override: 0%;
+    }
+
     :root {
       --paper: #F3EDE0;
       --paper-hi: #FAF5E9;
@@ -146,8 +169,8 @@
       --ochre-text: #7A4F17;
       --rule: rgba(26, 24, 18, 0.16);
       --rule-soft: rgba(26, 24, 18, 0.08);
-      --display: "Instrument Serif", "Hoefler Text", "Palatino", serif;
-      --body: "Source Sans 3", -apple-system, system-ui, sans-serif;
+      --display: "Instrument Serif", "Instrument Fallback", "Hoefler Text", "Palatino", serif;
+      --body: "Source Sans 3", "Source Sans Fallback", -apple-system, system-ui, sans-serif;
       --max: 1200px;
       color-scheme: light;
     }
@@ -319,7 +342,7 @@
       color: var(--ink);
       margin: 1.25rem 0 0;
       text-wrap: balance;
-      max-width: 14ch;
+      max-width: 6.44em;
     }
 
     .hero-title em {
