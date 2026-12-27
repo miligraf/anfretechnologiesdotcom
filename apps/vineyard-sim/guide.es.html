@@ -116,7 +116,7 @@
         "name": "¿Qué campaña juego primero?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La Rápida. Tiene las mismas temporadas, vendimia, cava y compradores que las campañas largas, en 5 cosechas. Arco completo tiene 20 cosechas, así que te da más tiempo para llegar a todos los compradores y completar las mejoras."
+          "text": "La Rápida. En 5 cosechas tienes las mismas temporadas, la misma vendimia, la misma cava y los mismos compradores que en las campañas largas. Arco completo tiene 20 cosechas, así que te da más tiempo para llegar a todos los compradores y completar las mejoras."
         }
       },
       {
@@ -124,7 +124,7 @@
         "name": "¿Cómo hago mejor vino?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Empieza por el Informe de cosecha que sale después de cada venta: te dice qué pérdida te costó más calidad. Las más comunes son la uva recogida demasiado pronto o demasiado tarde, el mal tiempo, la enfermedad y las vides débiles o secas. Luego elige la fermentación que va con la uva. La calidad del vino llega como máximo a 98."
+          "text": "Empieza por el Informe de cosecha que aparece después de cada venta: si no quedas primero, te dice qué te hizo perder más puntos de calidad. Las causas más comunes son vendimiar demasiado pronto o demasiado tarde, el mal tiempo, la enfermedad y las vides débiles o secas. Luego elige la fermentación que mejor vaya con la uva. La calidad del vino llega como máximo a 98."
         }
       },
       {
@@ -132,7 +132,7 @@
         "name": "¿Qué calidad necesito para Reserva y Grand Cru?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Por debajo de 78 es Vino de mesa; de 78 a 83, Regional; de 84 a 89, Reserva, y con 90 o más, Grand Cru. Con cada categoría el precio da un salto claro, así que el punto que te hace subir de categoría vale mucho más que cualquier otro."
+          "text": "Por debajo de 78 es Vino de mesa; de 78 a 83, Regional; de 84 a 89, Reserva, y con 90 o más, Grand Cru. El precio sube mucho con cada categoría, así que un punto que te hace subir de categoría vale mucho más que uno que te mantiene en la misma."
         }
       },
       {
@@ -148,7 +148,7 @@
         "name": "¿Planto la misma uva en los dos bloques?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Dos uvas tintas distintas te dan más opciones: puedes mezclarlas o hacer dos vinos. En Marlborough no se puede mezclar, pero el Pinot Noir madura un mes antes que el Sauvignon Blanc, así que puedes vendimiar un bloque en el mes 10 y el otro en el mes 11."
+          "text": "Dos uvas tintas distintas, salvo el Pinot Noir, te dan más opciones: puedes mezclarlas o hacer dos vinos. En Marlborough no se puede mezclar, pero el Pinot Noir madura un mes antes que el Sauvignon Blanc, así que puedes vendimiar un bloque en el mes 10 y el otro en el mes 11."
         }
       },
       {
@@ -156,7 +156,7 @@
         "name": "¿Qué hago primero en cada turno?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Mira el indicador más débil de la pizarra: agua, salud de las vides, suelo o enfermedad. Solo puedes regar en verano, y la enfermedad se frena mejor en primavera. Cuando los cuatro estén bien, invierte en calidad con la Poda en vara en invierno o la Vendimia en verde en verano."
+          "text": "Busca el peor de los cuatro indicadores: agua, salud de las vides, suelo o enfermedad. Solo puedes regar en verano, y la enfermedad se frena mejor en primavera. Cuando los cuatro estén bien, invierte en calidad con la Poda en vara en invierno o la Vendimia en verde en verano."
         }
       }
     ]
@@ -710,7 +710,7 @@
     <main id="main" tabindex="-1">
     <header class="lede">
       <h1 class="lede-title">Cómo jugar a Vineyard Sim</h1>
-      <p class="lede-text">Un año en Vineyard Sim son tres temporadas de trabajo en la viña y, al final, una vendimia. En la temporada de vendimia recoges la uva, haces el vino y lo vendes. Esta guía recorre el primer año y te muestra qué cambia en el segundo.</p>
+      <p class="lede-text">Un año en Vineyard Sim son tres temporadas de trabajo en la viña y, al final, una vendimia. En la temporada de vendimia recoges la uva, haces el vino y lo vendes o lo guardas para añejarlo. Esta guía recorre el primer año y te muestra qué cambia en el segundo.</p>
       <p class="lede-note">Escrito para la versión 1.12 del juego. Una actualización puede cambiar los números.</p>
       <nav class="toc" aria-label="En esta página">
         <a href="#start">Antes de empezar</a>
@@ -730,19 +730,19 @@
         <span class="section-head-tag">Región, uvas, duración</span>
       </header>
       <div class="body">
-        <p>La región decide tres cosas: las uvas que puedes plantar, el clima y un peligro propio. Cada peligro tiene su protección, que puedes comprar en la temporada en que amenaza.</p>
+        <p>La región determina tres cosas: las variedades de uva que puedes plantar, el clima y un peligro propio de la zona. Para cada peligro hay una protección que puedes comprar en la temporada en que puede aparecer. El primer año no hay granizo, heladas ni humo, pero sí puede haber podredumbre.</p>
         <table class="tbl">
           <caption>Las cuatro regiones</caption>
           <thead><tr><th scope="col">Región</th><th scope="col">Dificultad</th><th scope="col">Uvas</th><th scope="col">Peligro</th><th scope="col">Su protección</th></tr></thead>
           <tbody>
             <tr><th scope="row">Mendoza (gratis)</th><td data-label="Dificultad">Fácil</td><td data-label="Uvas">Malbec, Syrah, Cabernet Sauvignon</td><td data-label="Peligro">Granizo, del verano a la vendimia</td><td data-label="Su protección">Malla antigranizo</td></tr>
             <tr><th scope="row">Marlborough (gratis)</th><td data-label="Dificultad">Media</td><td data-label="Uvas">Sauvignon Blanc, Pinot Noir</td><td data-label="Peligro">Heladas de primavera</td><td data-label="Su protección">Protección contra heladas</td></tr>
-            <tr><th scope="row">Napa Valley (compra opcional)</th><td data-label="Dificultad">Media</td><td data-label="Uvas">Cabernet Sauvignon, Syrah, Pinot Noir, Sauvignon Blanc</td><td data-label="Peligro">Humo de incendios, de fines del verano a la vendimia</td><td data-label="Su protección">Cubierta antihumo</td></tr>
+            <tr><th scope="row">Napa Valley (compra opcional)</th><td data-label="Dificultad">Media</td><td data-label="Uvas">Cabernet Sauvignon, Syrah, Pinot Noir, Sauvignon Blanc</td><td data-label="Peligro">Humo de incendios forestales, de fines del verano a la vendimia</td><td data-label="Su protección">Cubierta antihumo</td></tr>
             <tr><th scope="row">Toscana (compra opcional)</th><td data-label="Dificultad">Difícil</td><td data-label="Uvas">Sangiovese, Cabernet Sauvignon, Syrah</td><td data-label="Peligro">Podredumbre, si llueve fuerte durante la vendimia</td><td data-label="Su protección">Escudo antipodredumbre</td></tr>
           </tbody>
         </table>
-        <p><strong>Para tu primera partida, elige Mendoza y Malbec.</strong> El juego marca los dos como «Fácil». Luego te sugiere Cabernet Sauvignon para el segundo bloque, y es buena idea: de todas las parejas que puedes mezclar, Malbec con Cabernet Sauvignon es la que más calidad gana.</p>
-        <p>Por último, elige cuánto dura la finca: Rápida (5 cosechas), Arco completo (20 cosechas) o Sin fin. Después no se puede cambiar. La Rápida alcanza para añejar un vino dos años y llegar a venderlo.</p>
+        <p><strong>Para tu primera partida, elige Mendoza y Malbec.</strong> El juego marca ambos como «Fácil». Empiezas con dos bloques de vides, cada uno con una variedad de uva. Para el segundo, el juego te sugiere Cabernet Sauvignon, y es una buena idea: de todas las combinaciones posibles, la mezcla de Malbec y Cabernet Sauvignon es la que más calidad gana.</p>
+        <p>Por último, elige cuánto durará tu partida: Rápida (5 cosechas), Arco completo (20 cosechas) o Sin fin. Cada cosecha equivale a un año. Después no podrás cambiar la duración. En la Rápida tienes tiempo para añejar un vino durante dos años y venderlo.</p>
       </div>
     </section>
 
@@ -753,25 +753,25 @@
         <span class="section-head-tag">Invierno, primavera, verano</span>
       </header>
       <div class="body">
-        <p>Cada temporada es un turno. Los tres primeros años eliges hasta dos acciones por temporada; desde el cuarto, hasta tres. Cuatro indicadores te dicen cómo va cada bloque: agua, salud de las vides, suelo y enfermedad. Entre los cuatro deciden cuánta uva recoges y qué tan buena es, así que mira primero el más débil.</p>
+        <p>Cada temporada es un turno. Los tres primeros años eliges hasta dos acciones por temporada; desde el cuarto, hasta tres. Cuatro indicadores te dicen cómo va cada bloque: agua, salud de las vides, suelo y enfermedad. Entre los cuatro deciden cuánta uva recoges y qué tan buena es, así que mira primero el que esté peor.</p>
         <ol class="steps">
           <li>
             <div class="step-when">Invierno · meses 1–3</div>
             <h3 class="step-name">Dormancia</h3>
-            <p>Las vides descansan. La Poda en vara mejora la salud de las vides y además suma calidad en la vendimia. La Enmienda de suelo nutre la tierra. El Trabajo de bodega rebaja un poco el almacenaje del año siguiente.</p>
+            <p>Las vides descansan. La Poda en vara mejora la salud de las vides y además suma calidad en la vendimia. La Enmienda de suelo nutre la tierra. El Trabajo de bodega reduce un poco el costo de almacenaje del año siguiente.</p>
           </li>
           <li>
             <div class="step-when">Primavera · meses 4–6</div>
             <h3 class="step-name">Brotación</h3>
-            <p>Mantén a raya la enfermedad. La Fumigación contra enfermedades es lo que más la baja. El Manejo del follaje también la baja y mejora la salud de las vides. «Replantar vides débiles» recupera las vides agotadas, pero te cuesta parte de la uva de este año.</p>
+            <p>Mantén a raya la enfermedad. La Fumigación contra enfermedades es la acción que más reduce el nivel de enfermedad. El Manejo del follaje también lo reduce y mejora la salud de las vides. «Replantar vides débiles» recupera las vides agotadas, pero te cuesta parte de la vendimia de este año.</p>
           </li>
           <li>
             <div class="step-when">Verano · meses 7–9</div>
             <h3 class="step-name">Envero</h3>
-            <p>Revisa primero el agua: esta es la única temporada en que puedes regar. La Vendimia en verde quita parte de la fruta para que el resto mejore. El Deshoje y el Control de plagas bajan la enfermedad.</p>
+            <p>Revisa primero el agua: esta es la única temporada en que puedes regar. Con la Vendimia en verde retiras parte de los racimos para mejorar la calidad de los que quedan. El Deshoje y el Control de plagas reducen el nivel de enfermedad.</p>
           </li>
         </ol>
-        <p>¿Nada vale lo que cuesta este turno? En invierno puedes descansar, y en primavera o verano puedes no hacer nada. Pero no dejes pasar así la primavera y también el verano: tras tres meses inactivos seguidos, las vides pierden salud y suelo, y la enfermedad sube.</p>
+        <p>¿No hay nada en lo que valga la pena gastar este turno? En invierno puedes descansar y en primavera o verano puedes no hacer nada. Pero no pases la primavera y el verano sin hacer nada: tras tres meses seguidos de inactividad, empeoran la salud de las vides y el estado del suelo, y aumenta la enfermedad.</p>
       </div>
     </section>
 
@@ -787,14 +787,14 @@
           <figcaption>Cada opción muestra la calidad que puedes esperar.</figcaption>
         </figure>
         <div class="text">
-        <p>En cada mes de la vendimia decides bloque por bloque: recoger la uva o dejarla colgar un mes más. El azúcar, que se mide en <a href="glossary.es.html#brix">grados Brix</a>, te dice en qué punto está.</p>
+        <p>Cada mes de la vendimia decides qué hacer en cada bloque: recoger la uva o dejarla en la vid un mes más. El contenido de azúcar, que se mide en <a href="glossary.es.html#brix">grados Brix</a>, te indica qué tan madura está la uva.</p>
         <ul>
           <li><strong>Verde</strong>, por debajo de 23,5 °Brix: sin bono de madurez.</li>
           <li><strong>Madura</strong>, de 23,5 a 26,5 °Brix: +3 de calidad. Es el momento de vendimiar.</li>
           <li><strong>Sobremadura</strong>, por encima de 26,5 °Brix: solo +0,5 de calidad.</li>
         </ul>
-        <p>En un bloque con agua normal, el Pinot Noir está maduro en el mes 10 y las otras cinco uvas en el mes 11. En el mes 12 las seis ya están sobremaduras. Los bloques secos maduran antes, y los muy húmedos, después.</p>
-        <p>Esperar tiene un precio: la lluvia y el calor pueden quitarte calidad antes de vendimiar. Cada opción de la pantalla ya tiene en cuenta ese riesgo. Si esperar solo suma una fracción de punto, vendimia ahora: te quedas con la calidad que ves. Lo que siga colgado en el mes 12 hay que recogerlo sí o sí.</p>
+        <p>En un bloque con un nivel normal de agua, el Pinot Noir madura en el mes 10 y las otras cinco variedades en el mes 11. En el mes 12 las seis ya están sobremaduras. Las uvas maduran antes en los bloques secos y después en los muy húmedos.</p>
+        <p>Esperar tiene un precio: la lluvia y el calor pueden quitarte calidad antes de vendimiar. Cada opción de la pantalla ya tiene en cuenta ese riesgo. Si esperar solo suma una fracción de punto, vendimia ahora: te quedas con la calidad que ves. En el mes 12 tienes que recoger toda la uva que quede en las vides.</p>
         </div>
       </div>
     </section>
@@ -811,14 +811,14 @@
           <figcaption>Tres fermentaciones, tres recipientes.</figcaption>
         </figure>
         <div class="text">
-        <p>Cada lote de uva lleva una fermentación y un recipiente. Con la fermentación eliges cuánto arriesgas:</p>
+        <p>Para cada lote de uva eliges una fermentación, que convierte el jugo en vino, y un recipiente, donde se guarda. Con la fermentación eliges cuánto arriesgas:</p>
         <ul>
           <li><strong>En frío</strong> es la segura: suma poco y casi no varía. Va bien con Sauvignon Blanc y Pinot Noir.</li>
           <li><strong>En cálido</strong> suma más y varía más. Va bien con Cabernet Sauvignon, Malbec, Syrah y Sangiovese.</li>
           <li><strong>Levadura salvaje</strong> es una apuesta: de −2 a +8 de calidad, sea cual sea la uva.</li>
         </ul>
-        <p>Con el recipiente eliges cuánto esperas. El vino en <strong>acero inoxidable</strong> se vende este año. El vino en <strong>barricas de roble</strong> o en un <strong>huevo de concreto</strong> gana un poco de calidad y va a la cava, donde sube de valor y te cuesta almacenaje. El primer año conviene repartir: un bloque en acero inoxidable para pagar las cuentas y otro en la cava. En <a href="sell-or-age.es.html">Vender o añejar</a> te explicamos cuánto tiempo guardarlo.</p>
-        <p>También puedes mezclar dos bloques de uvas tintas distintas. La mezcla conserva todo el volumen de los dos y gana calidad, pero pagas una tarifa por kilo. El Pinot Noir y el Sauvignon Blanc nunca se mezclan.</p>
+        <p>El recipiente determina cuánto tiempo tendrás que esperar. El vino en <strong>acero inoxidable</strong> se vende este año. El vino en <strong>barricas de roble</strong> o en un <strong>huevo de concreto</strong> gana un poco de calidad y va a la cava, donde aumenta de valor, pero pagas por almacenarlo. El primer año conviene repartir: un bloque en acero inoxidable para pagar las cuentas y otro en la cava. La excepción es el Sauvignon Blanc: pierde valor al añejarse, así que véndelo recién hecho. En <a href="sell-or-age.es.html">Vender o añejar</a> te explicamos cuánto tiempo guardarlo.</p>
+        <p>También puedes mezclar dos bloques de uvas tintas distintas. La mezcla conserva todo el volumen de los dos y gana calidad, pero pagas una tarifa por kilo. Ni el Pinot Noir ni el Sauvignon Blanc se pueden mezclar con otras variedades.</p>
         </div>
       </div>
     </section>
@@ -830,9 +830,9 @@
         <span class="section-head-tag">Compradores y reputación</span>
       </header>
       <div class="body">
-        <p>Empiezas con 15 de reputación, así que la Tienda de vinos local es tu único comprador. Acepta cualquier vino. El Restaurante se abre con 25, el Club de Vinos con 50 y el Distribuidor Internacional con 70. La calidad mueve tu reputación: 85 o más la hace crecer, de 78 a 84 suma un poco y por debajo de 78 la baja.</p>
-        <p>La mayoría de los años, cada comprador pide un tipo de vino. Si le vendes uno que encaje, te paga un 15 % más. También te acerca a él: cada año que cumples el pedido de un comprador, la reputación que te exige baja 5 puntos, hasta tres veces.</p>
-        <p>Mira en la cava antes de confirmar. El dueño anterior te dejó una barrica de Cabernet Sauvignon que ya tiene un año y no paga almacenaje. Cuando llega tu primera venta, está en su ventana óptima. El juego te dice por cuánto se vende ahora y si otro año le sumaría algo.</p>
+        <p>Empiezas con 15 puntos de reputación, así que tu único comprador es la Tienda de vinos local. Acepta cualquier vino. El Restaurante se desbloquea con 25 puntos, el Club de Vinos con 50 y el Distribuidor Internacional con 70. La calidad del vino afecta tu reputación: con 85 puntos o más, sube; con 78 a 84, sube un poco, y con menos de 78, baja.</p>
+        <p>La mayoría de los años, cada comprador pide un tipo de vino. Si le vendes uno que cumpla con su pedido, te paga un 15 % más. También mejora tu relación con ese comprador: cada año que cumples su pedido, te exige 5 puntos menos de reputación, hasta tres veces.</p>
+        <p>Mira en la cava antes de confirmar. El dueño anterior te dejó una barrica de Cabernet Sauvignon con un año de añejamiento que puedes guardar gratis. Para tu primera venta, el vino ya está en su ventana óptima. El juego te dice por cuánto se vende ahora y si valdría más al cabo de otro año.</p>
         <p>El primer año te esperan tres contratos: uno de calidad, uno de volumen y uno por el pedido de un comprador. Ese año cuentan los tres. Si no cumples alguno, no te cuesta nada.</p>
       </div>
     </section>
@@ -849,12 +849,12 @@
           <figcaption>La finca, temporada a temporada.</figcaption>
         </figure>
         <div class="text">
-        <p>Después de la venta, el Informe de cosecha compara tu mejor vino con los de cinco fincas de tu región. Si no quedas primero, te dice qué fue lo que más calidad te costó. Luego, antes del invierno, se abre la pantalla de planificación, y con ella llegan cosas nuevas:</p>
+        <p>Después de la venta, el Informe de cosecha te muestra en qué puesto quedó tu mejor vino frente a los de otras cinco fincas de tu región. Si no quedas primero, te dice qué te hizo perder más puntos de calidad. Luego, antes del invierno, se abre la pantalla de planificación y llegan las novedades:</p>
         <ul>
-          <li><strong>Mejoras.</strong> Son cuatro, con tres niveles cada una: Riego por goteo, Estación meteorológica, Programa de barricas y Sala de cata. Puedes sumar como máximo dos niveles por invierno. El juego marca una como «Recomendado» cuando corrige lo que frenó tu última cosecha.</li>
+          <li><strong>Mejoras.</strong> Hay cuatro, con tres niveles cada una: Riego por goteo, Estación meteorológica, Programa de barricas y Sala de cata. Puedes sumar como máximo dos niveles por invierno. El juego muestra la etiqueta «Recomendado» en la mejora que resolvería el problema que afectó tu última cosecha.</li>
           <li><strong>Un solo contrato.</strong> Desde ahora eliges uno: ese paga el doble y los demás caducan.</li>
           <li><strong>Un tercer bloque.</strong> Puedes plantarlo cuando te alcance el dinero. Sus vides jóvenes dan poco los primeros años.</li>
-          <li><strong>El peligro de tu región.</strong> El primer año, el granizo, las heladas, el humo y la podredumbre te dejan en paz. Desde el segundo pueden golpear, y la protección evita el 75 % del daño.</li>
+          <li><strong>El peligro de tu región.</strong> El primer año, el granizo, las heladas y el humo te dejan en paz. A partir del segundo año pueden afectar tu viñedo. La podredumbre puede aparecer desde la primera vendimia. La protección evita el 75 % del daño.</li>
         </ul>
         <p>Guarda algo de efectivo. La pantalla de planificación muestra cuántos meses te duraría el dinero si no vendieras nada.</p>
         </div>
@@ -870,15 +870,15 @@
       <div class="faq">
         <details>
           <summary>¿Qué campaña juego primero?</summary>
-          <p>La Rápida. Tiene las mismas temporadas, vendimia, cava y compradores que las campañas largas, en 5 cosechas. Arco completo tiene 20 cosechas, así que te da más tiempo para llegar a todos los compradores y completar las mejoras.</p>
+          <p>La Rápida. En 5 cosechas tienes las mismas temporadas, la misma vendimia, la misma cava y los mismos compradores que en las campañas largas. Arco completo tiene 20 cosechas, así que te da más tiempo para llegar a todos los compradores y completar las mejoras.</p>
         </details>
         <details>
           <summary>¿Cómo hago mejor vino?</summary>
-          <p>Empieza por el Informe de cosecha que sale después de cada venta: te dice qué pérdida te costó más calidad. Las más comunes son la uva recogida demasiado pronto o demasiado tarde, el mal tiempo, la enfermedad y las vides débiles o secas. Luego elige la fermentación que va con la uva. La calidad del vino llega como máximo a 98.</p>
+          <p>Empieza por el Informe de cosecha que aparece después de cada venta: si no quedas primero, te dice qué te hizo perder más puntos de calidad. Las causas más comunes son vendimiar demasiado pronto o demasiado tarde, el mal tiempo, la enfermedad y las vides débiles o secas. Luego elige la fermentación que mejor vaya con la uva. La calidad del vino llega como máximo a 98.</p>
         </details>
         <details>
           <summary>¿Qué calidad necesito para Reserva y Grand Cru?</summary>
-          <p>Por debajo de 78 es Vino de mesa; de 78 a 83, Regional; de 84 a 89, Reserva, y con 90 o más, Grand Cru. Con cada categoría el precio da un salto claro, así que el punto que te hace subir de categoría vale mucho más que cualquier otro.</p>
+          <p>Por debajo de 78 es Vino de mesa; de 78 a 83, Regional; de 84 a 89, Reserva, y con 90 o más, Grand Cru. El precio sube mucho con cada categoría, así que un punto que te hace subir de categoría vale mucho más que uno que te mantiene en la misma.</p>
         </details>
         <details>
           <summary>¿Qué pasa si me quedo sin dinero?</summary>
@@ -886,11 +886,11 @@
         </details>
         <details>
           <summary>¿Planto la misma uva en los dos bloques?</summary>
-          <p>Dos uvas tintas distintas te dan más opciones: puedes mezclarlas o hacer dos vinos. En Marlborough no se puede mezclar, pero el Pinot Noir madura un mes antes que el Sauvignon Blanc, así que puedes vendimiar un bloque en el mes 10 y el otro en el mes 11.</p>
+          <p>Dos uvas tintas distintas, salvo el Pinot Noir, te dan más opciones: puedes mezclarlas o hacer dos vinos. En Marlborough no se puede mezclar, pero el Pinot Noir madura un mes antes que el Sauvignon Blanc, así que puedes vendimiar un bloque en el mes 10 y el otro en el mes 11.</p>
         </details>
         <details>
           <summary>¿Qué hago primero en cada turno?</summary>
-          <p>Mira el indicador más débil de la pizarra: agua, salud de las vides, suelo o enfermedad. Solo puedes regar en verano, y la enfermedad se frena mejor en primavera. Cuando los cuatro estén bien, invierte en calidad con la Poda en vara en invierno o la Vendimia en verde en verano.</p>
+          <p>Busca el peor de los cuatro indicadores: agua, salud de las vides, suelo o enfermedad. Solo puedes regar en verano, y la enfermedad se frena mejor en primavera. Cuando los cuatro estén bien, invierte en calidad con la Poda en vara en invierno o la Vendimia en verde en verano.</p>
         </details>
       </div>
     </section>
@@ -906,8 +906,8 @@
     <nav class="more" aria-labelledby="more-title">
       <h2 class="more-title" id="more-title">Más guías de Vineyard Sim</h2>
       <ul class="cards">
-        <li><a href="sell-or-age.es.html"><strong>Vender o añejar</strong><span>Cuánto tarda cada uva en llegar a su punto óptimo, cuánto cuesta el almacenaje y qué compradores pagan por la edad.</span></a></li>
-        <li><a href="glossary.es.html"><strong>Glosario</strong><span>Las palabras del vino que usa el juego, de Brix a vertical.</span></a></li>
+        <li><a href="sell-or-age.es.html"><strong>Vender o añejar</strong><span>Cuánto tarda el vino de cada variedad en llegar a su punto óptimo, cuánto cuesta guardarlo y qué compradores pagan más por un vino añejo.</span></a></li>
+        <li><a href="glossary.es.html"><strong>Glosario</strong><span>Los términos del vino que usa el juego, de Brix a vertical.</span></a></li>
       </ul>
     </nav>
     </main>
