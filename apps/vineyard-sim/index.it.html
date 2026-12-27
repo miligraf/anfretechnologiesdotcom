@@ -909,6 +909,16 @@
       margin: 0 0.5rem;
     }
 
+    /* ─── Guides ─────────────────────────────── */
+
+    .guides { padding: clamp(1.75rem, 4vw, 3rem) 0 0; }
+    .guides-title { font-family: var(--display); font-weight: 500; font-size: 1.6rem; line-height: 1.2; color: var(--burgundy); text-align: center; margin: 0 0 1rem; }
+    .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+    .cards a { display: block; height: 100%; padding: 1rem 1.15rem 1.1rem; background: var(--parchment-hi); border: 1px solid var(--rule); transition: border-color 200ms ease; }
+    .cards a:hover { border-color: var(--burgundy); }
+    .cards strong { display: block; font-family: var(--display); font-weight: 600; font-size: 1.3rem; line-height: 1.25; color: var(--burgundy); margin-bottom: 0.25rem; }
+    .cards span { display: block; line-height: 1.5; }
+
     /* ─── FAQ ─────────────────────────────── */
 
     .faq {
@@ -1379,6 +1389,15 @@
       <div class="cta-row">
         <a class="hero-cta" href="https://apps.apple.com/app/vineyard-sim/id6760923837?pt=128630411&amp;ct=app-vineyard-hero-it&amp;mt=8" target="_blank" rel="noopener" aria-label="Scarica su App Store — Vineyard Sim" data-app="vineyard-sim" data-placement="app-gameplay">Scarica su App&nbsp;Store <span aria-hidden="true">↗</span></a>
       </div>
+
+      <nav class="guides" aria-labelledby="guides-title">
+        <h3 class="guides-title" id="guides-title">Guide</h3>
+      <ul class="cards">
+        <li><a href="guide.it.html"><strong>Come si gioca</strong><span>Il primo anno, turno per turno, e cosa cambia nel secondo.</span></a></li>
+        <li><a href="sell-or-age.it.html"><strong>Vendere o tenere</strong><span>Quanto ci mette ogni uva ad arrivare al picco, quanto costa lo stoccaggio e quali acquirenti pagano l'invecchiamento.</span></a></li>
+        <li><a href="glossary.it.html"><strong>Glossario</strong><span>Le parole del vino usate nel gioco, da Brix a verticale.</span></a></li>
+      </ul>
+      </nav>
     </section>
 
     <div class="ornament-rule" aria-hidden="true"><span>◆ ◆ ◆</span></div>

@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vineyard Sim：ワインの売り時と寝かせ時</title>
+  <meta name="description" content="Vineyard Simでワインをいつ売り、いつ寝かせるか。品種ごとのピークまでの期間、保管費、熟成に高く払う買い手、バーティカルのしくみを解説します。">
+  <meta name="theme-color" content="#F2EADB">
+  <meta name="apple-itunes-app" content="app-id=6760923837">
+  <link rel="canonical" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.ja.html">
+  <link rel="alternate" hreflang="en" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.html">
+  <link rel="alternate" hreflang="de" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.de.html">
+  <link rel="alternate" hreflang="es" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.es.html">
+  <link rel="alternate" hreflang="fr" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.fr.html">
+  <link rel="alternate" hreflang="it" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.it.html">
+  <link rel="alternate" hreflang="pt" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.pt.html">
+  <link rel="alternate" hreflang="ja" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.ja.html">
+  <link rel="alternate" hreflang="ko" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.zh-Hans.html">
+  <link rel="alternate" hreflang="hi" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.hi.html">
+  <link rel="alternate" hreflang="x-default" href="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:site_name" content="Anfre Technologies LLC">
+  <meta property="og:title" content="Vineyard Sim：ワインの売り時と寝かせ時">
+  <meta property="og:description" content="Vineyard Simでワインをいつ売り、いつ寝かせるか。品種ごとのピークまでの期間、保管費、熟成に高く払う買い手、バーティカルのしくみを解説します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.ja.html">
+  <meta property="og:image" content="https://anfretechnologies.com/apps/vineyard-sim/region_napa.webp">
+  <meta property="og:image:width" content="1344">
+  <meta property="og:image:height" content="896">
+  <meta property="og:image:alt" content="黄金色の光に包まれたナパ・ヴァレーのぶどう畑と、糸杉が立ち並ぶワイナリー。">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vineyard Sim：ワインの売り時と寝かせ時">
+  <meta name="twitter:description" content="Vineyard Simでワインをいつ売り、いつ寝かせるか。品種ごとのピークまでの期間、保管費、熟成に高く払う買い手、バーティカルのしくみを解説します。">
+  <meta name="twitter:image" content="https://anfretechnologies.com/apps/vineyard-sim/region_napa.webp">
+  <meta name="twitter:image:alt" content="黄金色の光に包まれたナパ・ヴァレーのぶどう畑と、糸杉が立ち並ぶワイナリー。">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ワインの売り時と寝かせ時",
+    "description": "Vineyard Simでワインをいつ売り、いつ寝かせるか。品種ごとのピークまでの期間、保管費、熟成に高く払う買い手、バーティカルのしくみを解説します。",
+    "url": "https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.ja.html",
+    "mainEntityOfPage": "https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.ja.html",
+    "image": "https://anfretechnologies.com/apps/vineyard-sim/region_napa.webp",
+    "inLanguage": "ja",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
+    "about": {
+      "@type": "VideoGame",
+      "name": "Vineyard Sim: Wine Tycoon",
+      "url": "https://anfretechnologies.com/apps/vineyard-sim/index.ja.html",
+      "sameAs": "https://apps.apple.com/app/vineyard-sim/id6760923837"
+    },
+    "author": {
+      "@type": "Organization",
+      "@id": "https://anfretechnologies.com/#organization",
+      "name": "Anfre Technologies LLC",
+      "url": "https://anfretechnologies.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://anfretechnologies.com/#organization",
+      "name": "Anfre Technologies LLC",
+      "url": "https://anfretechnologies.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Anfre Technologies",
+        "item": "https://anfretechnologies.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Vineyard Sim",
+        "item": "https://anfretechnologies.com/apps/vineyard-sim/index.ja.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ワインの売り時と寝かせ時",
+        "item": "https://anfretechnologies.com/apps/vineyard-sim/sell-or-age.ja.html"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ステンレスタンクでワインを熟成できますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "いいえ。ステンレスタンクのワインは、造った年に売る必要があります。寝かせたいなら、醸造のときにオーク樽かコンクリートエッグを選びましょう。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "熟成すると品質の評点は上がりますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "いいえ。オークとコンクリートの点数が加わるのは、ワインを造るときです。その後の熟成で変わるのは買い手が払う価格で、評点ではありません。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ソーヴィニヨン・ブランは寝かせる価値がありますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ほとんどありません。最初の数か月を過ぎると価値が下がり、そのうえ保管費もかかります。ステンレスタンクで仕込み、その年のうちに売りましょう。例外は、買い手の要望が熟成したものを求めているときだけです。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "テーブルワインは寝かせるべきですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "慎重に考えましょう。保管費は重さで決まるので、安いワインにも優れたワインにも同じだけかかります。たとえばメンドーサで、品質74のマルベックをオークで一年寝かせて地元のワインショップに売ると、造った年に売るより手取りが減ります。カベルネ・ソーヴィニヨンとサンジョヴェーゼなら、コンクリートエッグでまだ得をすることがあります。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "瓶詰めはいつすればいいですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "できれば最高の季節に。保管費をかけずに取っておきたいなら、ピークのときに。ワインクラブに売るワインにも瓶詰めが必要ですが、これは販売のときにできます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "オークはコンクリートより良いですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "オークのほうが、品質が一点多く上がります。コンクリートは保管費が約40%安く、ワインクラブで5%高く売れます。アップグレードがなければ、保管費を引いて多く残るのはたいていコンクリートです。"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Source+Sans+3:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    /* Fallbacks cut to the web fonts' measure, so the page does not move when they arrive. */
+    @font-face {
+      font-family: "Cormorant Fallback";
+      src: local("Times New Roman"), local("TimesNewRomanPSMT");
+      size-adjust: 96.7%; ascent-override: 95.6%; descent-override: 29.7%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Cormorant Fallback";
+      font-style: italic;
+      src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT");
+      size-adjust: 87.8%; ascent-override: 105.2%; descent-override: 32.7%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Source Sans Fallback";
+      src: local("Arial"), local("ArialMT");
+      size-adjust: 92.7%; ascent-override: 110.5%; descent-override: 43.1%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: "Source Sans Fallback";
+      font-weight: 600 700;
+      src: local("Arial Bold"), local("Arial-BoldMT");
+      size-adjust: 90.5%; ascent-override: 113.1%; descent-override: 44.2%; line-gap-override: 0%;
+    }
+
+    :root {
+      --parchment: #F2EADB;
+      --parchment-hi: #F9F3E5;
+      --parchment-lo: #E8DDC6;
+      --ink: #1A0F12;
+      --burgundy: #5A1721;
+      --burgundy-hi: #7A2331;
+      --burgundy-lo: #3E0E16;
+      --gold: #B58A3A;
+      --gold-lo: #6E541E;
+      --vine: #4A5636;
+      --muted: #6B4C52;
+      --rule: rgba(90, 23, 33, 0.22);
+      --rule-soft: rgba(90, 23, 33, 0.1);
+      --rule-gold: rgba(181, 138, 58, 0.45);
+      --display: "Cormorant Garamond", "Cormorant Fallback", "Garamond", "Hoefler Text", serif;
+      --body: "Source Sans 3", "Source Sans Fallback", -apple-system, system-ui, sans-serif;
+      --max: 1180px;
+      color-scheme: light;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+    body {
+      min-height: 100vh;
+      font-family: var(--body);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 1.04rem;
+      background-color: var(--parchment);
+      background-image:
+        radial-gradient(at 50% 0%, rgba(181, 138, 58, 0.1), transparent 55%),
+        radial-gradient(at 15% 95%, rgba(90, 23, 33, 0.08), transparent 55%),
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.36 0 0 0 0 0.09 0 0 0 0 0.13 0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+      background-attachment: fixed, fixed, fixed;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--burgundy);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    main:focus { outline: none; }
+
+    ::selection { background: var(--burgundy); color: var(--parchment-hi); }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: 0;
+      z-index: 10;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.4rem 1.1rem;
+      background: var(--burgundy);
+      color: var(--parchment-hi);
+      font-weight: 600;
+      transform: translateY(-120%);
+    }
+
+    .skip-link:focus { transform: translateY(0.5rem); }
+
+    /* ─── Masthead ─────────────────────────────── */
+
+    .mast {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.5rem;
+      padding: 1rem 0 0.6rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.65rem;
+      color: var(--burgundy);
+    }
+
+    .brand-seal {
+      font-family: var(--body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--rule);
+      padding: 0.25rem 0.6rem 0.22rem;
+      border-radius: 1px;
+    }
+
+    .brand-name {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+      letter-spacing: 0.01em;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0.35rem 0.75rem;
+      border-bottom: 1px solid transparent;
+      transition: color 200ms ease, border-color 200ms ease;
+    }
+
+    .nav a:hover {
+      color: var(--burgundy);
+      border-bottom-color: var(--gold);
+    }
+
+    .hero-cta {
+      display: inline-block;
+      max-width: 100%;
+      margin-top: 0.8rem;
+      padding: 0.7rem 1.5rem;
+      font-family: var(--display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-align: center;
+      color: var(--parchment-hi);
+      background: var(--burgundy);
+      border: 1px solid var(--burgundy-lo);
+      border-radius: 2px;
+      text-decoration: none;
+      box-shadow: 0 1px 0 var(--rule-gold) inset, 0 6px 18px rgba(62, 14, 22, 0.22);
+      transition: background 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+    }
+    .hero-cta span { color: var(--gold); font-size: 0.95em; }
+    .hero-cta:hover {
+      background: var(--burgundy-hi);
+      transform: translateY(-1px);
+      box-shadow: 0 1px 0 var(--rule-gold) inset, 0 10px 24px rgba(62, 14, 22, 0.3);
+    }
+
+    /* ─── Section header ─────────────────────────────── */
+
+    .section-head {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: end;
+      gap: 1.5rem;
+      padding: clamp(2.5rem, 5vw, 4rem) 0 1.25rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-head-num {
+      font-family: var(--display);
+      font-style: italic;
+      font-weight: 500;
+      font-size: 1.4rem;
+      color: var(--gold-lo);
+      line-height: 1;
+      letter-spacing: 0.05em;
+    }
+
+    .section-head-title {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: min(clamp(2rem, 4.5vw, 3rem), 11vw);
+      line-height: 1;
+      color: var(--burgundy);
+      margin: 0;
+      letter-spacing: 0.015em;
+      font-variant: small-caps;
+    }
+
+    .section-head-tag {
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      line-height: 1.4;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* ─── FAQ ─────────────────────────────── */
+
+    .faq {
+      padding: 0 0 clamp(2.5rem, 5vw, 4rem);
+      display: grid;
+      max-width: 66ch;
+    }
+
+    .faq details { border-bottom: 1px solid var(--rule); }
+
+    .faq summary {
+      display: grid;
+      grid-template-columns: 1.3rem minmax(0, 1fr);
+      align-items: baseline;
+      padding: 0.95rem 0;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 1.2rem;
+      line-height: 1.35;
+      color: var(--burgundy);
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::before { content: "+"; color: var(--gold-lo); font-weight: 700; }
+    .faq details[open] summary::before { content: "–"; }
+
+    .faq p { margin: 0 0 1.1rem 1.3rem; color: var(--ink); font-size: 1rem; line-height: 1.6; }
+
+    /* ─── Closing label ─────────────────────────────── */
+
+    .closing {
+      padding: clamp(2.25rem, 4vw, 3.25rem) 0;
+      border-top: 1px solid var(--rule);
+      text-align: center;
+    }
+
+    .closing-card {
+      position: relative;
+      width: min(540px, calc(100% - 14px));
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+      background: var(--parchment-hi);
+      border: 1px solid var(--rule);
+      outline: 1px solid var(--rule-gold);
+      outline-offset: 6px;
+    }
+
+    .closing-card::before,
+    .closing-card::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      width: 42%;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.75;
+      transform: translateX(-50%);
+    }
+
+    .closing-card::before { top: 0.85rem; }
+    .closing-card::after { bottom: 0.85rem; }
+
+    .closing-card h2 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: min(clamp(1.8rem, 3.5vw, 2.4rem), 12vw);
+      line-height: 1.1;
+      color: var(--burgundy);
+      margin: 0 0 0.6rem;
+      letter-spacing: 0.01em;
+      font-variant: small-caps;
+    }
+
+    .closing-card p { margin: 0 auto 0.4rem; max-width: 40ch; }
+
+    /* ─── Footer ─────────────────────────────── */
+
+    .footer {
+      border-top: 1px solid var(--rule);
+      padding: 1.25rem 0 2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-left strong {
+      font-family: var(--display);
+      font-weight: 600;
+      color: var(--burgundy);
+      letter-spacing: 0.015em;
+      font-size: 1.05rem;
+    }
+
+    .footer-links,
+    .footer-langs {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 1.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .footer-links {
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .footer-langs {
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--rule-soft);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .footer-links a,
+    .footer-langs a {
+      display: inline-flex;
+      align-items: center;
+      min-width: 44px;
+      min-height: 44px;
+      transition: color 200ms ease;
+    }
+
+    .footer-links a:hover,
+    .footer-langs a:hover { color: var(--burgundy); }
+
+    .footer-langs a[aria-current="page"] {
+      color: var(--burgundy);
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-underline-offset: 0.35em;
+    }
+
+    /* ─── Guide pages ─────────────────────────────── */
+
+    .nav a[aria-current="page"] { color: var(--burgundy); border-bottom-color: var(--gold); }
+
+    .lede { padding: clamp(2rem, 5vw, 4rem) 0 clamp(0.5rem, 2vw, 1.5rem); max-width: 68ch; }
+
+    .lede-title {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: min(clamp(2.3rem, 5.5vw, 3.75rem), 13vw);
+      line-height: 1.05;
+      letter-spacing: 0.01em;
+      color: var(--burgundy);
+      margin: 0 0 1.1rem;
+      text-wrap: balance;
+      overflow-wrap: break-word;
+    }
+
+    .lede-text {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(1.25rem, 2.2vw, 1.45rem);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .lede-note { margin: 0.9rem 0 0; font-size: 0.95rem; color: var(--muted); }
+
+    .toc { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+
+    .toc a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid var(--rule);
+      background: var(--parchment-hi);
+      color: var(--burgundy);
+      font-weight: 600;
+      font-size: 0.98rem;
+      line-height: 1.3;
+      transition: background 200ms ease, border-color 200ms ease;
+    }
+
+    .toc a:hover { background: var(--parchment-lo); border-color: var(--burgundy); }
+
+    main section { scroll-margin-top: 0.5rem; }
+    .terms > div { scroll-margin-top: 1rem; }
+
+    .body { padding: 1.5rem 0 0; max-width: 72ch; }
+    .body p { margin: 0 0 1.05rem; text-wrap: pretty; }
+    .body ul { margin: 0 0 1.05rem; padding: 0 0 0 1.2rem; }
+    .body li { margin: 0 0 0.55rem; }
+    .body ul li::marker { content: "◆  "; color: var(--gold); font-size: 0.6rem; }
+    .body strong { font-weight: 700; color: var(--burgundy); }
+    .body p a, .body li a, .terms dd a, .faq p a {
+      color: var(--burgundy);
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+    .body .note { font-size: 0.95rem; line-height: 1.5; color: var(--muted); }
+
+    .has-shot { max-width: none; display: grid; grid-template-columns: minmax(0, 72ch) minmax(0, 250px); column-gap: clamp(2rem, 6vw, 5rem); align-items: start; justify-content: space-between; }
+    .has-shot .text { grid-column: 1; grid-row: 1; }
+    .shot { grid-column: 2; grid-row: 1; margin: 0; }
+    .shot-mount {
+      padding: 0.6rem;
+      background: var(--parchment-hi);
+      border: 1px solid var(--rule);
+      outline: 1px solid var(--rule-gold);
+      outline-offset: 4px;
+      box-shadow: 0 24px 40px -26px rgba(62, 14, 22, 0.55);
+    }
+    .shot-mount img { display: block; width: 100%; height: auto; }
+    .shot figcaption { margin-top: 0.9rem; text-align: center; font-family: var(--display); font-weight: 500; font-size: 1.1rem; line-height: 1.3; }
+
+    .steps { list-style: none; margin: 0 0 1.05rem; padding: 0; }
+    .steps li { margin: 0; padding: 1rem 0 0.2rem; border-top: 1px solid var(--rule-gold); }
+    .steps li:last-child { border-bottom: 1px solid var(--rule-gold); }
+    .step-when { font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; color: var(--gold-lo); line-height: 1.4; }
+    .step-name { font-family: var(--display); font-weight: 500; font-size: 1.6rem; line-height: 1.2; color: var(--burgundy); margin: 0.1rem 0 0.4rem; }
+
+    .tbl { width: 100%; border-collapse: collapse; margin: 0 0 1.4rem; font-size: 1rem; line-height: 1.45; }
+    .tbl caption { caption-side: top; text-align: left; font-family: var(--display); font-style: italic; font-weight: 500; font-size: 1.15rem; line-height: 1.35; color: var(--gold-lo); padding-bottom: 0.5rem; }
+    .tbl th, .tbl td { text-align: left; vertical-align: top; padding: 0.7rem 0.9rem 0.7rem 0; border-bottom: 1px solid var(--rule); overflow-wrap: break-word; }
+    .tbl thead th { font-size: 0.85rem; font-weight: 700; line-height: 1.35; color: var(--muted); border-bottom: 2px solid var(--burgundy); vertical-align: bottom; }
+    .tbl tbody th { font-weight: 600; color: var(--burgundy); }
+
+    .terms { margin: 0; }
+    .terms > div { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: 1.5rem; padding: 0.9rem 0; border-bottom: 1px solid var(--rule); }
+    .terms dt { font-family: var(--display); font-weight: 600; font-size: 1.25rem; line-height: 1.25; color: var(--burgundy); }
+    .terms dd { margin: 0; }
+    .terms > div:target { background: var(--parchment-hi); box-shadow: 0 0 0 0.6rem var(--parchment-hi); }
+
+    #questions .faq { padding-top: 0.25rem; }
+    .closing-card p { text-wrap: balance; }
+    .closing { margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+
+    .more { padding: 0 0 clamp(2rem, 4vw, 3rem); }
+    .more-title { font-family: var(--display); font-weight: 500; font-size: 1.6rem; line-height: 1.2; color: var(--burgundy); margin: 0 0 0.9rem; }
+    .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+    .cards a { display: block; height: 100%; padding: 1rem 1.15rem 1.1rem; background: var(--parchment-hi); border: 1px solid var(--rule); transition: border-color 200ms ease; }
+    .cards a:hover { border-color: var(--burgundy); }
+    .cards strong { display: block; font-family: var(--display); font-weight: 600; font-size: 1.3rem; line-height: 1.25; color: var(--burgundy); margin-bottom: 0.25rem; }
+    .cards span { display: block; line-height: 1.5; }
+
+    @media (max-width: 820px) {
+      .has-shot { display: block; }
+      .shot { width: min(230px, 70%); margin: 0.4rem auto 1.6rem; }
+    }
+
+    @media (max-width: 760px) {
+      .tbl, .tbl caption, .tbl tbody, .tbl tr, .tbl th, .tbl td { display: block; width: 100%; }
+      .tbl thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+      .tbl tbody tr { border-top: 2px solid var(--burgundy); padding: 0.7rem 0 0.9rem; }
+      .tbl tbody th { border-bottom: 0; padding: 0 0 0.3rem; font-family: var(--display); font-size: 1.25rem; line-height: 1.25; }
+      .tbl td { display: grid; grid-template-columns: minmax(0, 8.5rem) minmax(0, 1fr); gap: 0.75rem; align-items: baseline; padding: 0.45rem 0; border-bottom: 1px solid var(--rule-soft); }
+      .tbl td::before { content: attr(data-label); font-size: 0.88rem; font-weight: 700; line-height: 1.4; color: var(--muted); }
+    }
+
+    @media (max-width: 640px) {
+      .mast { flex-direction: column; align-items: flex-start; padding: 0.8rem 0 0.2rem; }
+      .brand-seal { letter-spacing: 0.08em; }
+      .nav { margin: 0 -0.4rem; font-size: 0.92rem; letter-spacing: 0; text-transform: none; }
+      .nav a { padding: 0.35rem 0.4rem; }
+      .hero-cta { padding-inline: 11px; font-size: 1.05rem; letter-spacing: 0.01em; }
+      .closing-card { padding-inline: 10px; }
+      .section-head { grid-template-columns: auto minmax(0, 1fr); gap: 0.5rem 1rem; }
+      .section-head-tag { grid-column: 1 / -1; }
+      .section-head-title { overflow-wrap: break-word; min-width: 0; }
+      .terms > div { display: block; }
+      .terms dt { margin-bottom: 0.2rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Japanese: no capitals, small caps, italics or wide letter-spacing on translated text. */
+    .nav, .lede-title, .lede-text, .lede-note, .toc a, .section-head-title, .section-head-tag, .step-when, .step-name,
+    .shot figcaption, .tbl caption, .tbl th, .tbl td, .terms dt, .faq summary, .closing-card h2, .more-title, .cards strong,
+    .hero-cta, .footer-links { letter-spacing: 0; text-transform: none; font-style: normal; font-variant: normal; }
+    body, .lede-text, .faq p, .closing-card p { line-height: 1.7; }
+    .lede-title, .section-head-title, .closing-card h2, .more-title { line-height: 1.35; }
+    h1, h2, h3, summary { text-wrap: balance; } p, dd, li { text-wrap: pretty; }
+    @media (max-width: 359px) { .hero-cta { font-size: 1rem; } }
+    .tbl th, .tbl td, .lede-title { word-break: keep-all; overflow-wrap: break-word; }
+    h2, h3, .toc a { word-break: auto-phrase; }
+  </style>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2K53RGQPB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-J2K53RGQPB");
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <div class="wrap">
+
+    <header class="mast" aria-label="ヘッダー">
+      <a class="brand" href="index.ja.html">
+        <span class="brand-seal">Anfre Technologies</span>
+        <span class="brand-name">Vineyard Sim</span>
+      </a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="index.ja.html">ゲーム</a>
+        <a href="guide.ja.html">遊び方</a>
+        <a href="sell-or-age.ja.html" aria-current="page">売り時</a>
+        <a href="glossary.ja.html">用語集</a>
+        <a href="../../" hreflang="en">スタジオ（英語）</a>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+    <header class="lede">
+      <h1 class="lede-title">ワインの売り時と​寝かせ時</h1>
+      <p class="lede-text">先に答えを言うと、ソーヴィニヨン・ブランは造った年に売ります。マルベック、シラー、ピノ・ノワールは一年、カベルネ・ソーヴィニヨンとサンジョヴェーゼは二年寝かせます。このページでは、その理由と、この基本から外れてよい場面を説明します。</p>
+      <p class="lede-note">ゲームのバージョン1.12をもとに書いています。アップデートで数値が変わることがあります。</p>
+      <nav class="toc" aria-label="このページの内容">
+        <a href="#peak">品種ごとの熟成期間</a>
+        <a href="#storage">待つためのお金</a>
+        <a href="#buyers">熟成に高く払う買い手</a>
+        <a href="#decide">寝かせるか、売るか：ゲームでわかること</a>
+        <a href="#finest">最高の季節に瓶詰めする</a>
+        <a href="#vertical">三年続けて残す：バーティカル</a>
+        <a href="#questions">熟成についての質問</a>
+      </nav>
+    </header>
+
+    <section id="peak" aria-labelledby="peak-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">I.</span>
+        <h2 class="section-head-title" id="peak-title">品種ごとの熟成期間</h2>
+        <span class="section-head-tag">ピーク期間</span>
+      </header>
+      <div class="body">
+        <p>オークやコンクリートのワインは、ピークまで価値が上がり、その後はゆっくり下がります。ピークまでの長さを決めるのは品種で、容器ではありません。</p>
+        <table class="tbl">
+          <caption>熟成による価値の変化（造った年のワインとの比較、保管費を引く前）</caption>
+          <thead><tr><th scope="col">品種</th><th scope="col">ピーク期間</th><th scope="col">1年後</th><th scope="col">2年後</th><th scope="col">3年後</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">カベルネ・ソーヴィニヨン、サンジョヴェーゼ</th><td data-label="ピーク期間">16〜24か月</td><td data-label="1年後">+30%</td><td data-label="2年後">+45%</td><td data-label="3年後">+35%</td></tr>
+            <tr><th scope="row">マルベック、シラー、ピノ・ノワール</th><td data-label="ピーク期間">10〜14か月</td><td data-label="1年後">+25%</td><td data-label="2年後">+20%</td><td data-label="3年後">+20%</td></tr>
+            <tr><th scope="row">ソーヴィニヨン・ブラン</th><td data-label="ピーク期間">0〜6か月</td><td data-label="1年後">−5%</td><td data-label="2年後">−14%</td><td data-label="3年後">−14%</td></tr>
+          </tbody>
+        </table>
+        <p>販売は年に一度なので、買い手に見せるとき、セラーのワインはおよそ12か月、24か月、36か月のどれかです。だから、寝かせる長さは年単位で考えます。ブレンドは、二つの品種の平均で熟成します。熟成で変わるのはワインの価値で、品質の評点は変わりません。</p>
+      </div>
+    </section>
+
+    <section id="storage" aria-labelledby="storage-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">II.</span>
+        <h2 class="section-head-title" id="storage-title">待つためのお金</h2>
+        <span class="section-head-tag">保管費</span>
+      </header>
+      <div class="body has-shot">
+        <figure class="shot">
+          <div class="shot-mount"><img src="shot-ja-2.webp" alt="Vineyard Simの醸造画面。オーク樽とコンクリートエッグに、毎月の保管費、ピーク期間、24か月時の販売で見込まれる価格が出ている。" width="598" height="1300" loading="lazy" decoding="async"></div>
+          <figcaption>容器ごとに、毎月の保管費とピークがわかります。</figcaption>
+        </figure>
+        <div class="text">
+        <p>瓶詰めしていないワインには、一年十二か月、毎月保管費がかかります。金額を決めるのは品質ではなく重さです。同じ重さなら、テーブルワインもグラン・クリュも保管費は変わりません。良いワインなら楽に元が取れますが、質の低いワインでは取れないこともあります。</p>
+        <p>保管費を引いたあとに残る金額を、同じワインを造った年に売った場合と比べてみました。造った年に売った金額が100です。</p>
+        <table class="tbl">
+          <caption>保管費を引いたあとの価値（造った年に売った場合を100とする）</caption>
+          <thead><tr><th scope="col">ワイン</th><th scope="col">1年後に販売</th><th scope="col">2年後に販売</th><th scope="col">3年後に販売</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">カベルネ・ソーヴィニヨン、メンドーサ</th><td data-label="1年後に販売">129</td><td data-label="2年後に販売">145</td><td data-label="3年後に販売">124</td></tr>
+            <tr><th scope="row">マルベック、メンドーサ</th><td data-label="1年後に販売">123</td><td data-label="2年後に販売">107</td><td data-label="3年後に販売">96</td></tr>
+            <tr><th scope="row">ソーヴィニヨン・ブラン、マールボロ</th><td data-label="1年後に販売">91</td><td data-label="2年後に販売">71</td><td data-label="3年後に販売">61</td></tr>
+          </tbody>
+        </table>
+        <p class="note">ゲームの価格ルールどおりに計算しています。条件：3,000 kg、熟成前の品質85、コンクリートエッグ、アップグレードなし、レストランに販売。</p>
+        <p><strong>オークか、コンクリートか。</strong> 品質はオークで2点、コンクリートで1点上がりますが、保管費はコンクリートのほうが約40%安く済みます。そのため、手元に多く残るのはたいていコンクリートです。オークを選ぶのは、その一点の差で78、84、90の境目を越えて上の等級に届くときか、買い手がオーク熟成のワインを求めているときです。</p>
+        <p>セラーで熟成できるワインは、最初は三つまでです。樽熟成プログラムを進めると5、8、12と増え、二段階目と三段階目では、それ以降に寝かせるワインの保管費がそれぞれ20%、35%安くなります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="buyers" aria-labelledby="buyers-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">III.</span>
+        <h2 class="section-head-title" id="buyers-title">熟成に高く払う買い手</h2>
+        <span class="section-head-tag">四つの買い手</span>
+      </header>
+      <div class="body">
+        <p>四つの買い手のうち三つは、12か月以上熟成したワインに上乗せして払います。24か月になると四つすべてがさらに大きく上乗せしますが、対象はカベルネ・ソーヴィニヨンとサンジョヴェーゼだけです。</p>
+        <table class="tbl">
+          <caption>買い手ごとの条件と、熟成による上乗せ</caption>
+          <thead><tr><th scope="col">買い手</th><th scope="col">評判</th><th scope="col">最低品質</th><th scope="col">12か月以上</th><th scope="col">24か月（カベルネ・ソーヴィニヨン、サンジョヴェーゼ）</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">地元のワインショップ</th><td data-label="評判">0</td><td data-label="最低品質">不問</td><td data-label="12か月以上">なし</td><td data-label="24か月（カベルネ・ソーヴィニヨン、サンジョヴェーゼ）">+8%</td></tr>
+            <tr><th scope="row">レストラン / ソムリエ</th><td data-label="評判">25</td><td data-label="最低品質">82</td><td data-label="12か月以上">+5%</td><td data-label="24か月（カベルネ・ソーヴィニヨン、サンジョヴェーゼ）">+12%</td></tr>
+            <tr><th scope="row">ワインクラブ（直販）、瓶詰めのみ</th><td data-label="評判">50</td><td data-label="最低品質">78</td><td data-label="12か月以上">+12%</td><td data-label="24か月（カベルネ・ソーヴィニヨン、サンジョヴェーゼ）">+22%</td></tr>
+            <tr><th scope="row">国際ディストリビューター</th><td data-label="評判">70</td><td data-label="最低品質">87</td><td data-label="12か月以上">+8%</td><td data-label="24か月（カベルネ・ソーヴィニヨン、サンジョヴェーゼ）">+18%</td></tr>
+          </tbody>
+        </table>
+        <p>熟成にいちばん高く払うのはワインクラブで、コンクリートエッグのワインにはさらに少し上乗せします。ディストリビューターは、優れたワインに最高値をつけます。ただし支払いは二回に分かれ、販売時に60%、残りの40%は二か月後です。</p>
+        <p>基本から外れるいちばんの理由は、ここにあります。より良い買い手まで評判があと数点なら、今年残したワインを、来年その買い手に売れるかもしれません。</p>
+      </div>
+    </section>
+
+    <section id="decide" aria-labelledby="decide-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">IV.</span>
+        <h2 class="section-head-title" id="decide-title">寝かせるか、売るか：ゲームでわかること</h2>
+        <span class="section-head-tag">販売のとき</span>
+      </header>
+      <div class="body">
+        <p>販売画面では、セラーのワインごとに、今売った場合の価格と、もう一年寝かせると保管費と維持費を引いてどれだけ増えるか、減るかがわかります。この数字に入っていないものが二つあります。来年から取引できるようになる買い手と、来年の要望です。</p>
+        <p>次のどれかに当てはまるなら、今売りましょう。</p>
+        <ul>
+          <li>ワインがピークにあるか、ピークを過ぎている。</li>
+          <li>今年、そのワインを求める買い手がいる。要望に応えれば15%高く売れます。</li>
+          <li>現金が必要。保管費は毎月かかり、セラーにワインがあふれていても支払いはできません。</li>
+          <li>契約の達成に必要。残したワインは、今年の販売に数えられません。</li>
+        </ul>
+        <p>最後のヴィンテージにも気をつけましょう。最終年はもう待てないので、すべてのワインに買い手を見つける必要があります。クイックの場合、24か月熟成で販売に間に合うカベルネ・ソーヴィニヨンは、ヴィンテージ3のものが最後です。</p>
+      </div>
+    </section>
+
+    <section id="finest" aria-labelledby="finest-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">V.</span>
+        <h2 class="section-head-title" id="finest-title">最高の季節に瓶詰めする</h2>
+        <span class="section-head-tag">縁の色を見る</span>
+      </header>
+      <div class="body">
+        <p>瓶詰めには一度だけ費用がかかります。その代わり、熟成が止まり、保管費はもうかからず、セラーの枠が空き、自社ラベルのワインとして8%高く売れます。</p>
+        <p>大事なのはタイミングです。寝かせているカベルネ・ソーヴィニヨン、サンジョヴェーゼ、マルベック、シラー、ピノ・ノワールには、ピーク期間のどこかに一度だけ「最高の季節」があります。冬、春、夏のどれかのターンです。そこで瓶詰めすれば、ピーク時の価値に10%を上乗せしたまま保てます。</p>
+        <p>見つけるには、セラーのワインで「縁の色を見る」をタップし、グラスを傾けます。縁が明るければ、最高の季節は次のターンか、今のターンです。前のオーナーが残した樽は、練習にぴったりです。</p>
+      </div>
+    </section>
+
+    <section id="vertical" aria-labelledby="vertical-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">VI.</span>
+        <h2 class="section-head-title" id="vertical-title">三年続けて残す：バーティカル</h2>
+        <span class="section-head-tag">終盤</span>
+      </header>
+      <div class="body">
+        <p>バーティカルとは、同じワインの連続したヴィンテージを、一つの買い手にまとめて売ることです。樽熟成プログラムが三段階目になるとできるようになります。どのワインもレゼルヴ（84）以上でなければなりませんが、それぞれ25%高く売れます。</p>
+        <p>最初のバーティカルに必要なのは三つのヴィンテージ、次は四つ、その後は毎回五つです。ヴィンテージが一つ増えるごとに、上乗せも5%ずつ増えます。いちばん新しいワインは今年のものでかまいませんが、それより古いワインはオークかコンクリートで待たせる必要があるので、二年先を見て計画しましょう。そのワインのない年が一度でもあると、数え直しになります。</p>
+        <p>そろうまでは、ピークを過ぎたワインでも残す価値があるかもしれません。25%の上乗せが、もう一年待つ費用を上回ることがあるからです。どちらが得かは、ゲームが比べてくれます。</p>
+      </div>
+    </section>
+
+    <section id="questions" aria-labelledby="questions-title">
+      <header class="section-head">
+        <span class="section-head-num" aria-hidden="true">VII.</span>
+        <h2 class="section-head-title" id="questions-title">熟成についての質問</h2>
+        <span class="section-head-tag">セラー</span>
+      </header>
+      <div class="faq">
+        <details>
+          <summary>ステンレスタンクでワインを熟成できますか？</summary>
+          <p>いいえ。ステンレスタンクのワインは、造った年に売る必要があります。寝かせたいなら、醸造のときにオーク樽かコンクリートエッグを選びましょう。</p>
+        </details>
+        <details>
+          <summary>熟成すると品質の評点は上がりますか？</summary>
+          <p>いいえ。オークとコンクリートの点数が加わるのは、ワインを造るときです。その後の熟成で変わるのは買い手が払う価格で、評点ではありません。</p>
+        </details>
+        <details>
+          <summary>ソーヴィニヨン・ブランは寝かせる価値がありますか？</summary>
+          <p>ほとんどありません。最初の数か月を過ぎると価値が下がり、そのうえ保管費もかかります。ステンレスタンクで仕込み、その年のうちに売りましょう。例外は、買い手の要望が熟成したものを求めているときだけです。</p>
+        </details>
+        <details>
+          <summary>テーブルワインは寝かせるべきですか？</summary>
+          <p>慎重に考えましょう。保管費は重さで決まるので、安いワインにも優れたワインにも同じだけかかります。たとえばメンドーサで、品質74のマルベックをオークで一年寝かせて地元のワインショップに売ると、造った年に売るより手取りが減ります。カベルネ・ソーヴィニヨンとサンジョヴェーゼなら、コンクリートエッグでまだ得をすることがあります。</p>
+        </details>
+        <details>
+          <summary>瓶詰めはいつすればいいですか？</summary>
+          <p>できれば最高の季節に。保管費をかけずに取っておきたいなら、ピークのときに。ワインクラブに売るワインにも瓶詰めが必要ですが、これは販売のときにできます。</p>
+        </details>
+        <details>
+          <summary>オークはコンクリートより良いですか？</summary>
+          <p>オークのほうが、品質が一点多く上がります。コンクリートは保管費が約40%安く、ワインクラブで5%高く売れます。アップグレードがなければ、保管費を引いて多く残るのはたいていコンクリートです。</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="closing" id="download" aria-labelledby="download-title">
+      <div class="closing-card">
+        <h2 id="download-title">最初のワインを寝かせてみよう</h2>
+        <p>メンドーサとマールボロは無料で遊べます。広告はありません。</p>
+        <a class="hero-cta" href="https://apps.apple.com/app/vineyard-sim/id6760923837?pt=128630411&amp;ct=aging-vineyard-ja&amp;mt=8" target="_blank" rel="noopener" aria-label="App Storeからダウンロード — Vineyard Sim" data-app="vineyard-sim" data-placement="guide-closing">App&nbsp;Storeからダウンロード <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <nav class="more" aria-labelledby="more-title">
+      <h2 class="more-title" id="more-title">Vineyard Simのほかのガイド</h2>
+      <ul class="cards">
+        <li><a href="guide.ja.html"><strong>遊び方</strong><span>最初の一年をターンごとに。二年目に変わることも。</span></a></li>
+        <li><a href="glossary.ja.html"><strong>用語集</strong><span>ブリックスからバーティカルまで、ゲームに出てくるワインの言葉。</span></a></li>
+      </ul>
+    </nav>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <strong>Anfre Technologies LLC</strong> · © 2026 · 無断転載を禁じます
+      </div>
+      <nav class="footer-links" aria-label="フッター">
+        <a href="../../" hreflang="en">スタジオ（英語）</a>
+        <a href="../../about/" hreflang="en">スタジオについて（英語）</a>
+        <a href="../coffee-grower-sim/index.ja.html">Coffee Farm Sim</a>
+        <a href="../olive-grove-sim/index.ja.html">Olive Farm Sim</a>
+        <a href="/games-without-ads/index.ja.html">3つのゲームを比較</a>
+        <a href="privacy.ja.html">プライバシー</a>
+        <a href="../../terms.html" hreflang="en">利用規約（英語）</a>
+      </nav>
+      <nav class="footer-langs" aria-label="言語">
+        <a href="sell-or-age.html" lang="en" hreflang="en">English</a>
+        <a href="sell-or-age.de.html" lang="de" hreflang="de">Deutsch</a>
+        <a href="sell-or-age.es.html" lang="es" hreflang="es">Español</a>
+        <a href="sell-or-age.fr.html" lang="fr" hreflang="fr">Français</a>
+        <a href="sell-or-age.hi.html" lang="hi" hreflang="hi">हिन्दी</a>
+        <a href="sell-or-age.it.html" lang="it" hreflang="it">Italiano</a>
+        <a href="sell-or-age.ja.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+        <a href="sell-or-age.ko.html" lang="ko" hreflang="ko">한국어</a>
+        <a href="sell-or-age.pt.html" lang="pt" hreflang="pt">Português</a>
+        <a href="sell-or-age.zh-Hans.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </nav>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      document.addEventListener("click", function (event) {
+        var trigger = event.target.closest && event.target.closest("[data-app][data-placement]");
+        if (!trigger) return;
+        var detail = { app: trigger.getAttribute("data-app"), placement: trigger.getAttribute("data-placement") };
+        document.dispatchEvent(new CustomEvent("store_click", { detail: detail }));
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "store_click", { app: detail.app, placement: detail.placement });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
