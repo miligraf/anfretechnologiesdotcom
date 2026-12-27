@@ -83,6 +83,17 @@ class T(unittest.TestCase):
         self.assertEqual(fails(self.root), [])
         self.assertIn(('WARN', 'demo/privacy: never synced with the English page: es'), out)
 
+    def test_guide_page_is_found_checked_and_stamped(self):
+        self.assertEqual(ts.pages_of(self.root, 'demo'), ['index', 'privacy'])
+        (self.d / 'guide.html').write_text(PAGE.format(lang='en', title='Guide'))
+        self.assertEqual(ts.pages_of(self.root, 'demo'), ['index', 'privacy'])          # no translation yet
+        (self.d / 'guide.zh-Hans.html').write_text(PAGE.format(lang='zh-Hans', title='指南'))
+        self.assertEqual(ts.pages_of(self.root, 'demo'), ['index', 'privacy', 'guide'])
+        ts.stamp(self.root, ['demo'], today='2026-12-27')
+        self.assertEqual(fails(self.root), [])
+        (self.d / 'guide.html').write_text(PAGE.format(lang='en', title='Guide, new'))
+        self.assertEqual(fails(self.root), ['demo/guide.zh-Hans.html: English changed since zh-Hans was synced on 2026-12-27'])
+
     def test_snapshot_pruning(self):
         state_file = Path(self.root) / ts.STATE
         ts.stamp(self.root, ['demo'], ['index'], today='2026-12-11')

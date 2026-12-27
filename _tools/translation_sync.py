@@ -18,7 +18,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 LOCS = ['de', 'es', 'fr', 'it', 'pt', 'ja', 'ko', 'zh-Hans', 'hi']
-PAGES = ['index', 'privacy']
+PAGES = ['index', 'privacy']   # every game has these; pages_of() adds a game's other translated pages (guides)
 STATE = '_tools/translation_sync.json'
 META_TEXT = {'description', 'og:title', 'og:description', 'og:image:alt',
              'twitter:title', 'twitter:description', 'twitter:image:alt'}
@@ -117,6 +117,13 @@ def apps(root):
     return sorted(d.name for d in (Path(root) / 'apps').iterdir() if (d / 'index.html').is_file())
 
 
+def pages_of(root, app):
+    """PAGES, then the game's other pages that have a translation (guide.html with guide.de.html …), by name."""
+    d = Path(root) / 'apps' / app
+    more = {f.name[:-len(f'.{l}.html')] for l in LOCS for f in d.glob(f'*.{l}.html')}
+    return PAGES + sorted(p for p in more - set(PAGES) if (d / f'{p}.html').is_file())
+
+
 def english(root, app, page):
     f = Path(root) / 'apps' / app / f'{page}.html'
     return segments(f.read_text()) if f.is_file() else None
@@ -135,7 +142,7 @@ def check(root, app_list):
     state, out = load(root), []
     for app in app_list:
         ok, rows = [], []
-        for page in PAGES:
+        for page in pages_of(root, app):
             segs = english(root, app, page); locs = localized(root, app, page)
             if segs is None or not locs: continue
             cur = [seg_hash(k, t) for k, t in segs]
@@ -173,7 +180,7 @@ def stamp(root, app_list, pages=None, locs=None, today=None):
     """Record the English page's current snapshot for these locales. Returns the lines to print."""
     state, out, today = load(root), [], today or dt.date.today().isoformat()
     for app in app_list:
-        for page in pages or PAGES:
+        for page in pages or pages_of(root, app):
             segs = english(root, app, page)
             if segs is None: out.append(f'{app}/{page}: no English page, nothing stamped'); continue
             have = localized(root, app, page)
