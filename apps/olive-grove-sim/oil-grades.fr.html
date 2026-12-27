@@ -114,7 +114,7 @@
         "name": "Mon huile a un score de 90, alors pourquoi est-elle seulement Vierge ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Son acidité dépasse 0,8 %. La catégorie suit le moins bon des deux résultats, et un score élevé ne peut pas compenser. La prochaine fois, limitez les ravageurs, cueillez plus tôt ou envoyez un lot plus petit vers un moulin plus rapide."
+          "text": "Son acidité dépasse 0,8 %. Chaque lot reçoit la plus basse de deux catégories, l'une selon son score, l'autre selon son acidité, et un score élevé ne peut pas compenser. La prochaine fois, limitez les ravageurs, cueillez plus tôt ou envoyez un lot plus petit vers un moulin plus rapide."
         }
       },
       {
@@ -130,7 +130,7 @@
         "name": "Quel est le meilleur moulin ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Cela dépend du lot. Le moulin à pierre ajoute le plus de points, il convient donc aux petits lots. Un gros lot y attend si longtemps qu'il peut perdre ces points et gagner en acidité. Pour les gros lots, la centrifugeuse est le choix le plus sûr."
+          "text": "Cela dépend du lot, du filtre et de la variété. À lui seul, le moulin à pierre ajoute le plus de points, il convient donc aux petits lots. Un gros lot y attend si longtemps qu'il peut perdre ces points et gagner en acidité. Pour les gros lots, la centrifugeuse est le choix le plus sûr."
         }
       },
       {
@@ -138,7 +138,7 @@
         "name": "La Vierge extra du jeu est-elle la même que dans la réalité ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La limite d'acidité est la même : 0,8 % ou moins. Une vraie huile doit aussi réussir d'autres analyses en laboratoire et passer devant un jury de dégustateurs. Dans le jeu, un score de qualité de 80 ou plus remplace tout cela."
+          "text": "La limite d'acidité est la même : 0,8 % ou moins. Dans la réalité, l'huile doit aussi réussir d'autres analyses en laboratoire et être validée par un jury de dégustateurs. Dans le jeu, un score de qualité de 80 ou plus remplace tout cela."
         }
       },
       {
@@ -154,7 +154,7 @@
         "name": "Puis-je perdre le sceau Origine Protégée ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Oui. Si une année est insuffisante, le sceau expire, mais il reste dans votre histoire. Deux années validées de suite permettent de le regagner."
+          "text": "Oui. Si vous ne remplissez pas les conditions une année, le sceau expire, mais il reste dans votre historique. Deux années validées de suite permettent de le récupérer."
         }
       }
     ]
@@ -679,7 +679,7 @@
       <div class="guide-intro">
         <p class="guide-kicker">Guide d'Olive Farm Sim</p>
         <h1 class="guide-title">Comment fonctionnent les catégories d'huile et l'acidité</h1>
-        <p class="guide-lead">Dans Olive Farm Sim, chaque lot d'huile d'olive passe deux tests : un score de qualité et une mesure d'acidité. Le moins bon des deux résultats fixe la catégorie, et la catégorie fixe le prix. Ce sont les règles du jeu, pas une vraie certification.</p>
+        <p class="guide-lead">Dans Olive Farm Sim, chaque lot d'huile d'olive passe deux tests : un score de qualité et une mesure d'acidité. Chaque résultat correspond à une catégorie, et le lot reçoit la plus basse des deux. La catégorie fixe le prix. Ce sont les règles du jeu, pas une vraie certification.</p>
       </div>
       <div class="guide-pic"><img src="region_tuscany.webp" srcset="region_tuscany-640.webp 640w, region_tuscany-1024.webp 1024w, region_tuscany.webp 1344w" sizes="(max-width: 859px) calc(100vw - 2rem), 440px" alt="Douces collines toscanes d'oliveraies vert argenté autour d'une ferme en pierre bordée de cyprès." width="1344" height="896" fetchpriority="high"></div>
       <nav class="toc" aria-label="Sur cette page">
@@ -713,8 +713,8 @@
             <tr><th scope="row">Lampante</th><td data-label="Score de qualité">Moins de 72</td><td data-label="Acidité">Ou plus de 2 %, quel que soit le score</td><td data-label="Prix">0,85x</td></tr>
           </tbody>
         </table>
-        <p>HOVE signifie huile d'olive vierge extra. Le chiffre du prix multiplie le prix de base de votre région, avant les conditions propres à l'acheteur.</p>
-        <p>Un exemple : un lot obtient un score de 90. À 0,6 % d'acidité, c'est une HOVE premium. À 0,9 %, la même huile est seulement Vierge, et son prix de catégorie passe de 1,9x à 1x.</p>
+        <p>HOVE signifie huile d'olive vierge extra. Le chiffre indiqué sous « Prix » multiplie le prix de base de votre région, avant les conditions propres à l'acheteur.</p>
+        <p>Un exemple : un lot obtient un score de 90. À 0,6 % d'acidité, c'est une HOVE premium. À 0,9 %, la même huile est seulement Vierge, et son multiplicateur de prix passe de 1,9x à 1x.</p>
         <p>Les limites de 0,8 % et de 2 % sont les vraies limites des huiles d'olive vierge extra et vierge. Les scores et les catégories HOVE premium et Grand Cru HOVE n'existent que dans le jeu.</p>
       </div>
     </section>
@@ -726,7 +726,7 @@
       </header>
 
       <div class="prose">
-        <p>L'acidité ne fait que monter. Ni le moulin ni le filtre ne la réduisent : un chiffre bas se prépare donc dans l'oliveraie.</p>
+        <p>L'acidité ne fait que monter. Ni le moulin ni le filtre ne la réduisent : c'est donc dès l'oliveraie qu'on garde une acidité basse.</p>
         <ul>
           <li>Chaque lot part de 0,2 %.</li>
           <li>Les ravageurs ajoutent 0,04 point pour 10 points de pression des ravageurs.</li>
@@ -750,11 +750,11 @@
         <p>Chaque moulin presse un poids fixe par jour, et un gros lot doit faire la queue. Le jeu compte l'attente moyenne, soit la moitié du temps qu'il faut pour presser tout le lot. Plus elle est longue, plus le lot gagne en acidité et plus il perd en qualité. Voici l'effet de l'attente sur deux lots, avant toute amélioration :</p>
         <table class="data">
           <caption>Le coût de l'attente, selon le moulin et la taille du lot</caption>
-          <thead><tr><th scope="col">Moulin</th><th scope="col">Presse par jour</th><th scope="col">Lot de 600 kg</th><th scope="col">Lot de 1 200 kg</th></tr></thead>
+          <thead><tr><th scope="col">Moulin</th><th scope="col">Poids pressé par jour</th><th scope="col">Lot de 600 kg</th><th scope="col">Lot de 1 200 kg</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Moulin à pierre</th><td data-label="Presse par jour">250 kg</td><td data-label="Lot de 600 kg">1,2 jour : +0,14 d'acidité, −1,7 de qualité</td><td data-label="Lot de 1 200 kg">2,4 jours : +0,29 d'acidité, −3,4 de qualité</td></tr>
-            <tr><th scope="row">Presse hydraulique</th><td data-label="Presse par jour">400 kg</td><td data-label="Lot de 600 kg">0,75 jour : +0,09 d'acidité, −1,1 de qualité</td><td data-label="Lot de 1 200 kg">1,5 jour : +0,18 d'acidité, −2,1 de qualité</td></tr>
-            <tr><th scope="row">Centrifugeuse</th><td data-label="Presse par jour">600 kg</td><td data-label="Lot de 600 kg">0,5 jour : +0,06 d'acidité, −0,7 de qualité</td><td data-label="Lot de 1 200 kg">1 jour : +0,12 d'acidité, −1,4 de qualité</td></tr>
+            <tr><th scope="row">Moulin à pierre</th><td data-label="Poids pressé par jour">250 kg</td><td data-label="Lot de 600 kg">1,2 jour : +0,14 d'acidité, −1,7 de qualité</td><td data-label="Lot de 1 200 kg">2,4 jours : +0,29 d'acidité, −3,4 de qualité</td></tr>
+            <tr><th scope="row">Presse hydraulique</th><td data-label="Poids pressé par jour">400 kg</td><td data-label="Lot de 600 kg">0,75 jour : +0,09 d'acidité, −1,1 de qualité</td><td data-label="Lot de 1 200 kg">1,5 jour : +0,18 d'acidité, −2,1 de qualité</td></tr>
+            <tr><th scope="row">Centrifugeuse</th><td data-label="Poids pressé par jour">600 kg</td><td data-label="Lot de 600 kg">0,5 jour : +0,06 d'acidité, −0,7 de qualité</td><td data-label="Lot de 1 200 kg">1 jour : +0,12 d'acidité, −1,4 de qualité</td></tr>
           </tbody>
         </table>
         <p>Il y a deux façons de réduire l'attente. Chaque niveau de l'amélioration Moulin ajoute 20 % au poids qu'un moulin presse par jour. Et vous pouvez diviser la récolte : trois petits lots attendent moins qu'un gros.</p>
@@ -778,7 +778,7 @@
             <tr><th scope="row">Presse hydraulique</th><td data-label="Non filtrée (Olio Nuovo)">+3</td><td data-label="Filtrée sur papier">+4</td><td data-label="Décantation naturelle">+4,5</td></tr>
           </tbody>
         </table>
-        <p>Les points ne sont que la moitié du choix. Le moulin à pierre donne le moins d'huile et la centrifugeuse le plus. L'huile non filtrée garde tout son poids, l'huile décantée en garde 93 % et l'huile filtrée sur papier 90 %. Le moulin à pierre coûte le plus cher au kilo et la presse hydraulique le moins cher.</p>
+        <p>Les points ne font pas tout. Le moulin à pierre donne le moins d'huile et la centrifugeuse le plus. L'huile non filtrée garde tout son poids, l'huile décantée en garde 93 % et l'huile filtrée sur papier 90 %. Le moulin à pierre coûte le plus cher au kilo et la presse hydraulique le moins cher.</p>
         <p>La variété compte aussi. Le moulin à pierre ajoute 3 points à la Koroneiki, à la Coratina et à la Chetoui, et 2 à la Picual. La centrifugeuse ajoute 2 points à l'Arbequina, à la Leccino et à la Chemlali. La Frantoio gagne 2 points avec l'un comme avec l'autre.</p>
       </div>
     </section>
@@ -791,8 +791,8 @@
 
       <div class="prose">
         <ul>
-          <li><strong>Le sol et la santé des arbres.</strong> Plus ils sont hauts, meilleure est l'huile. En dessous de 40 de santé des arbres, le score baisse plus vite.</li>
-          <li><strong>Le niveau de taille.</strong> Une taille légère ajoute 1 point, modérée 3 et forte 5. La taille modérée coûte 10 % de la récolte et la taille forte 25 %.</li>
+          <li><strong>Le sol et la santé des arbres.</strong> Plus ces deux valeurs sont élevées, meilleure est l'huile. Quand la santé des arbres passe sous 40, le score baisse plus vite.</li>
+          <li><strong>Le niveau de taille.</strong> Une taille légère ajoute 1 point, modérée 3 et forte 5. La taille modérée coûte 10 % de la récolte et la taille forte 25 %. Ce niveau se règle avec « Ajuster l'intensité de taille ». La « Taille sévère » est une autre action.</li>
           <li><strong>L'éclaircissage.</strong> L'Éclaircissage des fleurs ajoute 3 points et l'Éclaircissage des fruits 2.</li>
           <li><strong>Le mois de la cueillette.</strong> Octobre ajoute 3 points, novembre 1,5 et décembre 1.</li>
           <li><strong>L'âge des arbres.</strong> Le bonus passe d'un demi-point à 25 ans à 5 points à 100 ans.</li>
@@ -825,7 +825,7 @@
             <tr><th scope="row">Domaine DOP (Toscane seulement)</th><td data-label="Qualité">90</td><td data-label="Réputation">68</td><td data-label="Paiement">70 % tout de suite, le reste plus tard</td></tr>
           </tbody>
         </table>
-        <p>Les quatre derniers veulent aussi une acidité Vierge extra : 0,8 % ou moins. Le Chef étoilé, l'Exportateur du Patrimoine et le Domaine DOP paient 8 % de plus l'huile du moulin à pierre. L'Acheteur en gros et la Coopérative paient plus cher les lots de 500 kg et plus.</p>
+        <p>Les quatre derniers exigent aussi l'acidité d'une Vierge extra : 0,8 % ou moins. Le Chef étoilé, l'Exportateur du Patrimoine et le Domaine DOP paient 8 % plus cher l'huile du moulin à pierre. L'Acheteur en gros et la Coopérative paient plus cher les lots de 500 kg et plus.</p>
       </div>
     </section>
 
@@ -836,7 +836,7 @@
       </header>
 
       <div class="prose">
-        <p>À partir de l'année 2, vous pouvez viser le sceau de votre région. C'est un objectif à long terme dans le jeu. Essayer est gratuit, et une année insuffisante ne coûte rien. Un lot compte s'il atteint la qualité ci-dessous, respecte la limite d'acidité et attend 1,5 jour ou moins au moulin.</p>
+        <p>À partir de l'année 2, vous pouvez viser le sceau de votre région. C'est un objectif à long terme dans le jeu. Essayer est gratuit, et une année où vous ne remplissez pas les conditions ne coûte pas d'argent. Un lot compte s'il atteint la qualité ci-dessous, respecte la limite d'acidité et attend 1,5 jour ou moins au moulin.</p>
         <table class="data is-small">
           <caption>Ce qu'il faut à un lot dans chaque région</caption>
           <thead><tr><th scope="col">Région</th><th scope="col">Qualité minimale</th><th scope="col">Acidité maximale</th></tr></thead>
@@ -861,7 +861,7 @@
       <div class="faq">
         <details>
           <summary>Mon huile a un score de 90, alors pourquoi est-elle seulement Vierge ?</summary>
-          <p>Son acidité dépasse 0,8 %. La catégorie suit le moins bon des deux résultats, et un score élevé ne peut pas compenser. La prochaine fois, limitez les ravageurs, cueillez plus tôt ou envoyez un lot plus petit vers un moulin plus rapide.</p>
+          <p>Son acidité dépasse 0,8 %. Chaque lot reçoit la plus basse de deux catégories, l'une selon son score, l'autre selon son acidité, et un score élevé ne peut pas compenser. La prochaine fois, limitez les ravageurs, cueillez plus tôt ou envoyez un lot plus petit vers un moulin plus rapide.</p>
         </details>
         <details>
           <summary>Le filtrage réduit-il l'acidité ?</summary>
@@ -869,11 +869,11 @@
         </details>
         <details>
           <summary>Quel est le meilleur moulin ?</summary>
-          <p>Cela dépend du lot. Le moulin à pierre ajoute le plus de points, il convient donc aux petits lots. Un gros lot y attend si longtemps qu'il peut perdre ces points et gagner en acidité. Pour les gros lots, la centrifugeuse est le choix le plus sûr.</p>
+          <p>Cela dépend du lot, du filtre et de la variété. À lui seul, le moulin à pierre ajoute le plus de points, il convient donc aux petits lots. Un gros lot y attend si longtemps qu'il peut perdre ces points et gagner en acidité. Pour les gros lots, la centrifugeuse est le choix le plus sûr.</p>
         </details>
         <details>
           <summary>La Vierge extra du jeu est-elle la même que dans la réalité ?</summary>
-          <p>La limite d'acidité est la même : 0,8 % ou moins. Une vraie huile doit aussi réussir d'autres analyses en laboratoire et passer devant un jury de dégustateurs. Dans le jeu, un score de qualité de 80 ou plus remplace tout cela.</p>
+          <p>La limite d'acidité est la même : 0,8 % ou moins. Dans la réalité, l'huile doit aussi réussir d'autres analyses en laboratoire et être validée par un jury de dégustateurs. Dans le jeu, un score de qualité de 80 ou plus remplace tout cela.</p>
         </details>
         <details>
           <summary>Grand Cru HOVE est-elle une vraie catégorie ?</summary>
@@ -881,7 +881,7 @@
         </details>
         <details>
           <summary>Puis-je perdre le sceau Origine Protégée ?</summary>
-          <p>Oui. Si une année est insuffisante, le sceau expire, mais il reste dans votre histoire. Deux années validées de suite permettent de le regagner.</p>
+          <p>Oui. Si vous ne remplissez pas les conditions une année, le sceau expire, mais il reste dans votre historique. Deux années validées de suite permettent de le récupérer.</p>
         </details>
       </div>
     </section>

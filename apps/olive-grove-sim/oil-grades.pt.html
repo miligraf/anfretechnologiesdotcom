@@ -114,7 +114,7 @@
         "name": "Meu azeite fez 90 pontos. Por que ele é só Virgem?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Porque a acidez dele passa de 0,8%. A categoria é o mais baixo dos dois resultados, e uma pontuação alta não compensa isso. Da próxima vez, controle as pragas, colha mais cedo ou mande um lote menor para um moinho mais rápido."
+          "text": "Porque a acidez dele passa de 0,8%. Cada lote recebe a mais baixa de duas categorias, uma pela pontuação e outra pela acidez, e uma pontuação alta não compensa isso. Da próxima vez, controle as pragas, colha mais cedo ou mande um lote menor para um moinho mais rápido."
         }
       },
       {
@@ -130,7 +130,7 @@
         "name": "Qual é o melhor moinho?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Depende do lote. O moinho de pedra soma mais pontos, por isso combina com lotes pequenos. Um lote grande espera tanto ali que pode perder esses pontos e ganhar acidez. Para lotes grandes, a centrífuga é a escolha mais segura."
+          "text": "Depende do lote, do filtro e da variedade. Sozinho, o moinho de pedra é o que soma mais pontos, por isso combina com lotes pequenos. Um lote grande espera tanto ali que pode perder esses pontos e ganhar acidez. Para lotes grandes, a centrífuga é a escolha mais segura."
         }
       },
       {
@@ -679,7 +679,7 @@
       <div class="guide-intro">
         <p class="guide-kicker">Guia de Olive Farm Sim</p>
         <h1 class="guide-title">Como funcionam as categorias e a acidez do azeite</h1>
-        <p class="guide-lead">Em Olive Farm Sim, cada lote de azeite passa por dois testes: uma pontuação de qualidade e uma medição de acidez. O resultado mais baixo define a categoria, e a categoria define o preço. São as regras do jogo, não uma certificação real.</p>
+        <p class="guide-lead">Em Olive Farm Sim, cada lote de azeite passa por dois testes: uma pontuação de qualidade e uma medição de acidez. Cada resultado corresponde a uma categoria, e o lote recebe a mais baixa das duas. A categoria define o preço. São as regras do jogo, não uma certificação real.</p>
       </div>
       <div class="guide-pic"><img src="region_tuscany.webp" srcset="region_tuscany-640.webp 640w, region_tuscany-1024.webp 1024w, region_tuscany.webp 1344w" sizes="(max-width: 859px) calc(100vw - 2rem), 440px" alt="Colinas suaves da Toscana com olivais verde-prateados em torno de uma casa de fazenda de pedra com ciprestes." width="1344" height="896" fetchpriority="high"></div>
       <nav class="toc" aria-label="Nesta página">
@@ -713,9 +713,9 @@
             <tr><th scope="row">Lampante</th><td data-label="Pontuação de qualidade">Abaixo de 72</td><td data-label="Acidez">Ou acima de 2% com qualquer pontuação</td><td data-label="Preço">0,85x</td></tr>
           </tbody>
         </table>
-        <p>EVOO é a sigla em inglês para azeite de oliva extravirgem. O número do preço multiplica o preço base da sua região, antes das condições de cada comprador.</p>
+        <p>EVOO é a sigla em inglês para azeite de oliva extravirgem. O número em “Preço” multiplica o preço-base da sua região, antes das condições de cada comprador.</p>
         <p>Um exemplo: um lote faz 90 pontos. Com 0,6% de acidez, é EVOO premium. Com 0,9%, o mesmo azeite é só Virgem, e o preço da categoria cai de 1,9x para 1x.</p>
-        <p>Os limites de 0,8% e 2% são os reais do azeite extravirgem e do azeite virgem. As pontuações e as categorias EVOO premium e Grand Cru EVOO são do jogo.</p>
+        <p>Os limites de 0,8% e 2% são os mesmos do azeite extravirgem e do azeite virgem na vida real. As pontuações e as categorias EVOO premium e Grand Cru EVOO são do jogo.</p>
       </div>
     </section>
 
@@ -726,10 +726,10 @@
       </header>
 
       <div class="prose">
-        <p>A acidez só sobe. Nem o moinho nem o filtro a reduzem, então um número baixo começa no olival.</p>
+        <p>A acidez só sobe. Nem o moinho nem o filtro a reduzem, então uma acidez baixa começa no olival.</p>
         <ul>
           <li>Todo lote começa em 0,2%.</li>
-          <li>As pragas somam 0,04 ponto a cada 10 pontos de pressão de pragas.</li>
+          <li>As pragas aumentam a acidez em 0,04 ponto a cada 10 pontos de pressão de pragas.</li>
           <li>A passada de novembro soma 0,05 ponto, e a de dezembro, 0,15. Com Armadilhas para mosca, dezembro soma só 0,10.</li>
           <li>Cada dia de espera no lagar soma 0,12 ponto.</li>
         </ul>
@@ -747,17 +747,17 @@
           <div class="shot-mount"><img src="shot-pt-2.webp" alt="Olive Farm Sim no iPhone: escolha da centrífuga para um lote, com categoria, acidez e custo previstos." width="598" height="1300" loading="lazy" decoding="async"></div>
           <figcaption>Qual moinho processa o lote</figcaption>
         </figure>
-        <p>Cada moinho prensa um peso fixo por dia, e um lote grande precisa entrar na fila. O jogo conta a espera média, que é metade do tempo necessário para prensar o lote inteiro. Quanto mais longa ela é, mais acidez o lote ganha e mais qualidade ele perde. Isto é o que a espera faz com dois lotes antes de qualquer melhoria:</p>
+        <p>Cada moinho prensa uma quantidade fixa por dia, e um lote grande precisa entrar na fila. O jogo calcula a espera média, que é metade do tempo necessário para prensar o lote inteiro. Quanto mais longa ela é, mais a acidez do lote aumenta e mais qualidade ele perde. Veja o efeito da espera em dois lotes antes de qualquer melhoria:</p>
         <table class="data">
           <caption>O custo da espera, por moinho e tamanho do lote</caption>
-          <thead><tr><th scope="col">Moinho</th><th scope="col">Prensa por dia</th><th scope="col">Lote de 600 kg</th><th scope="col">Lote de 1.200 kg</th></tr></thead>
+          <thead><tr><th scope="col">Moinho</th><th scope="col">Peso prensado por dia</th><th scope="col">Lote de 600 kg</th><th scope="col">Lote de 1.200 kg</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Moinho de pedra</th><td data-label="Prensa por dia">250 kg</td><td data-label="Lote de 600 kg">1,2 dia: +0,14 de acidez, −1,7 de qualidade</td><td data-label="Lote de 1.200 kg">2,4 dias: +0,29 de acidez, −3,4 de qualidade</td></tr>
-            <tr><th scope="row">Prensa hidráulica</th><td data-label="Prensa por dia">400 kg</td><td data-label="Lote de 600 kg">0,75 dia: +0,09 de acidez, −1,1 de qualidade</td><td data-label="Lote de 1.200 kg">1,5 dia: +0,18 de acidez, −2,1 de qualidade</td></tr>
-            <tr><th scope="row">Centrífuga</th><td data-label="Prensa por dia">600 kg</td><td data-label="Lote de 600 kg">0,5 dia: +0,06 de acidez, −0,7 de qualidade</td><td data-label="Lote de 1.200 kg">1 dia: +0,12 de acidez, −1,4 de qualidade</td></tr>
+            <tr><th scope="row">Moinho de pedra</th><td data-label="Peso prensado por dia">250 kg</td><td data-label="Lote de 600 kg">1,2 dia: +0,14 de acidez, −1,7 de qualidade</td><td data-label="Lote de 1.200 kg">2,4 dias: +0,29 de acidez, −3,4 de qualidade</td></tr>
+            <tr><th scope="row">Prensa hidráulica</th><td data-label="Peso prensado por dia">400 kg</td><td data-label="Lote de 600 kg">0,75 dia: +0,09 de acidez, −1,1 de qualidade</td><td data-label="Lote de 1.200 kg">1,5 dia: +0,18 de acidez, −2,1 de qualidade</td></tr>
+            <tr><th scope="row">Centrífuga</th><td data-label="Peso prensado por dia">600 kg</td><td data-label="Lote de 600 kg">0,5 dia: +0,06 de acidez, −0,7 de qualidade</td><td data-label="Lote de 1.200 kg">1 dia: +0,12 de acidez, −1,4 de qualidade</td></tr>
           </tbody>
         </table>
-        <p>Há duas formas de encurtar a espera. Cada nível da melhoria Lagar soma 20% ao peso que um moinho prensa por dia. E você pode dividir a colheita: três lotes pequenos esperam menos que um grande.</p>
+        <p>Há duas formas de encurtar a espera. Cada nível da melhoria Lagar aumenta em 20% o que um moinho prensa por dia. Você também pode dividir a colheita: três lotes pequenos esperam menos que um grande.</p>
       </div>
     </section>
 
@@ -768,7 +768,7 @@
       </header>
 
       <div class="prose">
-        <p>Cada moinho e cada filtro somam pontos à qualidade, e algumas combinações dão um bônus. Esta tabela junta as três coisas.</p>
+        <p>Cada moinho e cada filtro somam pontos à qualidade, e algumas combinações dão um bônus. A tabela mostra a soma.</p>
         <table class="data">
           <caption>Pontos de qualidade de cada moinho e filtro</caption>
           <thead><tr><th scope="col">Moinho</th><th scope="col">Sem filtragem (Olio Nuovo)</th><th scope="col">Filtrado em papel</th><th scope="col">Decantação natural</th></tr></thead>
@@ -778,7 +778,7 @@
             <tr><th scope="row">Prensa hidráulica</th><td data-label="Sem filtragem (Olio Nuovo)">+3</td><td data-label="Filtrado em papel">+4</td><td data-label="Decantação natural">+4,5</td></tr>
           </tbody>
         </table>
-        <p>Os pontos são só metade da escolha. O moinho de pedra é o que rende menos azeite, e a centrífuga é a que rende mais. O azeite sem filtragem mantém todo o peso, o decantado fica com 93% e o filtrado em papel, com 90%. O moinho de pedra é o mais caro por quilo, e a prensa hidráulica é a mais barata.</p>
+        <p>Os pontos não são tudo. O moinho de pedra é o que rende menos azeite, e a centrífuga é a que rende mais. O azeite sem filtragem mantém todo o peso, o decantado fica com 93% e o filtrado em papel, com 90%. O moinho de pedra é o mais caro por quilo, e a prensa hidráulica é a mais barata.</p>
         <p>A variedade também conta. O moinho de pedra soma 3 pontos a Koroneiki, Coratina e Chetoui, e 2 a Picual. A centrífuga soma 2 pontos a Arbequina, Leccino e Chemlali. Frantoio ganha 2 pontos com qualquer um dos dois.</p>
       </div>
     </section>
@@ -791,12 +791,12 @@
 
       <div class="prose">
         <ul>
-          <li><strong>O solo e a saúde das árvores.</strong> Quanto mais altos, melhor o azeite. Com a saúde das árvores abaixo de 40, a pontuação cai mais rápido.</li>
-          <li><strong>O nível de poda.</strong> A poda leve soma 1 ponto, a moderada 3 e a intensa 5. A moderada custa 10% da safra, e a intensa, 25%.</li>
+          <li><strong>O solo e a saúde das árvores.</strong> Quanto mais altos os dois valores, melhor o azeite. Com a saúde das árvores abaixo de 40, a pontuação cai mais rápido.</li>
+          <li><strong>O nível de poda.</strong> A poda leve soma 1 ponto, a moderada 3 e a intensa 5. A moderada custa 10% da safra, e a intensa, 25%. O nível muda com “Ajustar intensidade da poda”. “Poda intensa” é um trabalho à parte.</li>
           <li><strong>O raleio.</strong> O Raleio de flores soma 3 pontos, e o Raleio de frutos, 2.</li>
           <li><strong>O mês da colheita.</strong> Outubro soma 3 pontos, novembro 1,5 e dezembro 1.</li>
           <li><strong>A idade das árvores.</strong> O bônus vai de meio ponto aos 25 anos até 5 pontos aos 100.</li>
-          <li><strong>A região.</strong> A Tunísia dá o maior bônus, seguida de Toscana, Kalamata e Andaluzia.</li>
+          <li><strong>A região.</strong> A Tunísia dá o maior bônus, seguida da Toscana, de Kalamata e da Andaluzia.</li>
           <li><strong>As melhorias.</strong> Lagar e Laboratório de prova somam pontos em cada nível.</li>
         </ul>
       </div>
@@ -836,7 +836,7 @@
       </header>
 
       <div class="prose">
-        <p>A partir do ano 2, você pode trabalhar para ganhar o selo da sua região. É uma meta de longo prazo dentro do jogo. Tentar é grátis, e não custa nada se em algum ano você não cumprir os requisitos. Um lote conta quando atinge a qualidade da tabela, fica dentro do limite de acidez e espera 1,5 dia ou menos no lagar.</p>
+        <p>A partir do ano 2, você pode trabalhar para ganhar o selo da sua região. É uma meta de longo prazo dentro do jogo. Tentar é grátis, e não custa dinheiro se em algum ano você não cumprir os requisitos. Um lote conta quando atinge a qualidade da tabela, fica dentro do limite de acidez e espera 1,5 dia ou menos no lagar.</p>
         <table class="data is-small">
           <caption>O que um lote precisa ter em cada região</caption>
           <thead><tr><th scope="col">Região</th><th scope="col">Qualidade mínima</th><th scope="col">Acidez máxima</th></tr></thead>
@@ -861,7 +861,7 @@
       <div class="faq">
         <details>
           <summary>Meu azeite fez 90 pontos. Por que ele é só Virgem?</summary>
-          <p>Porque a acidez dele passa de 0,8%. A categoria é o mais baixo dos dois resultados, e uma pontuação alta não compensa isso. Da próxima vez, controle as pragas, colha mais cedo ou mande um lote menor para um moinho mais rápido.</p>
+          <p>Porque a acidez dele passa de 0,8%. Cada lote recebe a mais baixa de duas categorias, uma pela pontuação e outra pela acidez, e uma pontuação alta não compensa isso. Da próxima vez, controle as pragas, colha mais cedo ou mande um lote menor para um moinho mais rápido.</p>
         </details>
         <details>
           <summary>Filtrar diminui a acidez?</summary>
@@ -869,7 +869,7 @@
         </details>
         <details>
           <summary>Qual é o melhor moinho?</summary>
-          <p>Depende do lote. O moinho de pedra soma mais pontos, por isso combina com lotes pequenos. Um lote grande espera tanto ali que pode perder esses pontos e ganhar acidez. Para lotes grandes, a centrífuga é a escolha mais segura.</p>
+          <p>Depende do lote, do filtro e da variedade. Sozinho, o moinho de pedra é o que soma mais pontos, por isso combina com lotes pequenos. Um lote grande espera tanto ali que pode perder esses pontos e ganhar acidez. Para lotes grandes, a centrífuga é a escolha mais segura.</p>
         </details>
         <details>
           <summary>O Extravirgem do jogo é igual ao da vida real?</summary>

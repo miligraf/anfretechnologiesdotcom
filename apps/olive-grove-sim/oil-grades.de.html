@@ -114,7 +114,7 @@
         "name": "Mein Öl hat 90 Punkte. Warum ist es nur Nativ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Seine Säure liegt über 0,8 %. Es zählt das schlechtere der beiden Ergebnisse, ein hoher Qualitätswert gleicht das also nicht aus. Halte beim nächsten Mal die Schädlinge niedrig, pflücke früher oder bring eine kleinere Partie in eine schnellere Mühle."
+          "text": "Seine Säure liegt über 0,8 %. Jede Partie bekommt die niedrigere von zwei Güteklassen, eine nach dem Qualitätswert und eine nach der Säure. Ein hoher Qualitätswert gleicht das also nicht aus. Halte beim nächsten Mal den Schädlingsdruck niedrig, pflücke früher oder bring eine kleinere Partie in eine schnellere Mühle."
         }
       },
       {
@@ -130,7 +130,7 @@
         "name": "Welche Mühle ist die beste?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Das hängt von der Partie ab. Die Steinmühle bringt die meisten Punkte und passt deshalb zu kleinen Partien. Eine große Partie wartet dort so lange, dass sie diese Punkte wieder verlieren und Säure dazubekommen kann. Für große Partien ist die Zentrifuge die sicherere Wahl."
+          "text": "Das hängt von der Partie, dem Filter und der Sorte ab. Die Steinmühle selbst bringt die meisten Punkte und eignet sich deshalb für kleine Partien. Eine große Partie wartet dort so lange, dass sie diese Punkte wieder verlieren kann und ihre Säure steigt. Für große Partien ist die Zentrifuge die sicherere Wahl."
         }
       },
       {
@@ -154,7 +154,7 @@
         "name": "Kann ich das Siegel Geschützte Herkunft wieder verlieren?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja. Reicht ein Jahr nicht aus, erlischt das Siegel, bleibt aber in deiner Geschichte. Mit zwei erfolgreichen Jahren in Folge holst du es dir zurück."
+          "text": "Ja. Erfüllst du die Bedingungen in einem Jahr nicht, erlischt das Siegel, bleibt aber in deinem Verlauf vermerkt. Mit zwei erfolgreichen Jahren in Folge holst du es dir zurück."
         }
       }
     ]
@@ -679,7 +679,7 @@
       <div class="guide-intro">
         <p class="guide-kicker">Anleitung zu Olive Farm Sim</p>
         <h1 class="guide-title">So funktionieren Güteklassen und Säure</h1>
-        <p class="guide-lead">In Olive Farm Sim durchläuft jede Partie Olivenöl zwei Prüfungen: einen Qualitätswert und eine Säuremessung. Das schlechtere Ergebnis bestimmt die Güteklasse, und die Güteklasse bestimmt den Preis. Das sind die Regeln des Spiels, keine echte Zertifizierung.</p>
+        <p class="guide-lead">In Olive Farm Sim durchläuft jede Partie Olivenöl zwei Prüfungen: Die Qualität wird bewertet, die Säure gemessen. Jedes Ergebnis steht für eine Güteklasse, und die Partie bekommt die niedrigere der beiden. Die Güteklasse bestimmt den Preis. Das sind die Regeln des Spiels, keine echte Zertifizierung.</p>
       </div>
       <div class="guide-pic"><img src="region_tuscany.webp" srcset="region_tuscany-640.webp 640w, region_tuscany-1024.webp 1024w, region_tuscany.webp 1344w" sizes="(max-width: 859px) calc(100vw - 2rem), 440px" alt="Sanfte toskanische Hügel mit silbergrünen Olivenhainen um ein Steingehöft mit Zypressen." width="1344" height="896" fetchpriority="high"></div>
       <nav class="toc" aria-label="Auf dieser Seite">
@@ -713,7 +713,7 @@
             <tr><th scope="row">Lampante</th><td data-label="Qualitätswert">Unter 72</td><td data-label="Säure">Oder über 2 %, egal bei welchem Wert</td><td data-label="Preis">0,85x</td></tr>
           </tbody>
         </table>
-        <p>EVOO ist die englische Abkürzung für natives Olivenöl extra. Mit der Zahl in der Preisspalte wird der Grundpreis deiner Region multipliziert, noch vor den Konditionen des Abnehmers.</p>
+        <p>EVOO ist die englische Abkürzung für natives Olivenöl extra. Mit der Zahl bei „Preis“ wird der Grundpreis deiner Region multipliziert, noch vor den Konditionen des Abnehmers.</p>
         <p>Ein Beispiel: Eine Partie erreicht 90 Punkte. Mit 0,6 % Säure ist sie Premium EVOO. Mit 0,9 % ist dasselbe Öl nur noch Nativ, und der Preisfaktor fällt von 1,9x auf 1x.</p>
         <p>Die Grenzen von 0,8 % und 2 % gelten auch in Wirklichkeit für natives Olivenöl extra und natives Olivenöl. Die Punkte und die Güteklassen Premium EVOO und Grand Cru EVOO gehören zum Spiel.</p>
       </div>
@@ -726,12 +726,12 @@
       </header>
 
       <div class="prose">
-        <p>Säure steigt nur. Weder Mühle noch Filter senken sie, ein niedriger Wert beginnt also im Hain.</p>
+        <p>Die Säure kann nur steigen. Weder Mühle noch Filter senken sie, für einen niedrigen Wert musst du also schon im Hain sorgen.</p>
         <ul>
           <li>Jede Partie startet bei 0,2 %.</li>
           <li>Schädlinge erhöhen die Säure um 0,04 Prozentpunkte je 10 Punkte Schädlingsdruck.</li>
-          <li>Eine November-Ernte bringt 0,05 Prozentpunkte dazu, eine Dezember-Ernte 0,15. Mit Fliegenfallen sind es im Dezember nur 0,10.</li>
-          <li>Jeder Tag Wartezeit an der Mühle bringt 0,12 Prozentpunkte dazu.</li>
+          <li>Eine November-Ernte erhöht die Säure um 0,05 Prozentpunkte, eine Dezember-Ernte um 0,15. Mit Fliegenfallen sind es im Dezember nur 0,10.</li>
+          <li>Jeder Tag Wartezeit an der Mühle erhöht die Säure um 0,12 Prozentpunkte.</li>
         </ul>
       </div>
     </section>
@@ -747,7 +747,7 @@
           <div class="shot-mount"><img src="shot-de-2.webp" alt="Olive Farm Sim auf dem iPhone: Auswahl der Zentrifuge für eine Partie, mit erwarteter Güteklasse, Säure und Kosten." width="598" height="1300" loading="lazy" decoding="async"></div>
           <figcaption>Welche Mühle die Partie presst</figcaption>
         </figure>
-        <p>Jede Mühle presst pro Tag eine feste Menge, eine große Partie muss also Schlange stehen. Das Spiel zählt die durchschnittliche Wartezeit: die Hälfte der Zeit, die das Pressen der ganzen Partie dauert. Je länger sie ist, desto mehr Säure bekommt die Partie und desto mehr Qualität verliert sie. So wirkt sich die Wartezeit ohne Upgrades auf zwei Partien aus:</p>
+        <p>Jede Mühle presst pro Tag eine feste Menge, eine große Partie muss also warten. Das Spiel rechnet mit der durchschnittlichen Wartezeit: der Hälfte der Zeit, die das Pressen der ganzen Partie dauert. Je länger sie ist, desto stärker steigt die Säure und desto mehr Qualität verliert die Partie. So wirkt sich die Wartezeit ohne Upgrades auf zwei Partien aus:</p>
         <table class="data">
           <caption>Was das Warten kostet, nach Mühle und Größe der Partie</caption>
           <thead><tr><th scope="col">Mühle</th><th scope="col">Presst pro Tag</th><th scope="col">Partie von 600 kg</th><th scope="col">Partie von 1.200 kg</th></tr></thead>
@@ -768,7 +768,7 @@
       </header>
 
       <div class="prose">
-        <p>Jede Mühle und jeder Filter bringen Punkte für den Qualitätswert, und manche Paare bringen einen Bonus. Diese Tabelle zählt alle drei zusammen.</p>
+        <p>Jede Mühle und jeder Filter bringen Punkte für den Qualitätswert, und manche Kombinationen bringen einen Bonus. Die Tabelle zeigt jeweils die Summe.</p>
         <table class="data">
           <caption>Qualitätspunkte für jede Mühle und jeden Filter</caption>
           <thead><tr><th scope="col">Mühle</th><th scope="col">Ungefiltert (Olio Nuovo)</th><th scope="col">Papiergefiltert</th><th scope="col">Natürliche Klärung</th></tr></thead>
@@ -778,8 +778,8 @@
             <tr><th scope="row">Hydraulikpresse</th><td data-label="Ungefiltert (Olio Nuovo)">+3</td><td data-label="Papiergefiltert">+4</td><td data-label="Natürliche Klärung">+4,5</td></tr>
           </tbody>
         </table>
-        <p>Die Punkte sind nur die halbe Entscheidung. Die Steinmühle liefert am wenigsten Öl, die Zentrifuge am meisten. Ungefiltertes Öl behält sein ganzes Gewicht, natürlich geklärtes 93 % und papiergefiltertes 90 %. Pro Kilo kostet die Steinmühle am meisten und die Hydraulikpresse am wenigsten.</p>
-        <p>Auch die Sorte zählt. Die Steinmühle bringt bei Koroneiki, Coratina und Chetoui 3 Punkte dazu, bei Picual 2. Die Zentrifuge bringt bei Arbequina, Leccino und Chemlali 2 Punkte dazu. Frantoio gewinnt mit beiden 2 Punkte.</p>
+        <p>Die Punkte sind nicht alles. Die Steinmühle liefert am wenigsten Öl, die Zentrifuge am meisten. Ungefiltertes Öl behält sein ganzes Gewicht, natürlich geklärtes 93 % und papiergefiltertes 90 %. Pro Kilo kostet die Steinmühle am meisten und die Hydraulikpresse am wenigsten.</p>
+        <p>Auch die Sorte zählt. Die Steinmühle bringt bei Koroneiki, Coratina und Chetoui 3 zusätzliche Punkte, bei Picual 2. Die Zentrifuge bringt bei Arbequina, Leccino und Chemlali 2 zusätzliche Punkte. Frantoio gewinnt mit jeder der beiden 2 Punkte.</p>
       </div>
     </section>
 
@@ -791,8 +791,8 @@
 
       <div class="prose">
         <ul>
-          <li><strong>Boden und Baumgesundheit.</strong> Je höher beide sind, desto besser das Öl. Unter 40 Baumgesundheit fällt der Wert schneller.</li>
-          <li><strong>Schnittstufe.</strong> Ein leichter Schnitt bringt 1 Punkt, ein mäßiger 3 und ein starker 5. Der mäßige kostet 10 % der Ernte, der starke 25 %.</li>
+          <li><strong>Boden und Baumgesundheit.</strong> Je höher beide Werte sind, desto besser ist das Öl. Liegt die Baumgesundheit unter 40, sinkt der Qualitätswert schneller.</li>
+          <li><strong>Schnittstufe.</strong> Ein leichter Schnitt bringt 1 Punkt, ein mäßiger 3 und ein starker 5. Der mäßige kostet 10 % der Ernte, der starke 25 %. Die Stufe änderst du mit „Schnittintensität anpassen“. „Starker Rückschnitt“ ist eine eigene Aktion.</li>
           <li><strong>Ausdünnen.</strong> Blütenausdünnung bringt 3 Punkte, Fruchtausdünnung 2.</li>
           <li><strong>Der Erntemonat.</strong> Der Oktober bringt 3 Punkte, der November 1,5 und der Dezember 1.</li>
           <li><strong>Das Alter der Bäume.</strong> Der Bonus wächst von einem halben Punkt mit 25 Jahren auf 5 Punkte mit 100.</li>
@@ -825,7 +825,7 @@
             <tr><th scope="row">DOP-Gut (nur Toskana)</th><td data-label="Qualität">90</td><td data-label="Reputation">68</td><td data-label="Zahlung">70 % sofort, der Rest später</td></tr>
           </tbody>
         </table>
-        <p>Die letzten vier verlangen außerdem die Säure von Nativ extra: 0,8 % oder weniger. Spitzenkoch, Heritage-Exporteur und DOP-Gut zahlen 8 % mehr für Öl aus der Steinmühle. Großabnehmer und Genossenschaft zahlen mehr für Partien ab 500 kg.</p>
+        <p>Für die letzten vier gilt außerdem die Säuregrenze von Nativ extra: 0,8 % oder weniger. Spitzenkoch, Heritage-Exporteur und DOP-Gut zahlen 8 % mehr für Öl aus der Steinmühle. Großabnehmer und Genossenschaft zahlen mehr für Partien ab 500 kg.</p>
       </div>
     </section>
 
@@ -836,7 +836,7 @@
       </header>
 
       <div class="prose">
-        <p>Ab Jahr 2 kannst du auf das Siegel deiner Region hinarbeiten. Es ist ein Langzeitziel im Spiel. Der Versuch ist kostenlos, und ein Jahr, das nicht reicht, kostet nichts. Eine Partie zählt, wenn sie die Qualität unten erreicht, die Säuregrenze einhält und höchstens 1,5 Tage an der Mühle wartet.</p>
+        <p>Ab Jahr 2 kannst du auf das Siegel deiner Region hinarbeiten. Es ist ein Langzeitziel im Spiel. Der Versuch ist kostenlos, und wenn du es in einem Jahr nicht schaffst, kostet das kein Geld. Eine Partie zählt, wenn sie die Mindestqualität aus der Tabelle erreicht, die Säuregrenze einhält und höchstens 1,5 Tage an der Mühle wartet.</p>
         <table class="data is-small">
           <caption>Was eine Partie in jeder Region braucht</caption>
           <thead><tr><th scope="col">Region</th><th scope="col">Qualität mindestens</th><th scope="col">Säure höchstens</th></tr></thead>
@@ -861,7 +861,7 @@
       <div class="faq">
         <details>
           <summary>Mein Öl hat 90 Punkte. Warum ist es nur Nativ?</summary>
-          <p>Seine Säure liegt über 0,8 %. Es zählt das schlechtere der beiden Ergebnisse, ein hoher Qualitätswert gleicht das also nicht aus. Halte beim nächsten Mal die Schädlinge niedrig, pflücke früher oder bring eine kleinere Partie in eine schnellere Mühle.</p>
+          <p>Seine Säure liegt über 0,8 %. Jede Partie bekommt die niedrigere von zwei Güteklassen, eine nach dem Qualitätswert und eine nach der Säure. Ein hoher Qualitätswert gleicht das also nicht aus. Halte beim nächsten Mal den Schädlingsdruck niedrig, pflücke früher oder bring eine kleinere Partie in eine schnellere Mühle.</p>
         </details>
         <details>
           <summary>Senkt das Filtern die Säure?</summary>
@@ -869,7 +869,7 @@
         </details>
         <details>
           <summary>Welche Mühle ist die beste?</summary>
-          <p>Das hängt von der Partie ab. Die Steinmühle bringt die meisten Punkte und passt deshalb zu kleinen Partien. Eine große Partie wartet dort so lange, dass sie diese Punkte wieder verlieren und Säure dazubekommen kann. Für große Partien ist die Zentrifuge die sicherere Wahl.</p>
+          <p>Das hängt von der Partie, dem Filter und der Sorte ab. Die Steinmühle selbst bringt die meisten Punkte und eignet sich deshalb für kleine Partien. Eine große Partie wartet dort so lange, dass sie diese Punkte wieder verlieren kann und ihre Säure steigt. Für große Partien ist die Zentrifuge die sicherere Wahl.</p>
         </details>
         <details>
           <summary>Ist Nativ extra im Spiel dasselbe wie in Wirklichkeit?</summary>
@@ -881,7 +881,7 @@
         </details>
         <details>
           <summary>Kann ich das Siegel Geschützte Herkunft wieder verlieren?</summary>
-          <p>Ja. Reicht ein Jahr nicht aus, erlischt das Siegel, bleibt aber in deiner Geschichte. Mit zwei erfolgreichen Jahren in Folge holst du es dir zurück.</p>
+          <p>Ja. Erfüllst du die Bedingungen in einem Jahr nicht, erlischt das Siegel, bleibt aber in deinem Verlauf vermerkt. Mit zwei erfolgreichen Jahren in Folge holst du es dir zurück.</p>
         </details>
       </div>
     </section>
