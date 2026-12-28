@@ -187,7 +187,7 @@
       <h1 class="doc-title">プライバシーポリシー</h1>
       <p class="doc-sub">Olive Farm Sim がお客様の情報をどのように扱うか。</p>
       <div class="doc-meta">
-        <span>最終更新日 · 2026年12月26日</span>
+        <span>最終更新日 · 2026年12月28日</span>
         <span>平易な言葉で説明</span>
       </div>
       <nav class="lang-row" aria-label="このポリシーの他言語版">
@@ -221,7 +221,7 @@
           <p>本アプリはプレイにアカウント、ログイン、登録を必要としません。お客様の氏名、メールアドレス、その他個人を特定できる情報を収集することはありません。</p>
           <p>アプリに組み込まれたサードパーティサービスは、以下に説明する限定的な仮名データを収集する場合があります。</p>
           <ul>
-            <li><strong>アプリ内課金（RevenueCat）—</strong> 本アプリは任意のアプリ内課金の管理にRevenueCatを使用しています。支払いはAppleが処理します。RevenueCatは、購入の提供と復元のために匿名のデバイス識別子と取引データを処理する場合があります。個人情報が共有されることはありません。<a href="https://www.revenuecat.com/privacy/">RevenueCatのプライバシーポリシー</a>をご覧ください。</li>
+            <li><strong>アプリ内課金（RevenueCat）—</strong> 本アプリは任意のアプリ内課金の管理にRevenueCatを使用しています。支払いは、ゲームをインストールしたストアに応じて、Apple（App Store）またはGoogle（Google Play）が処理します。RevenueCatは、購入の提供と復元のために匿名のデバイス識別子と取引データを処理する場合があります。個人情報が共有されることはありません。<a href="https://www.revenuecat.com/privacy/">RevenueCatのプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>アナリティクス（Firebase / Google Analytics）—</strong> 本アプリは、アプリインスタンスに限定された匿名の利用イベント（ゲームの開始や収穫の完了など）と、プレイのされ方を理解するための集計プロパティを記録します。このデータは仮名化されており——ログインや実際の身元とは結び付けられません——Googleはお客様のIPアドレスからおおよその位置情報を推定する場合があります。<a href="https://firebase.google.com/support/privacy">Firebase プライバシーとセキュリティ</a>および<a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>クラッシュ診断（Firebase Crashlytics）—</strong> アプリが予期せず終了した場合、クラッシュログ、デバイスおよび診断情報、インストール識別子がGoogleに送信されます。これはバグ修正に役立てるためのもので、お客様個人の特定には使用されません。<a href="https://firebase.google.com/support/privacy">Firebase プライバシーとセキュリティ</a>をご覧ください。</li>
           </ul>
@@ -232,7 +232,7 @@
         <span class="doc-num">iii.</span>
         <div>
           <h2>広告なし、追跡なし</h2>
-          <p>Olive Farm Sim は広告を表示せず、広告SDKも一切含まれていません。本アプリはiOSの広告識別子（IDFA）にアクセスせず、App Tracking Transparencyのプロンプトも表示しません（そもそも追跡を行わないため）。また、データブローカーや広告ネットワークとデータを共有することもありません。</p>
+          <p>Olive Farm Sim は広告を表示せず、広告SDKも一切含まれていません。本アプリはiOSの広告識別子（IDFA）にもAndroidの広告IDにもアクセスせず、App Tracking Transparencyのプロンプトも表示しません（そもそも追跡を行わないため）。また、データブローカーや広告ネットワークとデータを共有することもありません。</p>
         </div>
       </section>
 
@@ -248,7 +248,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>ネットワークの使用</h2>
-          <p>本アプリは、アプリ内課金の確認（RevenueCat）、および匿名のアナリティクスとクラッシュ診断をFirebase（Google）に送信するためにネットワークリクエストを行います。また、ゲーム設定のためにFirebase Remote Config（Google）を確認し、Game Centerにサインインしている場合は、獲得した実績をAppleに送信します。また、起動時には、当社のアップデートサービスであるShorebirdに、ゲームのコードの小さな更新がないかを確認します。</p>
+          <p>本アプリは、アプリ内課金の確認（RevenueCat）、および匿名のアナリティクスとクラッシュ診断をFirebase（Google）に送信するためにネットワークリクエストを行います。また、ゲーム設定のためにFirebase Remote Config（Google）を確認し、Game Centerにサインインしている場合は、獲得した実績をAppleに送信します。また、起動時には、当社のアップデートサービスであるShorebirdに、ゲームのコードの小さな更新がないかを確認します。この確認では、ランダムなインストール識別子、アプリのバージョン、プラットフォームが送信されます。更新に失敗した場合は、エラーメッセージも送信されます。</p>
           <p>基本的なゲームプレイは完全にオフラインで動作し、インターネットは不要です。</p>
         </div>
       </section>
@@ -257,7 +257,7 @@
         <span class="doc-num">vi.</span>
         <div>
           <h2>アプリ内課金</h2>
-          <p>本ゲームは無料で、4つの地域のうち2つが含まれています。任意の買い切り課金により、残りの地域を個別に、または「Estate Bundle」として、さらに純粋に外見を変更するだけの後援者パックをアンロックできます。サブスクリプション、消費型通貨、削除できる広告はありません。購入はAppleが処理し、私たちがお客様の支払いデータを目にすることはありません。「購入を復元」オプションは設定内でご利用いただけます。</p>
+          <p>本ゲームは無料で、4つの地域のうち2つが含まれています。任意の買い切り課金により、残りの地域を個別に、または「Estate Bundle」として、さらに純粋に外見を変更するだけの後援者パックをアンロックできます。サブスクリプション、消費型通貨、削除できる広告はありません。購入は、ゲームをインストールしたストアに応じてApple（App Store）またはGoogle（Google Play）が処理し、私たちがお客様の支払いデータを目にすることはありません。「購入を復元」オプションは設定内でご利用いただけます。</p>
         </div>
       </section>
 
@@ -275,7 +275,8 @@
           <h2>サードパーティサービス</h2>
           <p>Olive Farm Sim は以下のサードパーティサービスを統合しています：</p>
           <ul>
-            <li><strong>Apple —</strong> アプリ内課金の処理。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Apple —</strong> アプリ内課金の処理（App Storeからゲームをインストールした場合）。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Google —</strong> アプリ内課金の処理（Google Playからゲームをインストールした場合）。<a href="https://policies.google.com/privacy">プライバシーポリシー</a>。</li>
             <li><strong>RevenueCat —</strong> アプリ内課金の管理。<a href="https://www.revenuecat.com/privacy/">プライバシーポリシー</a>。</li>
             <li><strong>Firebase / Google Analytics —</strong> 匿名の利用状況分析。<a href="https://firebase.google.com/support/privacy">プライバシーとセキュリティ</a>。</li>
             <li><strong>Firebase Crashlytics（Google）—</strong> クラッシュレポート。<a href="https://firebase.google.com/support/privacy">プライバシーとセキュリティ</a>。</li>
@@ -289,13 +290,23 @@
       <section>
         <span class="doc-num">ix.</span>
         <div>
+          <h2>データの保存期間、削除、セキュリティ</h2>
+          <p>Google Analyticsは利用イベントを2か月間保存し、その後削除します。クラッシュレポートは90日間保存されます。購入記録は、購入の復元に必要な間、保存されます。</p>
+          <p>セーブデータはお客様のデバイスに保存されます。ゲームの設定から、またはゲームをアンインストールすることで削除できます。購入データや利用データの削除をご希望の場合は、<a id="privacy-delete-link" href="#privacy-email-link" style="overflow-wrap:anywhere">contactus [at] anfretechnologies [dot] com</a>までご連絡ください。</p>
+          <p>本アプリが送信するデータは、すべて通信時に暗号化されます。</p>
+        </div>
+      </section>
+
+      <section>
+        <span class="doc-num">x.</span>
+        <div>
           <h2>本ポリシーの変更</h2>
           <p>本ポリシーが更新された場合、変更内容は更新日とともにこのページに掲載されます。</p>
         </div>
       </section>
 
       <section>
-        <span class="doc-num">x.</span>
+        <span class="doc-num">xi.</span>
         <div>
           <h2>お問い合わせ</h2>
           <p>本プライバシーポリシーに関するご質問は、以下までお送りください：</p>
@@ -332,6 +343,9 @@
       if (!link) return;
       var email = String.fromCharCode.apply(null, localPartCodes) + "@" + String.fromCharCode.apply(null, domainCodes);
       link.href = "mailto:" + email;
+      var deleteLink = document.getElementById("privacy-delete-link");
+      deleteLink.href = link.href;
+      deleteLink.textContent = email;
       link.textContent = email;
       link.title = "Email " + email;
     })();

@@ -180,7 +180,7 @@
       <h1 class="doc-title">Politique de confidentialité</h1>
       <p class="doc-sub">Comment Olive Farm Sim traite vos informations.</p>
       <div class="doc-meta">
-        <span>Dernière mise à jour · 26 décembre 2026</span>
+        <span>Dernière mise à jour · 28 décembre 2026</span>
         <span>Langage clair</span>
       </div>
       <nav class="lang-row" aria-label="Cette politique dans d'autres langues">
@@ -214,7 +214,7 @@
           <p>L'application ne nécessite ni compte, ni identifiant, ni inscription pour jouer. Elle ne collecte ni votre nom, ni votre adresse e-mail, ni aucune autre information permettant de vous identifier personnellement.</p>
           <p>Les services tiers intégrés à l'application peuvent collecter des données pseudonymes limitées, décrites ci-dessous.</p>
           <ul>
-            <li><strong>Achats intégrés (RevenueCat) —</strong> l'application utilise RevenueCat pour gérer les achats intégrés facultatifs. Apple traite le paiement. RevenueCat peut traiter des identifiants d'appareil anonymes et des données de transaction afin de délivrer et de restaurer les achats. Aucune information personnelle n'est partagée. Consultez la <a href="https://www.revenuecat.com/privacy/">politique de confidentialité de RevenueCat</a>.</li>
+            <li><strong>Achats intégrés (RevenueCat) —</strong> l'application utilise RevenueCat pour gérer les achats intégrés facultatifs. Apple (App Store) ou Google (Google Play) traite le paiement, selon la boutique depuis laquelle vous avez installé le jeu. RevenueCat peut traiter des identifiants d'appareil anonymes et des données de transaction afin de délivrer et de restaurer les achats. Aucune information personnelle n'est partagée. Consultez la <a href="https://www.revenuecat.com/privacy/">politique de confidentialité de RevenueCat</a>.</li>
             <li><strong>Statistiques d'utilisation (Firebase / Google Analytics) —</strong> l'application enregistre des événements d'utilisation anonymes, limités à l'instance de l'application (comme le lancement d'une partie ou la fin d'une récolte), ainsi que des propriétés agrégées, afin de comprendre comment le jeu est joué. Ces données sont pseudonymes — elles ne sont liées ni à un compte ni à votre identité réelle — et Google peut déduire une localisation approximative de votre adresse IP. Consultez <a href="https://firebase.google.com/support/privacy">Firebase Confidentialité &amp; Sécurité</a> et la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</li>
             <li><strong>Diagnostics de plantage (Firebase Crashlytics) —</strong> en cas de plantage, l'application envoie à Google des journaux de plantage, des informations sur l'appareil et des données de diagnostic, ainsi qu'un identifiant d'installation. Cela nous aide à corriger les bugs et ne sert pas à vous identifier. Consultez <a href="https://firebase.google.com/support/privacy">Firebase Confidentialité &amp; Sécurité</a>.</li>
           </ul>
@@ -225,7 +225,7 @@
         <span class="doc-num">iii.</span>
         <div>
           <h2>Aucune publicité, aucun pistage</h2>
-          <p>Olive Farm Sim n'affiche aucune publicité et n'intègre aucun SDK publicitaire. L'application n'accède pas à l'identifiant publicitaire iOS (IDFA), n'affiche pas d'invite App Tracking Transparency (puisqu'elle ne piste jamais) et ne partage aucune donnée avec des courtiers en données ou des réseaux publicitaires.</p>
+          <p>Olive Farm Sim n'affiche aucune publicité et n'intègre aucun SDK publicitaire. L'application n'accède ni à l'identifiant publicitaire iOS (IDFA) ni à l'identifiant publicitaire Android, n'affiche pas d'invite App Tracking Transparency (puisqu'elle ne piste jamais) et ne partage aucune donnée avec des courtiers en données ou des réseaux publicitaires.</p>
         </div>
       </section>
 
@@ -241,7 +241,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>Utilisation du réseau</h2>
-          <p>L'application effectue des requêtes réseau pour vérifier les achats intégrés (RevenueCat) et pour envoyer des statistiques anonymes et des diagnostics de plantage à Firebase (Google). Elle consulte aussi Firebase Remote Config (Google) pour les réglages du jeu et, si vous êtes connecté à Game Center, transmet à Apple les succès que vous obtenez. Au lancement, l'application interroge aussi Shorebird, notre service de mise à jour, pour vérifier s'il existe de petites mises à jour du code du jeu.</p>
+          <p>L'application effectue des requêtes réseau pour vérifier les achats intégrés (RevenueCat) et pour envoyer des statistiques anonymes et des diagnostics de plantage à Firebase (Google). Elle consulte aussi Firebase Remote Config (Google) pour les réglages du jeu et, si vous êtes connecté à Game Center, transmet à Apple les succès que vous obtenez. Au lancement, l'application interroge aussi Shorebird, notre service de mise à jour, pour vérifier s'il existe de petites mises à jour du code du jeu. Cette vérification envoie un identifiant d'installation aléatoire, la version de l'application et la plateforme&nbsp;; si une mise à jour échoue, le texte de l'erreur est également envoyé.</p>
           <p>Le cœur du jeu fonctionne entièrement hors ligne et ne nécessite aucune connexion Internet.</p>
         </div>
       </section>
@@ -250,7 +250,7 @@
         <span class="doc-num">vi.</span>
         <div>
           <h2>Achats intégrés</h2>
-          <p>Le jeu est gratuit, avec deux de ses quatre régions incluses. Des achats uniques facultatifs déverrouillent les régions restantes (individuellement ou via l'Estate Bundle) ainsi qu'un pack de soutien purement cosmétique. Il n'y a ni abonnements, ni monnaies consommables, ni publicités à supprimer. Les achats sont traités par Apple ; nous ne voyons jamais vos informations de paiement. Une option « Restaurer les achats » est disponible dans les réglages.</p>
+          <p>Le jeu est gratuit, avec deux de ses quatre régions incluses. Des achats uniques facultatifs déverrouillent les régions restantes (individuellement ou via l'Estate Bundle) ainsi qu'un pack de soutien purement cosmétique. Il n'y a ni abonnements, ni monnaies consommables, ni publicités à supprimer. Les achats sont traités par Apple (App Store) ou par Google (Google Play), selon la boutique depuis laquelle vous avez installé le jeu ; nous ne voyons jamais vos informations de paiement. Une option « Restaurer les achats » est disponible dans les réglages.</p>
         </div>
       </section>
 
@@ -268,7 +268,8 @@
           <h2>Services tiers</h2>
           <p>Olive Farm Sim intègre les services tiers suivants :</p>
           <ul>
-            <li><strong>Apple —</strong> traite les achats intégrés. <a href="https://www.apple.com/legal/privacy/">Politique de confidentialité</a>.</li>
+            <li><strong>Apple —</strong> traite les achats intégrés, si vous avez installé le jeu depuis l'App Store. <a href="https://www.apple.com/legal/privacy/">Politique de confidentialité</a>.</li>
+            <li><strong>Google —</strong> traite les achats intégrés, si vous avez installé le jeu depuis Google Play. <a href="https://policies.google.com/privacy">Politique de confidentialité</a>.</li>
             <li><strong>RevenueCat —</strong> gestion des achats intégrés. <a href="https://www.revenuecat.com/privacy/">Politique de confidentialité</a>.</li>
             <li><strong>Firebase / Google Analytics —</strong> statistiques d'utilisation anonymes. <a href="https://firebase.google.com/support/privacy">Confidentialité &amp; Sécurité</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> rapports de plantage. <a href="https://firebase.google.com/support/privacy">Confidentialité &amp; Sécurité</a>.</li>
@@ -282,13 +283,23 @@
       <section>
         <span class="doc-num">ix.</span>
         <div>
+          <h2>Conservation, suppression et sécurité des données</h2>
+          <p>Google Analytics conserve les événements d'utilisation pendant 2 mois, puis les supprime. Les rapports de plantage sont conservés pendant 90 jours. Les données d'achat sont conservées aussi longtemps que nécessaire pour restaurer votre achat.</p>
+          <p>Vos parties sauvegardées restent sur votre appareil&nbsp;: vous pouvez les supprimer dans les réglages du jeu ou en désinstallant le jeu. Pour nous demander de supprimer des données d'achat ou d'utilisation, écrivez à <a id="privacy-delete-link" href="#privacy-email-link" style="overflow-wrap:anywhere">contactus [at] anfretechnologies [dot] com</a>.</p>
+          <p>Toutes les données envoyées par l'application sont chiffrées en transit.</p>
+        </div>
+      </section>
+
+      <section>
+        <span class="doc-num">x.</span>
+        <div>
           <h2>Modifications de cette politique</h2>
           <p>Si cette politique est mise à jour, les modifications seront publiées sur cette page avec une date actualisée.</p>
         </div>
       </section>
 
       <section>
-        <span class="doc-num">x.</span>
+        <span class="doc-num">xi.</span>
         <div>
           <h2>Contact</h2>
           <p>Les questions concernant cette politique de confidentialité peuvent être envoyées à :</p>
@@ -325,6 +336,9 @@
       if (!link) return;
       var email = String.fromCharCode.apply(null, localPartCodes) + "@" + String.fromCharCode.apply(null, domainCodes);
       link.href = "mailto:" + email;
+      var deleteLink = document.getElementById("privacy-delete-link");
+      deleteLink.href = link.href;
+      deleteLink.textContent = email;
       link.textContent = email;
       link.title = "Email " + email;
     })();
