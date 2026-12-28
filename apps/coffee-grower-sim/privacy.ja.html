@@ -514,7 +514,7 @@
       <h1 class="doc-title">プライバシーポリシー</h1>
       <p class="doc-sub">Coffee Farm Simがあなたの情報をどう扱うか。</p>
       <div class="doc-meta">
-        <span>更新日 · 2026年12月26日</span>
+        <span>更新日 · 2026年12月28日</span>
         <span>平易な言葉で</span>
       </div>
       <nav class="lang-row" aria-label="このポリシーの他言語版">
@@ -547,7 +547,7 @@
           <p>本アプリのプレイにアカウント、ログイン、登録は一切必要ありません。お客様の氏名、メールアドレス、その他の個人を特定できる情報を収集することはありません。</p>
           <p>アプリに組み込まれた第三者サービスは、以下に説明する限定的なデータを収集する場合があります。</p>
           <ul>
-            <li><strong>アプリ内購入（RevenueCat）—</strong> アプリはオプションのアプリ内購入を管理するためにRevenueCatを使用します。支払いはAppleが処理します。RevenueCatは購入を処理・検証するために匿名のデバイス識別子と取引データを収集する場合があります。個人情報が共有されることはありません。<a href="https://www.revenuecat.com/privacy/">RevenueCatのプライバシーポリシー</a>をご覧ください。</li>
+            <li><strong>アプリ内購入（RevenueCat）—</strong> アプリはオプションのアプリ内購入を管理するためにRevenueCatを使用します。支払いは、ゲームをインストールしたストアに応じて、Apple（App Store）またはGoogle（Google Play）が処理します。RevenueCatは購入を処理・検証するために匿名のデバイス識別子と取引データを収集する場合があります。個人情報が共有されることはありません。<a href="https://www.revenuecat.com/privacy/">RevenueCatのプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>分析（Firebase / Google Analytics）—</strong> アプリはプレイの理解のため、匿名かつアプリインスタンスに限定された利用イベント（ゲーム開始やシーズン完了など）と集計プロパティを記録します。このデータは仮名化されており、ログインや実際の身元とは結び付けられませんが、GoogleはIPアドレスからおおよその位置を推定する場合があります。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>および<a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>クラッシュ診断（Firebase Crashlytics）—</strong> アプリがクラッシュすると、クラッシュログ、デバイス情報、診断情報、インストール識別子がGoogleに送信されます。これはバグ修正に役立てられ、お客様個人を特定するために使用されることはありません。アプリはリモート設定を調整するため、Firebase Remote Config（インストール識別子のみ）も使用します。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>をご覧ください。</li>
           </ul>
@@ -566,7 +566,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>ネットワークの利用</h2>
-          <p>アプリは、アプリ内購入の検証（RevenueCat）、匿名の分析データとクラッシュ診断のFirebase（Google）への送信のためにネットワークリクエストを行います。また、ゲーム設定のためにFirebase Remote Config（Google）を確認し、Game Centerにサインインしている場合は、獲得した実績をAppleに送信します。また、起動時には、当社のアップデートサービスであるShorebirdに、ゲームのコードの小さな更新がないかを確認します。基本的なゲームプレイは完全にオフラインで動作し、インターネット接続を必要としません。</p>
+          <p>アプリは、アプリ内購入の検証（RevenueCat）、匿名の分析データとクラッシュ診断のFirebase（Google）への送信のためにネットワークリクエストを行います。また、ゲーム設定のためにFirebase Remote Config（Google）を確認し、Game Centerにサインインしている場合は、獲得した実績をAppleに送信します。また、起動時には、当社のアップデートサービスであるShorebirdに、ゲームのコードの小さな更新がないかを確認します。この確認では、ランダムなインストール識別子、アプリのバージョン、プラットフォームが送信されます。更新に失敗した場合は、エラーメッセージも送信されます。基本的なゲームプレイは完全にオフラインで動作し、インターネット接続を必要としません。</p>
         </div>
       </section>
 
@@ -574,7 +574,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>広告なし、追跡なし</h2>
-          <p>Coffee Farm Sim は広告を表示せず、広告SDKも一切含まれていません。本アプリはiOSの広告識別子（IDFA）にアクセスせず、App Tracking Transparencyのプロンプトも表示しません（そもそも追跡を行わないため）。また、データブローカーや広告ネットワークとデータを共有することもありません。</p>
+          <p>Coffee Farm Sim は広告を表示せず、広告SDKも一切含まれていません。本アプリはiOSの広告識別子（IDFA）にもAndroidの広告IDにもアクセスせず、App Tracking Transparencyのプロンプトも表示しません（そもそも追跡を行わないため）。また、データブローカーや広告ネットワークとデータを共有することもありません。</p>
         </div>
       </section>
 
@@ -592,7 +592,8 @@
           <h2>第三者サービス</h2>
           <p>Coffee Farm Simは以下の第三者サービスを組み込んでいます。</p>
           <ul>
-            <li><strong>Apple —</strong> アプリ内購入の処理。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Apple —</strong> アプリ内購入の処理（App Storeからゲームをインストールした場合）。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Google —</strong> アプリ内購入の処理（Google Playからゲームをインストールした場合）。<a href="https://policies.google.com/privacy">プライバシーポリシー</a>。</li>
             <li><strong>RevenueCat —</strong> アプリ内購入の管理。<a href="https://www.revenuecat.com/privacy/">プライバシーポリシー</a>。</li>
             <li><strong>Firebase / Google Analytics —</strong> 匿名の利用状況分析。<a href="https://firebase.google.com/support/privacy">プライバシーとセキュリティ</a>。</li>
             <li><strong>Firebase Crashlytics（Google）—</strong> クラッシュレポート。<a href="https://firebase.google.com/support/privacy">プライバシーとセキュリティ</a>。</li>
@@ -606,13 +607,23 @@
       <section>
         <span class="doc-num">viii.</span>
         <div>
+          <h2>データの保存期間、削除、セキュリティ</h2>
+          <p>Google Analyticsは利用イベントを2か月間保存し、その後削除します。クラッシュレポートは90日間保存されます。購入記録は、購入の復元に必要な間、保存されます。</p>
+          <p>セーブデータはお客様のデバイスに保存されます。ゲームの設定から、またはゲームをアンインストールすることで削除できます。購入データや利用データの削除をご希望の場合は、<a id="privacy-delete-link" href="#privacy-email-link" style="overflow-wrap:anywhere">contactus [at] anfretechnologies [dot] com</a>までご連絡ください。</p>
+          <p>アプリが送信するデータは、すべて通信時に暗号化されます。</p>
+        </div>
+      </section>
+
+      <section>
+        <span class="doc-num">ix.</span>
+        <div>
           <h2>本ポリシーの変更</h2>
           <p>本ポリシーが更新された場合、変更内容は更新日とともに本ページに掲載されます。</p>
         </div>
       </section>
 
       <section>
-        <span class="doc-num">ix.</span>
+        <span class="doc-num">x.</span>
         <div>
           <h2>お問い合わせ</h2>
           <p>本プライバシーポリシーに関するご質問は、以下までお送りください。</p>
@@ -655,6 +666,9 @@
       if (!link) return;
       var email = String.fromCharCode.apply(null, localPartCodes) + "@" + String.fromCharCode.apply(null, domainCodes);
       link.href = "mailto:" + email;
+      var deleteLink = document.getElementById("privacy-delete-link");
+      deleteLink.href = link.href;
+      deleteLink.textContent = email;
       link.textContent = email;
       link.title = "Email " + email;
     })();

@@ -508,7 +508,7 @@
       <h1 class="doc-title">Privacy Policy</h1>
       <p class="doc-sub">How Coffee Farm Sim handles your information.</p>
       <div class="doc-meta">
-        <span>Last updated · Dec 26, 2026</span>
+        <span>Last updated · Dec 28, 2026</span>
         <span>Plain language</span>
       </div>
       <nav class="lang-row" aria-label="This policy in other languages">
@@ -541,7 +541,7 @@
           <p>The app does not require an account, login, or registration to play. It does not collect your name, email address, or other personally identifiable information.</p>
           <p>Third-party services integrated into the app may collect limited data as described below.</p>
           <ul>
-            <li><strong>In-App Purchases (RevenueCat) —</strong> The app uses RevenueCat to manage optional in-app purchases. Apple processes the payment. RevenueCat may collect anonymous device identifiers and purchase transaction data to process and verify purchases. No personal information is shared. See the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</li>
+            <li><strong>In-App Purchases (RevenueCat) —</strong> The app uses RevenueCat to manage optional in-app purchases. Apple (App Store) or Google (Google Play) processes the payment, depending on which store you installed the game from. RevenueCat may collect anonymous device identifiers and purchase transaction data to process and verify purchases. No personal information is shared. See the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</li>
             <li><strong>Analytics (Firebase / Google Analytics) —</strong> the app records anonymous, app-instance-scoped usage events (such as starting a game or completing a season) and aggregate properties to understand how the game is played. This data is pseudonymous — it is not tied to a login or your real identity — and Google may derive an approximate location from your IP address. See the <a href="https://firebase.google.com/support/privacy">Firebase Privacy &amp; Security</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
             <li><strong>Crash diagnostics (Firebase Crashlytics) —</strong> when the app crashes, it sends crash logs, device and diagnostic information, and an install identifier to Google. This helps us fix bugs and is not used to identify you. The app also uses Firebase Remote Config (install identifier only) to adjust settings remotely. See the <a href="https://firebase.google.com/support/privacy">Firebase Privacy &amp; Security</a>.</li>
           </ul>
@@ -560,7 +560,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>Network usage</h2>
-          <p>The app makes network requests to verify in-app purchases (RevenueCat) and send anonymous analytics and crash diagnostics to Firebase (Google). It also checks Firebase Remote Config (Google) for game settings and, if you are signed in to Game Center, reports the achievements you earn to Apple. At launch the app also checks Shorebird, our update service, for small updates to the game's code. Core gameplay is fully offline and does not require an internet connection.</p>
+          <p>The app makes network requests to verify in-app purchases (RevenueCat) and send anonymous analytics and crash diagnostics to Firebase (Google). It also checks Firebase Remote Config (Google) for game settings and, if you are signed in to Game Center, reports the achievements you earn to Apple. At launch the app also checks Shorebird, our update service, for small updates to the game's code. This check sends a random install identifier, the app version, and the platform; if an update fails, the error text is sent too. Core gameplay is fully offline and does not require an internet connection.</p>
         </div>
       </section>
 
@@ -568,7 +568,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>No advertising, no tracking</h2>
-          <p>Coffee Farm Sim shows no ads and includes no advertising SDK. The app does not access the iOS Advertising Identifier (IDFA), does not present an App Tracking Transparency prompt (because it never tracks), and does not share data with data brokers or advertising networks.</p>
+          <p>Coffee Farm Sim shows no ads and includes no advertising SDK. The app does not access the iOS Advertising Identifier (IDFA) or the Android advertising ID, does not present an App Tracking Transparency prompt (because it never tracks), and does not share data with data brokers or advertising networks.</p>
         </div>
       </section>
 
@@ -586,7 +586,8 @@
           <h2>Third-party services</h2>
           <p>Coffee Farm Sim integrates the following third-party services:</p>
           <ul>
-            <li><strong>Apple —</strong> processes in-app purchases. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a>.</li>
+            <li><strong>Apple —</strong> processes in-app purchases, if you installed the game from the App Store. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a>.</li>
+            <li><strong>Google —</strong> processes in-app purchases, if you installed the game from Google Play. <a href="https://policies.google.com/privacy">Privacy policy</a>.</li>
             <li><strong>RevenueCat —</strong> in-app purchase management. <a href="https://www.revenuecat.com/privacy/">Privacy policy</a>.</li>
             <li><strong>Firebase / Google Analytics —</strong> anonymous usage analytics. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
             <li><strong>Firebase Crashlytics (Google) —</strong> crash reporting. <a href="https://firebase.google.com/support/privacy">Privacy &amp; Security</a>.</li>
@@ -600,13 +601,23 @@
       <section>
         <span class="doc-num">viii.</span>
         <div>
+          <h2>Data retention, deletion, and security</h2>
+          <p>Google Analytics keeps usage events for 2 months, then deletes them. Crash reports are kept for 90 days. Purchase records are kept as long as they are needed to restore your purchase.</p>
+          <p>Your saved games stay on your device: delete them in the game's Settings, or by uninstalling the game. To ask us to delete purchase or usage data, write to <a id="privacy-delete-link" href="#privacy-email-link" style="overflow-wrap:anywhere">contactus [at] anfretechnologies [dot] com</a>.</p>
+          <p>All data the app sends is encrypted in transit.</p>
+        </div>
+      </section>
+
+      <section>
+        <span class="doc-num">ix.</span>
+        <div>
           <h2>Changes to this policy</h2>
           <p>If this policy is updated, the changes will be posted on this page with an updated date.</p>
         </div>
       </section>
 
       <section>
-        <span class="doc-num">ix.</span>
+        <span class="doc-num">x.</span>
         <div>
           <h2>Contact</h2>
           <p>Questions about this Privacy Policy can be sent to:</p>
@@ -649,6 +660,9 @@
       if (!link) return;
       var email = String.fromCharCode.apply(null, localPartCodes) + "@" + String.fromCharCode.apply(null, domainCodes);
       link.href = "mailto:" + email;
+      var deleteLink = document.getElementById("privacy-delete-link");
+      deleteLink.href = link.href;
+      deleteLink.textContent = email;
       link.textContent = email;
       link.title = "Email " + email;
     })();

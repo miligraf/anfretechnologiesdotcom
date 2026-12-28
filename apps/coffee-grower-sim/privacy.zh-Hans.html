@@ -514,7 +514,7 @@
       <h1 class="doc-title">隐私政策</h1>
       <p class="doc-sub">Coffee Farm Sim 如何处理你的信息。</p>
       <div class="doc-meta">
-        <span>更新于 · 2026年12月26日</span>
+        <span>更新于 · 2026年12月28日</span>
         <span>通俗易懂</span>
       </div>
       <nav class="lang-row" aria-label="本政策的其他语言版本">
@@ -547,7 +547,7 @@
           <p>本应用无需账号、登录或注册即可游玩。它不会收集你的姓名、电子邮件地址或其他个人身份信息。</p>
           <p>应用内集成的第三方服务可能会收集下列有限的数据。</p>
           <ul>
-            <li><strong>应用内购买（RevenueCat）—</strong> 本应用使用 RevenueCat 管理可选的应用内购买。付款由 Apple 处理。RevenueCat 可能会收集匿名设备标识符和交易数据，用于处理和验证购买。不会共享任何个人信息。请参阅 <a href="https://www.revenuecat.com/privacy/">RevenueCat 隐私权政策</a>。</li>
+            <li><strong>应用内购买（RevenueCat）—</strong> 本应用使用 RevenueCat 管理可选的应用内购买。付款由 Apple（App Store）或 Google（Google Play）处理，具体取决于你从哪个商店安装了游戏。RevenueCat 可能会收集匿名设备标识符和交易数据，用于处理和验证购买。不会共享任何个人信息。请参阅 <a href="https://www.revenuecat.com/privacy/">RevenueCat 隐私权政策</a>。</li>
             <li><strong>分析（Firebase / Google Analytics）—</strong> 为了解玩法，应用会记录匿名且仅限于该应用实例的使用事件（如开始游戏或完成一个赛季）以及汇总属性。这些数据经过假名化处理——不与登录信息或你的真实身份关联——但 Google 可能会根据你的 IP 地址推断大致位置。请参阅 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>及 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</li>
             <li><strong>崩溃诊断（Firebase Crashlytics）—</strong> 当应用崩溃时，会向 Google 发送崩溃日志、设备与诊断信息以及安装标识符。这有助于我们修复错误，不会用于识别你的身份。应用还会使用 Firebase Remote Config（仅安装标识符）来远程调整配置。请参阅 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
           </ul>
@@ -566,7 +566,7 @@
         <span class="doc-num">iv.</span>
         <div>
           <h2>网络使用</h2>
-          <p>本应用会发出网络请求，用于验证应用内购买（RevenueCat），以及向 Firebase（Google）发送匿名分析数据和崩溃诊断信息。它还会向 Firebase Remote Config（Google）获取游戏设置；如果你已登录 Game Center，还会把你获得的成就发送给 Apple。应用启动时，还会向我们的更新服务 Shorebird 检查是否有针对游戏代码的小更新。核心玩法完全离线，无需联网。</p>
+          <p>本应用会发出网络请求，用于验证应用内购买（RevenueCat），以及向 Firebase（Google）发送匿名分析数据和崩溃诊断信息。它还会向 Firebase Remote Config（Google）获取游戏设置；如果你已登录 Game Center，还会把你获得的成就发送给 Apple。应用启动时，还会向我们的更新服务 Shorebird 检查是否有针对游戏代码的小更新。检查时会发送随机生成的安装标识符、应用版本和平台信息；如果更新失败，还会发送错误信息文本。核心玩法完全离线，无需联网。</p>
         </div>
       </section>
 
@@ -574,7 +574,7 @@
         <span class="doc-num">v.</span>
         <div>
           <h2>无广告，无追踪</h2>
-          <p>Coffee Farm Sim 不展示任何广告，也不包含任何广告 SDK。本应用不会访问 iOS 广告标识符（IDFA），不会显示应用跟踪透明度提示（因为它从不进行追踪），也不会与数据代理商或广告网络共享数据。</p>
+          <p>Coffee Farm Sim 不展示任何广告，也不包含任何广告 SDK。本应用不会访问 iOS 广告标识符（IDFA）或 Android 广告 ID，不会显示应用跟踪透明度提示（因为它从不进行追踪），也不会与数据代理商或广告网络共享数据。</p>
         </div>
       </section>
 
@@ -592,7 +592,8 @@
           <h2>第三方服务</h2>
           <p>Coffee Farm Sim 集成了以下第三方服务：</p>
           <ul>
-            <li><strong>Apple —</strong> 处理应用内购买。<a href="https://www.apple.com/legal/privacy/">隐私权政策</a>。</li>
+            <li><strong>Apple —</strong> 处理应用内购买（如果你从 App Store 安装了游戏）。<a href="https://www.apple.com/legal/privacy/">隐私权政策</a>。</li>
+            <li><strong>Google —</strong> 处理应用内购买（如果你从 Google Play 安装了游戏）。<a href="https://policies.google.com/privacy">隐私权政策</a>。</li>
             <li><strong>RevenueCat —</strong> 应用内购买管理。<a href="https://www.revenuecat.com/privacy/">隐私权政策</a>。</li>
             <li><strong>Firebase / Google Analytics —</strong> 匿名使用情况分析。<a href="https://firebase.google.com/support/privacy">隐私与安全</a>。</li>
             <li><strong>Firebase Crashlytics（Google）—</strong> 崩溃报告。<a href="https://firebase.google.com/support/privacy">隐私与安全</a>。</li>
@@ -606,13 +607,23 @@
       <section>
         <span class="doc-num">viii.</span>
         <div>
+          <h2>数据保留、删除与安全</h2>
+          <p>Google Analytics 会将使用事件保留 2 个月，之后将其删除。崩溃报告保留 90 天。购买记录仅在恢复你的已购项目所需的期限内保留。</p>
+          <p>你的游戏存档保存在你的设备上：你可以在游戏的设置中删除，也可以通过卸载游戏来删除。如需我们删除购买数据或使用数据，请发送邮件至 <a id="privacy-delete-link" href="#privacy-email-link" style="overflow-wrap:anywhere">contactus [at] anfretechnologies [dot] com</a>。</p>
+          <p>本应用发送的所有数据在传输过程中均经过加密。</p>
+        </div>
+      </section>
+
+      <section>
+        <span class="doc-num">ix.</span>
+        <div>
           <h2>本政策的变更</h2>
           <p>如本政策发生更新，变更内容将连同更新日期一并发布在本页面上。</p>
         </div>
       </section>
 
       <section>
-        <span class="doc-num">ix.</span>
+        <span class="doc-num">x.</span>
         <div>
           <h2>联系方式</h2>
           <p>如对本隐私政策有任何疑问，请通过以下方式联系我们：</p>
@@ -655,6 +666,9 @@
       if (!link) return;
       var email = String.fromCharCode.apply(null, localPartCodes) + "@" + String.fromCharCode.apply(null, domainCodes);
       link.href = "mailto:" + email;
+      var deleteLink = document.getElementById("privacy-delete-link");
+      deleteLink.href = link.href;
+      deleteLink.textContent = email;
       link.textContent = email;
       link.title = "Email " + email;
     })();
