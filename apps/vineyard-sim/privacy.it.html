@@ -520,7 +520,7 @@
       <div class="doc-title-rule" aria-hidden="true"></div>
       <p class="doc-sub">Come Vineyard Sim gestisce le tue informazioni.</p>
       <div class="doc-meta">
-        <span>Aggiornato · 26 dicembre 2026</span>
+        <span>Aggiornato · 28 dicembre 2026</span>
         <span>Linguaggio semplice</span>
       </div>
 
@@ -554,7 +554,7 @@
           <p>L'app non richiede un account, un accesso o una registrazione per giocare. Non raccoglie il tuo nome, il tuo indirizzo email o altre informazioni personali identificabili.</p>
           <p>I servizi di terze parti integrati nell'app possono raccogliere dati limitati, come descritto di seguito.</p>
           <ul>
-            <li><strong>Acquisti in-app (RevenueCat) —</strong> l'app utilizza RevenueCat per gestire gli acquisti in-app facoltativi. Apple elabora il pagamento. RevenueCat può raccogliere identificatori anonimi del dispositivo e dati delle transazioni per elaborare e verificare gli acquisti. Non viene condivisa alcuna informazione personale. Consulta l'<a href="https://www.revenuecat.com/privacy/">Informativa sulla privacy di RevenueCat</a>.</li>
+            <li><strong>Acquisti in-app (RevenueCat) —</strong> l'app utilizza RevenueCat per gestire gli acquisti in-app facoltativi. Il pagamento è elaborato da Apple (App Store) o da Google (Google Play), a seconda dello store da cui hai installato il gioco. RevenueCat può raccogliere identificatori anonimi del dispositivo e dati delle transazioni per elaborare e verificare gli acquisti. Non viene condivisa alcuna informazione personale. Consulta l'<a href="https://www.revenuecat.com/privacy/">Informativa sulla privacy di RevenueCat</a>.</li>
             <li><strong>Analisi (Firebase / Google Analytics) —</strong> l'app registra eventi di utilizzo anonimi e limitati all'istanza dell'app (come l'avvio di una partita o il completamento di una stagione) e proprietà aggregate per capire come viene giocato il gioco. Questi dati sono pseudonimi — non sono collegati a un accesso o alla tua identità reale — e Google può ricavare una posizione approssimativa dal tuo indirizzo IP. Consulta <a href="https://firebase.google.com/support/privacy">Firebase Privacy e sicurezza</a> e l'<a href="https://policies.google.com/privacy">Informativa sulla privacy di Google</a>.</li>
             <li><strong>Diagnostica di arresti anomali e prestazioni (Firebase Crashlytics &amp; Performance Monitoring) —</strong> in caso di arresto anomalo o per monitorare la stabilità, l'app invia a Google i log degli arresti, informazioni sul dispositivo e diagnostiche e un identificatore di installazione. Questo ci aiuta a correggere i bug e a migliorare le prestazioni e non viene usato per identificarti. L'app utilizza inoltre Firebase Remote Config (solo identificatore di installazione) per modificare le impostazioni da remoto. Consulta <a href="https://firebase.google.com/support/privacy">Firebase Privacy e sicurezza</a>.</li>
           </ul>
@@ -573,7 +573,7 @@
         <span class="doc-num">IV.</span>
         <div>
           <h2>Utilizzo della rete</h2>
-          <p>L'app effettua richieste di rete per verificare gli acquisti in-app (RevenueCat) e inviare dati di analisi anonimi e diagnostiche di arresti anomali/prestazioni a Firebase (Google). Consulta inoltre Firebase Remote Config (Google) per le impostazioni di gioco e, se hai effettuato l'accesso a Game Center, invia ad Apple gli obiettivi che ottieni. All'avvio l'app controlla anche Shorebird, il nostro servizio di aggiornamento, per piccoli aggiornamenti del codice del gioco. Il cuore del gioco è completamente offline e non richiede una connessione a Internet.</p>
+          <p>L'app effettua richieste di rete per verificare gli acquisti in-app (RevenueCat) e inviare dati di analisi anonimi e diagnostiche di arresti anomali/prestazioni a Firebase (Google). Consulta inoltre Firebase Remote Config (Google) per le impostazioni di gioco e, se hai effettuato l'accesso a Game Center, invia ad Apple gli obiettivi che ottieni. All'avvio l'app controlla anche Shorebird, il nostro servizio di aggiornamento, per piccoli aggiornamenti del codice del gioco. Questo controllo invia un identificatore di installazione casuale, la versione dell'app e la piattaforma; se un aggiornamento non riesce, viene inviato anche il testo dell'errore. Il cuore del gioco è completamente offline e non richiede una connessione a Internet.</p>
         </div>
       </section>
 
@@ -581,7 +581,7 @@
         <span class="doc-num">V.</span>
         <div>
           <h2>Niente pubblicità, niente tracciamento</h2>
-          <p>Vineyard Sim non mostra pubblicità e non include alcun SDK pubblicitario. L'app non accede all'identificatore pubblicitario di iOS (IDFA), non mostra la richiesta App Tracking Transparency (perché non traccia mai) e non condivide dati con broker di dati o reti pubblicitarie.</p>
+          <p>Vineyard Sim non mostra pubblicità e non include alcun SDK pubblicitario. L'app non accede all'identificatore pubblicitario di iOS (IDFA) né all'ID pubblicità di Android, non mostra la richiesta App Tracking Transparency (perché non traccia mai) e non condivide dati con broker di dati o reti pubblicitarie.</p>
         </div>
       </section>
 
@@ -599,7 +599,8 @@
           <h2>Servizi di terze parti</h2>
           <p>Vineyard Sim integra i seguenti servizi di terze parti:</p>
           <ul>
-            <li><strong>Apple —</strong> elabora gli acquisti in-app. <a href="https://www.apple.com/legal/privacy/">Informativa sulla privacy</a>.</li>
+            <li><strong>Apple —</strong> elabora gli acquisti in-app, se hai installato il gioco dall'App Store. <a href="https://www.apple.com/legal/privacy/">Informativa sulla privacy</a>.</li>
+            <li><strong>Google —</strong> elabora gli acquisti in-app, se hai installato il gioco da Google Play. <a href="https://policies.google.com/privacy">Informativa sulla privacy</a>.</li>
             <li><strong>RevenueCat —</strong> gestione degli acquisti in-app. <a href="https://www.revenuecat.com/privacy/">Informativa sulla privacy</a>.</li>
             <li><strong>Firebase / Google Analytics —</strong> analisi d'uso anonima. <a href="https://firebase.google.com/support/privacy">Privacy e sicurezza</a>.</li>
             <li><strong>Firebase Crashlytics &amp; Performance (Google) —</strong> report di arresti anomali e diagnostica delle prestazioni. <a href="https://firebase.google.com/support/privacy">Privacy e sicurezza</a>.</li>
@@ -613,13 +614,23 @@
       <section>
         <span class="doc-num">VIII.</span>
         <div>
+          <h2>Conservazione, eliminazione e sicurezza dei dati</h2>
+          <p>Google Analytics conserva gli eventi di utilizzo per 2 mesi, poi li elimina. Le segnalazioni di arresto anomalo sono conservate per 90 giorni. I dati di acquisto sono conservati finché servono a ripristinare il tuo acquisto.</p>
+          <p>Le tue partite salvate restano sul tuo dispositivo: puoi eliminarle nelle impostazioni del gioco o disinstallando il gioco. Per chiederci di eliminare i dati di acquisto o di utilizzo, scrivi a <a id="privacy-delete-link" href="#privacy-email-link" style="overflow-wrap:anywhere">contactus [at] anfretechnologies [dot] com</a>.</p>
+          <p>Tutti i dati inviati dall'app sono crittografati in transito.</p>
+        </div>
+      </section>
+
+      <section>
+        <span class="doc-num">IX.</span>
+        <div>
           <h2>Modifiche a questa informativa</h2>
           <p>Se questa informativa viene aggiornata, le modifiche saranno pubblicate su questa pagina con una data aggiornata.</p>
         </div>
       </section>
 
       <section>
-        <span class="doc-num">IX.</span>
+        <span class="doc-num">X.</span>
         <div>
           <h2>Contatti</h2>
           <p>Le domande su questa informativa sulla privacy possono essere inviate a:</p>
@@ -662,6 +673,9 @@
       if (!link) return;
       var email = String.fromCharCode.apply(null, localPartCodes) + "@" + String.fromCharCode.apply(null, domainCodes);
       link.href = "mailto:" + email;
+      var deleteLink = document.getElementById("privacy-delete-link");
+      deleteLink.href = link.href;
+      deleteLink.textContent = email;
       link.textContent = email;
       link.title = "Email " + email;
     })();

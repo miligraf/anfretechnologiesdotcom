@@ -528,7 +528,7 @@
       <div class="doc-title-rule" aria-hidden="true"></div>
       <p class="doc-sub">Vineyard Sim 如何处理您的信息。</p>
       <div class="doc-meta">
-        <span>更新于 · 2026年12月26日</span>
+        <span>更新于 · 2026年12月28日</span>
         <span>通俗易懂的语言</span>
       </div>
 
@@ -562,7 +562,7 @@
           <p>本应用无需账户、登录或注册即可游玩。它不会收集您的姓名、电子邮箱或其他个人身份信息。</p>
           <p>应用内集成的第三方服务可能会收集下文所述的有限数据。</p>
           <ul>
-            <li><strong>应用内购买（RevenueCat）——</strong> 本应用使用 RevenueCat 管理可选的应用内购买。付款由 Apple 处理。RevenueCat 可能会收集匿名设备标识符和交易数据以处理和验证购买。不会共享任何个人信息。参见 <a href="https://www.revenuecat.com/privacy/">RevenueCat 隐私权政策</a>。</li>
+            <li><strong>应用内购买（RevenueCat）——</strong> 本应用使用 RevenueCat 管理可选的应用内购买。付款由 Apple（App Store）或 Google（Google Play）处理，具体取决于您从哪个商店安装了游戏。RevenueCat 可能会收集匿名设备标识符和交易数据以处理和验证购买。不会共享任何个人信息。参见 <a href="https://www.revenuecat.com/privacy/">RevenueCat 隐私权政策</a>。</li>
             <li><strong>分析（Firebase / Google Analytics）——</strong> 本应用会记录匿名的、以应用实例为范围的使用事件（如开始游戏或完成一个季节）以及汇总属性，以了解游戏的使用情况。此数据是假名化的——不与登录信息或您的真实身份关联——Google 可能会根据您的 IP 地址推断大致位置。参见 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>和 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</li>
             <li><strong>崩溃与性能诊断（Firebase Crashlytics 和 Performance Monitoring）——</strong> 当应用崩溃或为监控稳定性时，会向 Google 发送崩溃日志、设备和诊断信息以及安装标识符。这有助于我们修复错误和改进性能，不会用于识别您的身份。本应用还使用 Firebase Remote Config（仅安装标识符）远程调整设置。参见 <a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
           </ul>
@@ -581,7 +581,7 @@
         <span class="doc-num">IV.</span>
         <div>
           <h2>网络使用</h2>
-          <p>本应用会发起网络请求以验证应用内购买（RevenueCat），并向 Firebase（Google）发送匿名分析及崩溃/性能诊断数据。它还会向 Firebase Remote Config（Google）获取游戏设置；如果您已登录 Game Center，还会把您获得的成就发送给 Apple。应用启动时，还会向我们的更新服务 Shorebird 检查是否有针对游戏代码的小更新。核心游戏玩法完全离线，无需互联网连接。</p>
+          <p>本应用会发起网络请求以验证应用内购买（RevenueCat），并向 Firebase（Google）发送匿名分析及崩溃/性能诊断数据。它还会向 Firebase Remote Config（Google）获取游戏设置；如果您已登录 Game Center，还会把您获得的成就发送给 Apple。应用启动时，还会向我们的更新服务 Shorebird 检查是否有针对游戏代码的小更新。检查时会发送随机生成的安装标识符、应用版本和平台信息；如果更新失败，还会发送错误信息文本。核心游戏玩法完全离线，无需互联网连接。</p>
         </div>
       </section>
 
@@ -589,7 +589,7 @@
         <span class="doc-num">V.</span>
         <div>
           <h2>无广告，无追踪</h2>
-          <p>Vineyard Sim 不展示任何广告，也不包含任何广告 SDK。本应用不会访问 iOS 广告标识符（IDFA），不会显示应用跟踪透明度提示（因为它从不进行追踪），也不会与数据代理商或广告网络共享数据。</p>
+          <p>Vineyard Sim 不展示任何广告，也不包含任何广告 SDK。本应用不会访问 iOS 广告标识符（IDFA）或 Android 广告 ID，不会显示应用跟踪透明度提示（因为它从不进行追踪），也不会与数据代理商或广告网络共享数据。</p>
         </div>
       </section>
 
@@ -607,7 +607,8 @@
           <h2>第三方服务</h2>
           <p>Vineyard Sim 集成了以下第三方服务：</p>
           <ul>
-            <li><strong>Apple ——</strong> 处理应用内购买。<a href="https://www.apple.com/legal/privacy/">隐私权政策</a>。</li>
+            <li><strong>Apple ——</strong> 处理应用内购买（如果您从 App Store 安装了游戏）。<a href="https://www.apple.com/legal/privacy/">隐私权政策</a>。</li>
+            <li><strong>Google ——</strong> 处理应用内购买（如果您从 Google Play 安装了游戏）。<a href="https://policies.google.com/privacy">隐私权政策</a>。</li>
             <li><strong>RevenueCat ——</strong> 应用内购买管理。<a href="https://www.revenuecat.com/privacy/">隐私权政策</a>。</li>
             <li><strong>Firebase / Google Analytics ——</strong> 匿名使用分析。<a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
             <li><strong>Firebase Crashlytics 与 Performance（Google）——</strong> 崩溃报告与性能诊断。<a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a>。</li>
@@ -621,13 +622,23 @@
       <section>
         <span class="doc-num">VIII.</span>
         <div>
+          <h2>数据保留、删除与安全</h2>
+          <p>Google Analytics 会将使用事件保留 2 个月，之后将其删除。崩溃报告保留 90 天。购买记录仅在恢复您的已购项目所需的期限内保留。</p>
+          <p>您的游戏存档保存在您的设备上：您可以在游戏的设置中删除，也可以通过卸载游戏来删除。如需我们删除购买数据或使用数据，请发送邮件至 <a id="privacy-delete-link" href="#privacy-email-link" style="overflow-wrap:anywhere">contactus [at] anfretechnologies [dot] com</a>。</p>
+          <p>本应用发送的所有数据在传输过程中均经过加密。</p>
+        </div>
+      </section>
+
+      <section>
+        <span class="doc-num">IX.</span>
+        <div>
           <h2>本政策的变更</h2>
           <p>如本政策更新，变更内容将连同更新日期一并发布在本页面上。</p>
         </div>
       </section>
 
       <section>
-        <span class="doc-num">IX.</span>
+        <span class="doc-num">X.</span>
         <div>
           <h2>联系我们</h2>
           <p>有关本隐私政策的问题可发送至：</p>
@@ -670,6 +681,9 @@
       if (!link) return;
       var email = String.fromCharCode.apply(null, localPartCodes) + "@" + String.fromCharCode.apply(null, domainCodes);
       link.href = "mailto:" + email;
+      var deleteLink = document.getElementById("privacy-delete-link");
+      deleteLink.href = link.href;
+      deleteLink.textContent = email;
       link.textContent = email;
       link.title = "Email " + email;
     })();

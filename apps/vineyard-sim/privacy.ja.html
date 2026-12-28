@@ -528,7 +528,7 @@
       <div class="doc-title-rule" aria-hidden="true"></div>
       <p class="doc-sub">Vineyard Simがお客様の情報をどのように扱うか。</p>
       <div class="doc-meta">
-        <span>更新日・2026年12月26日</span>
+        <span>更新日・2026年12月28日</span>
         <span>平易な言葉で</span>
       </div>
 
@@ -562,7 +562,7 @@
           <p>本アプリのプレイにアカウント、ログイン、登録は必要ありません。お客様の氏名、メールアドレス、その他の個人を特定できる情報は収集しません。</p>
           <p>アプリに組み込まれたサードパーティサービスが、以下に説明する限られたデータを収集する場合があります。</p>
           <ul>
-            <li><strong>アプリ内購入(RevenueCat)—</strong> 本アプリは、任意のアプリ内購入を管理するためにRevenueCatを使用しています。支払いはAppleが処理します。RevenueCatは購入を処理・検証するために匿名のデバイス識別子と取引データを収集することがあります。個人情報は共有されません。<a href="https://www.revenuecat.com/privacy/">RevenueCatプライバシーポリシー</a>をご覧ください。</li>
+            <li><strong>アプリ内購入(RevenueCat)—</strong> 本アプリは、任意のアプリ内購入を管理するためにRevenueCatを使用しています。支払いは、ゲームをインストールしたストアに応じて、Apple（App Store）またはGoogle（Google Play）が処理します。RevenueCatは購入を処理・検証するために匿名のデバイス識別子と取引データを収集することがあります。個人情報は共有されません。<a href="https://www.revenuecat.com/privacy/">RevenueCatプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>解析(Firebase / Google Analytics)—</strong> 本アプリは、ゲームのプレイ状況を把握するため、匿名かつアプリインスタンス単位の利用イベント(ゲーム開始やシーズン完了など)と集計プロパティを記録します。このデータは仮名化されており、ログインや実際の身元とは結びついていません。また、GoogleはIPアドレスからおおよその位置情報を推定する場合があります。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>および<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>をご覧ください。</li>
             <li><strong>クラッシュおよびパフォーマンス診断(Firebase Crashlytics & Performance Monitoring)—</strong> アプリがクラッシュした場合、または安定性を監視するために、クラッシュログ、デバイスおよび診断情報、インストール識別子がGoogleに送信されます。これはバグ修正とパフォーマンス改善に役立てられ、お客様を特定するためには使用されません。本アプリは設定をリモートで調整するためFirebase Remote Config(インストール識別子のみ)も使用します。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>をご覧ください。</li>
           </ul>
@@ -581,7 +581,7 @@
         <span class="doc-num">IV.</span>
         <div>
           <h2>ネットワークの利用</h2>
-          <p>本アプリは、アプリ内購入の検証（RevenueCat）、匿名の解析データおよびクラッシュ/パフォーマンス診断データをFirebase（Google）へ送信するためにネットワークリクエストを行います。また、ゲーム設定のためにFirebase Remote Config（Google）を確認し、Game Centerにサインインしている場合は、獲得した実績をAppleに送信します。また、起動時には、当社のアップデートサービスであるShorebirdに、ゲームのコードの小さな更新がないかを確認します。コアとなるゲームプレイ自体は完全にオフラインで、インターネット接続を必要としません。</p>
+          <p>本アプリは、アプリ内購入の検証（RevenueCat）、匿名の解析データおよびクラッシュ/パフォーマンス診断データをFirebase（Google）へ送信するためにネットワークリクエストを行います。また、ゲーム設定のためにFirebase Remote Config（Google）を確認し、Game Centerにサインインしている場合は、獲得した実績をAppleに送信します。また、起動時には、当社のアップデートサービスであるShorebirdに、ゲームのコードの小さな更新がないかを確認します。この確認では、ランダムなインストール識別子、アプリのバージョン、プラットフォームが送信されます。更新に失敗した場合は、エラーメッセージも送信されます。コアとなるゲームプレイ自体は完全にオフラインで、インターネット接続を必要としません。</p>
         </div>
       </section>
 
@@ -589,7 +589,7 @@
         <span class="doc-num">V.</span>
         <div>
           <h2>広告なし、追跡なし</h2>
-          <p>Vineyard Sim は広告を表示せず、広告SDKも一切含まれていません。本アプリはiOSの広告識別子（IDFA）にアクセスせず、App Tracking Transparencyのプロンプトも表示しません（そもそも追跡を行わないため）。また、データブローカーや広告ネットワークとデータを共有することもありません。</p>
+          <p>Vineyard Sim は広告を表示せず、広告SDKも一切含まれていません。本アプリはiOSの広告識別子（IDFA）にもAndroidの広告IDにもアクセスせず、App Tracking Transparencyのプロンプトも表示しません（そもそも追跡を行わないため）。また、データブローカーや広告ネットワークとデータを共有することもありません。</p>
         </div>
       </section>
 
@@ -607,7 +607,8 @@
           <h2>サードパーティサービス</h2>
           <p>Vineyard Simは以下のサードパーティサービスを組み込んでいます:</p>
           <ul>
-            <li><strong>Apple —</strong> アプリ内購入の処理。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Apple —</strong> アプリ内購入の処理（App Storeからゲームをインストールした場合）。<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a>。</li>
+            <li><strong>Google —</strong> アプリ内購入の処理（Google Playからゲームをインストールした場合）。<a href="https://policies.google.com/privacy">プライバシーポリシー</a>。</li>
             <li><strong>RevenueCat —</strong> アプリ内購入管理。<a href="https://www.revenuecat.com/privacy/">プライバシーポリシー</a>。</li>
             <li><strong>Firebase / Google Analytics —</strong> 匿名の利用解析。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
             <li><strong>Firebase Crashlytics & Performance（Google）—</strong> クラッシュレポートおよびパフォーマンス診断。<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>。</li>
@@ -621,13 +622,23 @@
       <section>
         <span class="doc-num">VIII.</span>
         <div>
+          <h2>データの保存期間、削除、セキュリティ</h2>
+          <p>Google Analyticsは利用イベントを2か月間保存し、その後削除します。クラッシュレポートは90日間保存されます。購入記録は、購入の復元に必要な間、保存されます。</p>
+          <p>セーブデータはお客様の端末に保存されます。ゲームの設定から、またはゲームをアンインストールすることで削除できます。購入データや利用データの削除をご希望の場合は、<a id="privacy-delete-link" href="#privacy-email-link" style="overflow-wrap:anywhere">contactus [at] anfretechnologies [dot] com</a>までご連絡ください。</p>
+          <p>本アプリが送信するデータは、すべて通信時に暗号化されます。</p>
+        </div>
+      </section>
+
+      <section>
+        <span class="doc-num">IX.</span>
+        <div>
           <h2>本ポリシーの変更</h2>
           <p>本ポリシーが更新された場合、変更内容は更新日とともに本ページに掲載されます。</p>
         </div>
       </section>
 
       <section>
-        <span class="doc-num">IX.</span>
+        <span class="doc-num">X.</span>
         <div>
           <h2>お問い合わせ</h2>
           <p>本プライバシーポリシーに関するご質問は以下までお送りください:</p>
@@ -670,6 +681,9 @@
       if (!link) return;
       var email = String.fromCharCode.apply(null, localPartCodes) + "@" + String.fromCharCode.apply(null, domainCodes);
       link.href = "mailto:" + email;
+      var deleteLink = document.getElementById("privacy-delete-link");
+      deleteLink.href = link.href;
+      deleteLink.textContent = email;
       link.textContent = email;
       link.title = "Email " + email;
     })();
