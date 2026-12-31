@@ -344,40 +344,40 @@
   },
   "olive-grove-sim/privacy": {
    "de": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    },
    "es": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    },
    "fr": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    },
    "hi": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    },
    "it": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    },
    "ja": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    },
    "ko": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    },
    "pt": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    },
    "zh-Hans": {
-    "snapshot": "efea7d7deace",
-    "stamped": "2026-12-28"
+    "snapshot": "1db0f9f446a2",
+    "stamped": "2026-12-31"
    }
   },
   "vineyard-sim/glossary": {
@@ -927,6 +927,78 @@
    "18ce48fe29d87395",
    "503ae0f9c004768d",
    "bc71bb294765f1ba"
+  ],
+  "1db0f9f446a2": [
+   "109bdcedd9822b81",
+   "1b3041abeef574c6",
+   "3e4ed9216bbeb769",
+   "01a75a14b94be4ad",
+   "d02ee30310157180",
+   "170d22e392f43957",
+   "e6663b875a5a3108",
+   "ba5232f392cd17f3",
+   "57443ce8140e0d4e",
+   "56ba58753c3107ae",
+   "004e7160fd7e9bb1",
+   "c56d12a5f3188275",
+   "2ff02b6e8ac4b1a8",
+   "e089bd058d5fec88",
+   "6361c19544fbda0d",
+   "51f6ed5eb33bc0d7",
+   "ec3b8cb85ec5319a",
+   "588c809dfc6ad6d2",
+   "50f1580b358e6001",
+   "3f1a8eb6ad80875d",
+   "8b6f2a569f468e92",
+   "2b10577fbafa15de",
+   "270e99505f60785a",
+   "8caf08849014d575",
+   "33f35119379261e6",
+   "6f2c5adb9d21517f",
+   "66fcc9186a9be3a4",
+   "623ce9974966ba75",
+   "7869080e811b0600",
+   "d28befe7712580c9",
+   "29ddee773e83b7dc",
+   "40c13cc5bb83a124",
+   "09da5053be29c363",
+   "11e09faa6e6f42bd",
+   "38d02e287b33da7c",
+   "d41f0c7ec35945be",
+   "0514b5bd6511e844",
+   "7d30f4def1ecdc89",
+   "5fe3cccb4ea3fb90",
+   "3673524892b8fb8d",
+   "4e66aefab5228589",
+   "b9e3579cb6dfeb7d",
+   "f719c214de50ca5d",
+   "79a468962d80fa22",
+   "c53df151eb0b841e",
+   "f755b6be4ced3f7d",
+   "aedc1e70ad917b63",
+   "487d7ef7b402a3b6",
+   "5a0f0cf6abb9001b",
+   "34f91080e60ce885",
+   "63064634c3c07d89",
+   "1c73fa6b58cfeaf7",
+   "5e520d3cee656d66",
+   "9589f624523490ab",
+   "9ff12f6b7c9fda6c",
+   "60bf609ecddf01c5",
+   "d7ffe1402c319652",
+   "628ba42f148a66a8",
+   "55eee6726e39059a",
+   "f3b60fce31d2caf3",
+   "d0e6b46a81056094",
+   "59e6a0cf777866c5",
+   "4a164aa4fa877ac1",
+   "ad0c84de352e96ad",
+   "4503230c7e97f65d",
+   "f3c2623cc6dc7c89",
+   "a1629457890be135",
+   "77e53cca5e91187a",
+   "544856fe1f220d65",
+   "5fcb23f984f46801"
   ],
   "26fbe03737d8": [
    "c5403756d6bfc4d3",
@@ -2845,78 +2917,6 @@
    "544856fe1f220d65",
    "5217866f49f3be43",
    "bc71bb294765f1ba"
-  ],
-  "efea7d7deace": [
-   "109bdcedd9822b81",
-   "1b3041abeef574c6",
-   "3e4ed9216bbeb769",
-   "01a75a14b94be4ad",
-   "d02ee30310157180",
-   "170d22e392f43957",
-   "e6663b875a5a3108",
-   "ba5232f392cd17f3",
-   "57443ce8140e0d4e",
-   "56ba58753c3107ae",
-   "004e7160fd7e9bb1",
-   "c56d12a5f3188275",
-   "2ff02b6e8ac4b1a8",
-   "e089bd058d5fec88",
-   "c3b9bbd33a9740a3",
-   "51f6ed5eb33bc0d7",
-   "ec3b8cb85ec5319a",
-   "588c809dfc6ad6d2",
-   "50f1580b358e6001",
-   "3f1a8eb6ad80875d",
-   "8b6f2a569f468e92",
-   "2b10577fbafa15de",
-   "270e99505f60785a",
-   "8caf08849014d575",
-   "33f35119379261e6",
-   "6f2c5adb9d21517f",
-   "66fcc9186a9be3a4",
-   "56c8238c9c6fc42e",
-   "7869080e811b0600",
-   "d28befe7712580c9",
-   "29ddee773e83b7dc",
-   "40c13cc5bb83a124",
-   "09da5053be29c363",
-   "11e09faa6e6f42bd",
-   "38d02e287b33da7c",
-   "d41f0c7ec35945be",
-   "0514b5bd6511e844",
-   "7d30f4def1ecdc89",
-   "5fe3cccb4ea3fb90",
-   "3673524892b8fb8d",
-   "4e66aefab5228589",
-   "b9e3579cb6dfeb7d",
-   "f719c214de50ca5d",
-   "79a468962d80fa22",
-   "c53df151eb0b841e",
-   "f755b6be4ced3f7d",
-   "aedc1e70ad917b63",
-   "487d7ef7b402a3b6",
-   "5a0f0cf6abb9001b",
-   "34f91080e60ce885",
-   "63064634c3c07d89",
-   "e558dc0d1ec0e4b5",
-   "5e520d3cee656d66",
-   "9589f624523490ab",
-   "9ff12f6b7c9fda6c",
-   "60bf609ecddf01c5",
-   "d7ffe1402c319652",
-   "901fe647cc1765a3",
-   "55eee6726e39059a",
-   "f3b60fce31d2caf3",
-   "d0e6b46a81056094",
-   "59e6a0cf777866c5",
-   "4a164aa4fa877ac1",
-   "ad0c84de352e96ad",
-   "4503230c7e97f65d",
-   "f3c2623cc6dc7c89",
-   "a1629457890be135",
-   "77e53cca5e91187a",
-   "544856fe1f220d65",
-   "5fcb23f984f46801"
   ]
  }
 }
