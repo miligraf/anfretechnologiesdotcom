@@ -14,7 +14,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | English | Deutsch | Game | Note |
 |---|---|---|---|
 | Full Arc / Endless / Quick | Voller Bogen / Endlos / Kurz | V | in-game campaign names |
-| Full Arc / Endless / Quick Harvest | Der große Bogen / Endlos / Schnelle Ernte | O | in-game |
+| Full Arc / Endless / Quick Harvest | Voller Bogen / Endlos / Schnelle Ernte | O | in-game since 1.4.5 (was Der große Bogen) |
 | Full Arc / Endless / Quick | Voller Bogen / Endlos / Kurz | C | in-game since 2.6.6 (was Volle Laufbahn) |
 | campaign / game / season by season | Kampagne / Spiel / Saison für Saison | all | "Wie lange dauert ein Spiel?" |
 | Read the rim / the rim's color / a bright edge / finest season | Den Rand lesen / Farbe des Rands / ein heller Rand / beste Saison | V | feature name in-game |
@@ -87,7 +87,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 - **Settled with Coffee 2.6.6 (2026-12-22): Farm (C):** the app says "Farm" throughout ("Farm-Slots", "neue Farm"); the page follows.
 - **Settled with Coffee 2.6.6 (2026-12-22): Lot (C):** the app says "Charge" and no longer "Partie"; the Coffee page follows. V and O keep "Partie". Vineyard's page "eigene Charge" means a batch in the cellar, not a lot; kept.
 - **Settled with Coffee 2.6.6 (2026-12-22): Retire (C):** the app's buttons say "in den Ruhestand gehen" (`annualPlanningRetireButton`, `annualPlanningRetireTitle`, `annualPlanningRetireConfirm`); the page's "zur Ruhe setzen" / "Ruhestand" stands.
-- **Game, next version: Campaign names differ by game:** Full Arc is Voller Bogen (V `campaign_full_name`; C `campaignModeFullName`, `achievement_full_arc_complete_title` since 2.6.6) but Der große Bogen (O `campaignFullTitle`). Proposed: "Voller Bogen" in Olive too. Quick "Kurz" (V, C) against "Schnelle Ernte" (O) is right: O's English is "Quick Harvest".
+- **Game, next version: Campaign names differ by game:** Full Arc is Voller Bogen (V `campaign_full_name`; C `campaignModeFullName`, `achievement_full_arc_complete_title` since 2.6.6) but Der große Bogen (O `campaignFullTitle`). Proposed: "Voller Bogen" in Olive too (done in Olive 1.4.5). Quick "Kurz" (V, C) against "Schnelle Ernte" (O) is right: O's English is "Quick Harvest".
 
 ## Added 2026-12-13 (copy batch and `games-without-ads/index.de.html`)
 

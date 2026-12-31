@@ -79,7 +79,7 @@ Pages: `apps/vineyard-sim/index.ko.html` (V), `apps/olive-grove-sim/index.ko.htm
 | core gameplay works offline, with no internet connection | 핵심 게임플레이는 인터넷 연결 없이 오프라인으로 작동합니다 | V O C G | 2026-12-13; one wording everywhere (FAQ: 네. *game*의 핵심 게임플레이는 iPhone과 iPad에서 인터넷 연결 없이 …) |
 | Buying or restoring an in-app purchase needs a connection. | 인앱 구매를 하거나 복원할 때는 인터넷 연결이 필요합니다. | V O C G | 2026-12-13 |
 | Free to download / One-time purchases (badges) | 무료 다운로드 / 1회 구매 | V O C | 2026-12-13; replace 무료(인앱 구매 포함) |
-| Roaster's Patron pack / Estate Patron pack | Roaster's Patron 팩 / Estate Patron 팩 | C O | 2026-12-13, English names per the planner; app: 로스터리 후원자 / 에스테이트 후원 (`settingsPatronTitle`) **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive 에스테이트 후원 팩, Coffee 로스터리 후원자 팩.** |
+| Roaster's Patron pack / Estate Patron pack | Roaster's Patron 팩 / Estate Patron 팩 | C O | 2026-12-13, English names per the planner; app: 로스터리 후원자 / 에스테이트 후원 (`settingsPatronTitle`) **Superseded 2026-12-13 (planner, after all nine translators asked): the pages use the name the game shows in this language (`settingsPatronTitle` in the app's ARB): Olive 에스테이트 후원자 팩 (since 1.4.5; was 에스테이트 후원 팩), Coffee 로스터리 후원자 팩.** |
 | supporter pack (generic) | 후원자 팩 | G | |
 | Compare the three games | 세 게임 비교 | V O C G | footer link and eyebrow |
 | farming and tycoon games | 농장·경영 게임 | G | 경영 for tycoon in running text; 타이쿤 stays in the game pages' JSON-LD |

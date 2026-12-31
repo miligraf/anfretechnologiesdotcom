@@ -14,7 +14,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | English | Français | Game | Note |
 |---|---|---|---|
 | Full Arc / Endless / Quick | Arc complet / Sans fin / Rapide | V | in-game campaign names; 20 / 5 *millésimes* |
-| Full Arc / Endless / Quick Harvest | Grand arc / Sans fin / Récolte éclair | O | in-game; 20 / 5 *ans* |
+| Full Arc / Endless / Quick Harvest | Arc complet / Sans fin / Récolte éclair | O | in-game since 1.4.5 (was Grand arc); 20 / 5 *ans* |
 | Full Arc / Endless / Quick | Arc complet / Sans fin / Rapide | C | in-game since 2.6.6 (was Grand Cycle / Infini); "en mode Sans fin" |
 | campaign / game / played season by season | campagne / partie / saison par saison | all | "Combien de temps dure une partie ?" |
 | Read the rim | Lire le bord | V | in-game button `rimReadAction`; FAQ « Lire le bord », Act II "lire le bord" (settled 2026-12-11) |
@@ -99,4 +99,4 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 ## Inconsistent, to settle
 
 - **Game, next version: Read the rim (V):** the page now says "Lire le bord" like the game's button, legend and achievement title; the one stray game string is `achievement_rim_edge_description` "Lis la frange d'un vin dans sa meilleure saison." → "Lis le bord d'un vin dans sa meilleure saison."
-- **Game, next version: Campaign names differ by game:** Full Arc is Arc complet (V `campaign_full_name`; C `campaignModeFullName` since 2.6.6) but Grand arc (O `campaignFullTitle`); Endless is "Sans fin" in all three (C since 2.6.6). Proposed: "Arc complet" in Olive too (O's "Récolte éclair" is right: the English is "Quick Harvest"). Each page follows its own game until then.
+- **Game, next version: Campaign names differ by game:** Full Arc is Arc complet (V `campaign_full_name`; C `campaignModeFullName` since 2.6.6) but Grand arc (O `campaignFullTitle`); Endless is "Sans fin" in all three (C since 2.6.6). Proposed: "Arc complet" in Olive too, done in Olive 1.4.5 (O's "Récolte éclair" is right: the English is "Quick Harvest"). Each page follows its own game until then.

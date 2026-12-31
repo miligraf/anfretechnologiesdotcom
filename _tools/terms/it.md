@@ -44,7 +44,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.it.html` as 
 | First Vintage (achievement) | Prima annata | V | |
 | grove / olive tree | uliveto / ulivi | O | plural "uliveti"; but "mosca dell'olivo" |
 | olive fly | mosca dell'olivo | O | |
-| mill (the place) / milling | frantoio / molitura | O | "olio molito" (game) |
+| mill (the place) / milling | frantoio / molitura | O | "olio molito" (game); the stone mill is "molazza in pietra" (`millingNameStone`), on the pages since 2026-12-31 |
 | stone mill / centrifuge / hydraulic press | Frantoio a pietra / centrifuga / pressa idraulica | O | |
 | Olio Nuovo / paper / natural settling | Olio Nuovo / filtro di carta / decantazione naturale | O | |
 | on years / off years | anni di carica / anni di scarica | O | game terms (owner's 2026-12-13 term; was anni di riposo) |

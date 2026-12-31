@@ -15,7 +15,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | English | हिन्दी | Game | Note |
 |---|---|---|---|
 | Full Arc / Endless / Quick | पूर्ण यात्रा / अनंत / त्वरित | V | in-game campaign names |
-| Full Arc / Endless / Quick Harvest | पूर्ण चक्र / अनंत / त्वरित फ़सल | O | in-game |
+| Full Arc / Endless / Quick Harvest | पूर्ण यात्रा / अनंत / त्वरित फ़सल | O | in-game since 1.4.5 (was पूर्ण चक्र) |
 | Full Arc / Endless / Quick | पूर्ण यात्रा / अनंत / त्वरित | C | in-game |
 | campaign / game / season by season | अभियान / गेम / मौसम-दर-मौसम (V, O), सीज़न-दर-सीज़न (C) | all | C in-game since 2.6.6 (was मौसम-दर-मौसम) |
 | Read the rim / the rim's color / finest season | किनारा पढ़ें / किनारे का रंग / सबसे अच्छा मौसम | V | in-game |
@@ -35,12 +35,12 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | Vintner's Patron | वाइनरी संरक्षक | V | in-game Hindi name (fr, de keep the English) |
 | blocks / cellar / vintage / blending / vessel | ब्लॉक / सेलर / विंटेज / ब्लेंडिंग / पात्र | V | in-game; not "खेत", "तहख़ाना", "मिश्रण" |
 | harvest / pick / six grape varieties | कटाई / तुड़ाई / अंगूर की छह किस्में | V | |
-| grove / mill / lot | बाग़ / मिल / खेप | O | "खेप" is the Olive app's lot |
+| grove / mill / lot | बाग / मिल / खेप | O | "खेप" is the Olive app's lot; बाग without nukta, छंटाई and अक्तूबर are the app's one spelling since 1.4.5 |
 | Protected Origin seal | संरक्षित उत्पत्ति मुहर | O | in-game |
 | on years / off years / fruit thinning | भरपूर उपज / कम उपज ("भरपूर और कम उपज वाले साल") / फल विरलन | O | in-game since 1.4.4 (was भरपूर वर्ष / हल्का वर्ष) |
 | Lampante / Virgin / Extra Virgin / Premium EVOO / Grand Cru EVOO | लैंपांते / वर्जिन / एक्स्ट्रा वर्जिन / प्रीमियम EVOO / ग्रैंड क्रू EVOO | O | grades, in-game |
 | stone mill / centrifuge / hydraulic press | पत्थर की चक्की / सेंट्रीफ़्यूज / हाइड्रॉलिक प्रेस | O | in-game |
-| Olio Nuovo / paper / settling / filtration | ओलियो नुओवो / पेपर फ़िल्टर / निथार / छनाई | O | |
+| Olio Nuovo / paper / settling / filtration | ऑलियो नुओवो / कागज़ से छना / निथार / छनाई | O | the app's names (`filtrationName…`), on the pages since 2026-12-31 |
 | bulk truck / gourmet / premium chefs | थोक ट्रक / गूर्मे / प्रीमियम शेफ़ | O | in-game buyer names |
 | DOP Estate / supply contracts / taste the oil / acidity | DOP एस्टेट / आपूर्ति अनुबंध / तेल चखें / अम्लता | O | in-game |
 | Pick by Feel / picking passes | हाथ से तुड़ाई / तुड़ाई के दौर | C | decided today; app "एक डाल की हाथ से तुड़ाई" since 2.6.6 (was "एक डाल हाथ से तोड़ें") |
@@ -69,7 +69,7 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 | single-player game / no timers | सिंगल-प्लेयर / कोई टाइमर नहीं | O | |
 | two-pane layout | दो-पैनल लेआउट | all | |
 | Mendoza, Marlborough, Napa Valley, Tuscany | मेंडोज़ा · अर्जेंटीना / मार्लबरो · न्यूज़ीलैंड / नापा वैली · अमेरिका / टस्कनी · इटली | V | |
-| Andalusia, Kalamata, Tuscany, Tunisia | अंडालूसिया / कलामाता / टस्कनी / ट्यूनीशिया | O | |
+| Andalusia, Kalamata, Tuscany, Tunisia | आंदालुसिया / कलामाता / टस्कनी / ट्यूनीशिया | O | the app's names (`regionShort…`), on the pages since 2026-12-31 |
 | Brazil Cerrado, Colombia Andean, Ethiopia Highlands, Vietnam Central Highlands | ब्राज़ील – सेराडो / कोलंबिया – एंडीज़ / इथियोपिया – हाइलैंड्स / वियतनाम – मध्य हाइलैंड्स | C | app names, decided today |
 | Studio / About / Terms (footer) | स्टूडियो (अंग्रेज़ी) / परिचय (अंग्रेज़ी) / नियम एवं शर्तें (अंग्रेज़ी) | all | decided today |
 | Free to download / One-time purchases (badges) | मुफ़्त डाउनलोड / एकमुश्त खरीद | all, compare | 2026-12-13; "एकमुश्त खरीद" was already the Olive FAQ's word |
@@ -100,4 +100,4 @@ Game: V = Vineyard, O = Olive, C = Coffee, all = the three pages.
 - **Settled with Coffee 2.6.6 (2026-12-22): Reputation (C):** the app says "साख" throughout; the page follows.
 - **Settled with Coffee 2.6.6 (2026-12-22): Farm (C):** the app says "खेत" throughout and no longer "फ़ार्म"; the page follows (hero "कॉफ़ी के एक खेत से फ़ील्ड नोट्स", meta, FAQ, privacy page).
 - **Settled with Coffee 2.6.6 (2026-12-22): Retire (C):** the app says "रिटायर्ड" / "रिटायर हों", as the page. (V and O apps say "सेवानिवृत्त", each its own game.)
-- **Game, next version: Campaign names:** Full Arc is पूर्ण यात्रा (V `campaign_full_name`, C `campaignModeFullName`) but पूर्ण चक्र (O `campaignFullTitle`). Proposed: O → "पूर्ण यात्रा". O's "त्वरित फ़सल" is right (English "Quick Harvest").
+- **Game, next version: Campaign names:** Full Arc is पूर्ण यात्रा (V `campaign_full_name`, C `campaignModeFullName`) but पूर्ण चक्र (O `campaignFullTitle`). Proposed: O → "पूर्ण यात्रा" (done in Olive 1.4.5). O's "त्वरित फ़सल" is right (English "Quick Harvest").

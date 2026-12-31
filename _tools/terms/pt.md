@@ -13,7 +13,7 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 | Full Arc | Arco completo | V, O | 20 safras (V), 20 anos (O) |
 | Full Arc | Arco completo | C | 15 anos; game since 2.6.6 (was Ciclo Completo) |
 | Endless | Infinita | V, C | game name in both |
-| Endless | Sem fim | O | Olive game's name |
+| Endless | Infinita | O | in-game since 1.4.5 (was Sem fim) |
 | Quick | Rápida | V, C | 5 safras (V), 5 anos (C) |
 | Quick Harvest | Colheita rápida | O | 5 anos |
 | season by season | estação a estação | V, O | as the Vineyard game's campaign subtitles |
@@ -103,5 +103,5 @@ Pages: `apps/{vineyard-sim,olive-grove-sim,coffee-grower-sim}/index.pt.html` as 
 
 ## Inconsistent, to settle
 
-- Game, next version: campaign names differ by game: Endless "Infinita" (V, C) vs "Sem fim" (O); each page follows its game. Proposed: Olive `campaignEndlessTitle` → "Infinita". Full Arc is "Arco completo" in all three since Coffee 2.6.6; still open on the Coffee page: hero and meta "ciclo de 15 anos" → "arco".
+- Game, next version: campaign names differ by game: Endless "Infinita" (V, C) vs "Sem fim" (O); each page follows its game. Proposed: Olive `campaignEndlessTitle` → "Infinita" (done in Olive 1.4.5). Full Arc is "Arco completo" in all three since Coffee 2.6.6; still open on the Coffee page: hero and meta "ciclo de 15 anos" → "arco".
 - Game, next version: Read the rim (V): page and store say “Ler o halo” (feature) and "borda" (the rim itself); the game button says "Ler a borda" (`rimReadAction`, `rimReadActionFinest`). Proposed: the button takes "Ler o halo".
